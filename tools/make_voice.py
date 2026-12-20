@@ -66,11 +66,11 @@ def lines_count(n):
 
 # ------------------------------------------------------------------ how chess text is said
 
-PIECES = {"K": "King", "Q": "Queen", "R": "Rook", "B": "Bishop", "N": "Knight"}
+PIECES = {"K": "King", "Q": "Queen", "R": "Rook", "B": "Bishop", "N": "Knight", "A": "Super queen"}
 PROMO = {"Q": "queen", "R": "rook", "B": "bishop", "N": "knight"}
 # Letter names as phonemes: the model reads a lone "a" as the article and "f" as e-f-f.
 FILE_PH = {"a": "ˈeɪ", "b": "bˈiː", "c": "sˈiː", "d": "dˈiː", "e": "ˈiː", "f": "ˈɛf", "g": "dʒˈiː", "h": "ˈeɪtʃ"}
-SAN_RE = re.compile(r"^(O-O-O|O-O)([+#]?)$|^([KQRBN]?)([a-h]?)([1-8]?)(x?)([a-h][1-8])(?:=([QRBN]))?([+#]?)$")
+SAN_RE = re.compile(r"^(O-O-O|O-O)([+#]?)$|^([KQRBNA]?)([a-h]?)([1-8]?)(x?)([a-h][1-8])(?:=([QRBN]))?([+#]?)$")
 
 
 def san_parts(san):

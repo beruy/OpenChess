@@ -128,12 +128,12 @@ class Game(val startFen: String = Position.START_FEN) {
     /** Material captured so far, by colour of the captured pieces (piece types). */
     fun capturedPieces(color: Int): List<Int> {
         val start = Position.fromFen(startFen)
-        val counts = IntArray(7)
+        val counts = IntArray(8)
         for (p in start.board) if (p != Piece.EMPTY && Piece.color(p) == color) counts[Piece.type(p)]++
         for (p in position.board) if (p != Piece.EMPTY && Piece.color(p) == color) counts[Piece.type(p)]--
         // Promotions make "negative captures" of the promoted type; turn them into missing pawns.
         val out = ArrayList<Int>()
-        for (t in listOf(Piece.QUEEN, Piece.ROOK, Piece.BISHOP, Piece.KNIGHT, Piece.PAWN)) {
+        for (t in listOf(Piece.AMAZON, Piece.QUEEN, Piece.ROOK, Piece.BISHOP, Piece.KNIGHT, Piece.PAWN)) {
             repeat(counts[t].coerceAtLeast(0)) { out.add(t) }
         }
         return out
@@ -149,6 +149,7 @@ class Game(val startFen: String = Position.START_FEN) {
         sb.append("[White \"$white\"]\n")
         sb.append("[Black \"$black\"]\n")
         sb.append("[Result \"${o.pgnResult}\"]\n")
+        variantOf(startFen)?.let { sb.append("[Variant \"${it}\"]\n") }
         if (!isStandardStart) {
             sb.append("[SetUp \"1\"]\n")
             sb.append("[FEN \"$startFen\"]\n")
@@ -182,6 +183,12 @@ class Game(val startFen: String = Position.START_FEN) {
     }
 
     companion object {
+        /** Start position of the super queen game: each queen is replaced by a super queen. */
+        const val SUPER_QUEEN_FEN = "rnbakbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBAKBNR w KQkq - 0 1"
+
+        fun variantOf(fen: String): String? =
+            if (fen.split(" ").first() == SUPER_QUEEN_FEN.split(" ").first()) "Super queen" else null
+
         fun isInsufficientMaterial(pos: Position): Boolean {
             var minors = 0
             var bishopsLight = 0
@@ -191,7 +198,7 @@ class Game(val startFen: String = Position.START_FEN) {
                 val p = pos.board[sq]
                 when (Piece.type(p)) {
                     Piece.EMPTY, Piece.KING -> {}
-                    Piece.PAWN, Piece.ROOK, Piece.QUEEN -> return false
+                    Piece.PAWN, Piece.ROOK, Piece.QUEEN, Piece.AMAZON -> return false
                     Piece.KNIGHT -> { minors++; knights++ }
                     Piece.BISHOP -> { minors++; if (Square.isLight(sq)) bishopsLight++ else bishopsDark++ }
                 }

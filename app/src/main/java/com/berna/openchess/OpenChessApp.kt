@@ -9,6 +9,7 @@ import com.berna.openchess.data.SavedGameStore
 import com.berna.openchess.data.Say
 import com.berna.openchess.data.SettingsRepository
 import com.berna.openchess.data.SpeechScript
+import com.berna.openchess.data.TriGameStore
 import com.berna.openchess.engine.OpeningBook
 
 class OpenChessApp : Application() {
@@ -17,6 +18,8 @@ class OpenChessApp : Application() {
     lateinit var progress: OpeningProgressStore
         private set
     lateinit var savedGames: SavedGameStore
+        private set
+    lateinit var triGames: TriGameStore
         private set
 
     val openings: OpeningLibrary by lazy { OpeningLibrary.load(this) }
@@ -43,5 +46,6 @@ class OpenChessApp : Application() {
         settings = SettingsRepository(this)
         progress = OpeningProgressStore(this)
         savedGames = SavedGameStore(this)
+        triGames = TriGameStore(this)
     }
 }

@@ -54,7 +54,6 @@ import com.berna.openchess.data.SpeechScript
 import com.berna.openchess.data.BoardTheme
 import com.berna.openchess.data.BoardThemes
 import com.berna.openchess.data.DarkMode
-import com.berna.openchess.data.PHYSICS_LEGEND
 import com.berna.openchess.data.PieceSets
 import com.berna.openchess.data.ThemePreset
 import com.berna.openchess.data.ThemePresets
@@ -63,6 +62,8 @@ import com.berna.openchess.ui.components.CheckLabel
 import com.berna.openchess.ui.components.ListenButton
 import com.berna.openchess.ui.components.PieceImage
 import com.berna.openchess.ui.components.ScreenHeader
+import com.berna.openchess.ui.components.WhoIsWho
+import com.berna.openchess.ui.components.hasWhoIsWho
 
 @OptIn(ExperimentalLayoutApi::class, ExperimentalMaterial3Api::class)
 @Composable
@@ -108,7 +109,7 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
                     Column(Modifier.padding(12.dp)) {
                         Text(set.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
                         Row(Modifier.horizontalScroll(rememberScrollState()).padding(vertical = 6.dp)) {
-                            for (t in listOf(Piece.KING, Piece.QUEEN, Piece.ROOK, Piece.BISHOP, Piece.KNIGHT, Piece.PAWN)) {
+                            for (t in listOf(Piece.KING, Piece.QUEEN, Piece.ROOK, Piece.BISHOP, Piece.KNIGHT, Piece.PAWN, Piece.AMAZON)) {
                                 PieceImage(set, Piece.make(Piece.WHITE, t), 48.dp)
                             }
                             Spacer(Modifier.width(8.dp))
@@ -121,15 +122,11 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
                     }
                 }
             }
-            if (s.piecesId.startsWith("phys")) {
+            if (hasWhoIsWho(s.piecesId)) {
                 Surface(shape = RoundedCornerShape(14.dp), color = MaterialTheme.colorScheme.secondaryContainer) {
-                    Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text("Who is who", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                        for ((piece, who) in PHYSICS_LEGEND) {
-                            Text("$piece: $who", style = MaterialTheme.typography.bodyMedium)
-                        }
-                        Text("Each piece also shows its chess symbol, so the type is always clear.",
-                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        WhoIsWho(app)
                     }
                 }
             }

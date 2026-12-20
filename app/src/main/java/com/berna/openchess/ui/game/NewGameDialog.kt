@@ -32,9 +32,11 @@ fun NewGameDialog(
     initialMode: GameMode,
     initialLevel: Int,
     initialColor: Int,
+    initialSuperQueen: Boolean,
     onDismiss: () -> Unit,
-    onStart: (mode: GameMode, color: Int, level: Int) -> Unit
+    onStart: (mode: GameMode, color: Int, level: Int, superQueen: Boolean) -> Unit
 ) {
+    var superQueen by remember { mutableStateOf(initialSuperQueen) }
     var mode by remember { mutableStateOf(initialMode) }
     var color by remember { mutableIntStateOf(initialColor.coerceIn(0, 2)) }
     var level by remember { mutableFloatStateOf(initialLevel.coerceIn(1, 10).toFloat()) }
@@ -49,6 +51,19 @@ fun NewGameDialog(
                         label = { Text("Computer") })
                     FilterChip(selected = mode == GameMode.TWO_PLAYERS, onClick = { mode = GameMode.TWO_PLAYERS },
                         label = { Text("Two players") })
+                }
+                Text("Pieces", style = MaterialTheme.typography.labelLarge)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FilterChip(selected = !superQueen, onClick = { superQueen = false }, label = { Text("Standard") })
+                    FilterChip(selected = superQueen, onClick = { superQueen = true }, label = { Text("Super queen") })
+                }
+                if (superQueen) {
+                    Text(
+                        "Each queen is replaced by a super queen, which moves like a queen and like a knight. " +
+                            "In the Physics theme she is Emmy Noether.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
                 if (mode == GameMode.COMPUTER) {
                     Text("Your colour", style = MaterialTheme.typography.labelLarge)
@@ -86,7 +101,7 @@ fun NewGameDialog(
             }
         },
         confirmButton = {
-            Button(onClick = { onStart(mode, color, level.roundToInt()) }) { Text("Start") }
+            Button(onClick = { onStart(mode, color, level.roundToInt(), superQueen) }) { Text("Start") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
     )

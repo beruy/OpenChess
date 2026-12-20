@@ -21,7 +21,9 @@ import androidx.compose.material.icons.filled.Computer
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.People
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.ViewInAr
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -46,12 +48,15 @@ import com.berna.openchess.ui.Screen
 import com.berna.openchess.ui.board.ChessBoard
 import com.berna.openchess.ui.game.GameViewModel
 import com.berna.openchess.ui.game.NewGameDialog
+import com.berna.openchess.ui.components.WhoIsWhoDialog
+import com.berna.openchess.ui.components.hasWhoIsWho
 
 @Composable
 fun HomeScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
     val settings by app.settings.state.collectAsState()
     val progress by app.progress.state.collectAsState()
     var newGameMode by remember { mutableStateOf<GameMode?>(null) }
+    var showWhoIsWho by remember { mutableStateOf(false) }
     val startBoard = remember { Position.start().board.copyOf() }
     val inProgress = vm.ui.sans.isNotEmpty() && !vm.ui.outcome.isOver
     val due = remember(progress) {
@@ -88,13 +93,23 @@ fun HomeScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
                 MenuCard(Icons.Filled.People, "Two players", "Pass and play on one device") {
                     newGameMode = GameMode.TWO_PLAYERS
                 }
+                val tri = remember { app.triGames.load() }
+                val triMoves = tri?.moves?.size ?: 0
+                MenuCard(
+                    Icons.Filled.ViewInAr, "Tri-Level Chess",
+                    if (triMoves > 0) "Three-dimensional chess · continue at move ${triMoves / 2 + 1}"
+                    else "Three-dimensional chess: three levels and movable attack boards"
+                ) { nav.go(Screen.TriGame) }
                 MenuCard(
                     Icons.AutoMirrored.Filled.MenuBook, "Openings",
                     if (due > 0) "$due line${if (due == 1) "" else "s"} due for review" else
                         "${app.openings.openings.size} openings, ${app.openings.allLines.size} lines to learn"
                 ) { nav.go(Screen.Openings) }
-                MenuCard(Icons.Filled.Settings, "Themes and settings", "Boards, piece sets and the Physics theme") {
+                MenuCard(Icons.Filled.Settings, "Themes and settings", "Boards, piece sets and the Physics themes") {
                     nav.go(Screen.Settings)
+                }
+                if (hasWhoIsWho(settings.piecesId)) {
+                    MenuCard(Icons.Filled.Science, "Who is who", "The scientists on your pieces") { showWhoIsWho = true }
                 }
                 MenuCard(Icons.Filled.Info, "About", "Credits and licences") { nav.go(Screen.About) }
             }
@@ -127,15 +142,18 @@ fun HomeScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
         }
     }
 
+    if (showWhoIsWho) WhoIsWhoDialog(app) { showWhoIsWho = false }
+
     newGameMode?.let { mode ->
         NewGameDialog(
             initialMode = mode,
             initialLevel = settings.lastLevel,
             initialColor = settings.lastColor,
+            initialSuperQueen = settings.lastSuperQueen,
             onDismiss = { newGameMode = null },
-            onStart = { m, color, level ->
-                app.settings.update { it.copy(lastLevel = level, lastColor = color) }
-                vm.newGame(m, color, level)
+            onStart = { m, color, level, superQueen ->
+                app.settings.update { it.copy(lastLevel = level, lastColor = color, lastSuperQueen = superQueen) }
+                vm.newGame(m, color, level, superQueen)
                 newGameMode = null
                 nav.go(Screen.Game)
             }

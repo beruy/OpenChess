@@ -28,7 +28,7 @@ fun OpenChessTheme(settings: AppSettings, content: @Composable () -> Unit) {
         ?: ThemePresets.all.firstOrNull { it.piecesId == settings.piecesId }
         ?: ThemePresets.all.firstOrNull { it.boardId == settings.boardId }
         ?: ThemePresets.all.first()
-    val physics = settings.boardId == "blackboard" || settings.piecesId.startsWith("phys")
+    val physics = settings.boardId == "blackboard" || settings.piecesId.startsWith("phys") || settings.piecesId.startsWith("duel")
 
     val scheme = if (dark) {
         val accent = preset.accentDark

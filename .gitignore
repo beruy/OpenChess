@@ -10,4 +10,5 @@ build/
 .kotlin/
 *.apk
 *.aab
+*.zip
 tools/physicists_svg/

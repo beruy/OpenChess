@@ -25,10 +25,12 @@ import com.berna.openchess.ui.screens.OpeningsScreen
 import com.berna.openchess.ui.screens.SettingsScreen
 import com.berna.openchess.ui.trainer.DrillScreen
 import com.berna.openchess.ui.trainer.StudyScreen
+import com.berna.openchess.ui.tri.TriGameScreen
 
 sealed interface Screen {
     data object Home : Screen
     data object Game : Screen
+    data object TriGame : Screen
     data object Openings : Screen
     data class OpeningDetail(val openingId: String) : Screen
     data class Study(val lineId: String) : Screen
@@ -72,6 +74,7 @@ fun AppRoot(app: OpenChessApp) {
             when (current) {
                 Screen.Home -> HomeScreen(app, gameVm, nav)
                 Screen.Game -> GameScreen(app, gameVm, nav)
+                Screen.TriGame -> TriGameScreen(app, nav)
                 Screen.Openings -> OpeningsScreen(app, nav)
                 is Screen.OpeningDetail -> OpeningDetailScreen(app, current.openingId, nav)
                 is Screen.Study -> StudyScreen(app, current.lineId, nav)

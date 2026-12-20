@@ -1,5 +1,6 @@
 package com.berna.openchess.chess
 
+import com.berna.openchess.chess.Piece.AMAZON
 import com.berna.openchess.chess.Piece.BISHOP
 import com.berna.openchess.chess.Piece.BLACK
 import com.berna.openchess.chess.Piece.EMPTY
@@ -66,7 +67,8 @@ class Position {
             if (f < 7 && sq + 9 < 64 && board[sq + 9] == bp) return true
         }
         val kn = Piece.make(by, KNIGHT)
-        for (t in Tables.knight[sq]) if (board[t] == kn) return true
+        val am = Piece.make(by, AMAZON)
+        for (t in Tables.knight[sq]) if (board[t] == kn || board[t] == am) return true
         val kg = Piece.make(by, KING)
         for (t in Tables.king[sq]) if (board[t] == kg) return true
         val rk = Piece.make(by, ROOK)
@@ -77,7 +79,7 @@ class Position {
             for (t in rays[d]) {
                 val p = board[t]
                 if (p != EMPTY) {
-                    if (p == rk || p == qn) return true
+                    if (p == rk || p == qn || p == am) return true
                     break
                 }
             }
@@ -86,7 +88,7 @@ class Position {
             for (t in rays[d]) {
                 val p = board[t]
                 if (p != EMPTY) {
-                    if (p == bs || p == qn) return true
+                    if (p == bs || p == qn || p == am) return true
                     break
                 }
             }
@@ -127,6 +129,10 @@ class Position {
                 BISHOP -> genSlides(list, from, 4, 8, them, capturesOnly)
                 ROOK -> genSlides(list, from, 0, 4, them, capturesOnly)
                 QUEEN -> genSlides(list, from, 0, 8, them, capturesOnly)
+                AMAZON -> {
+                    genSlides(list, from, 0, 8, them, capturesOnly)
+                    genJumps(list, from, Tables.knight[from], them, capturesOnly)
+                }
             }
         }
     }

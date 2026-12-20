@@ -8,6 +8,7 @@ Draws the "Physicists" piece sets as SVG and renders them to PNG for the app.
   Bishop = Galileo Galilei (telescope)
   Knight = Isaac Newton (apple)
   Pawn   = an atom
+  Super queen (Amazon, queen + knight) = Emmy Noether (coronet with a star, glasses)
 
 Two styles: "bust" (head and shoulders on a plinth, like a statue) and "head"
 (head only, on a round medallion). White pieces are marble, black pieces are bronze.
@@ -32,7 +33,8 @@ PALETTES = {
               detail="#F0E2CC", hair="#8A7A6A", hairdark="#6A5A4B", accent="#D9A632", glyph="#F0E2CC"),
 }
 
-GLYPHS = {"K": "\u265A", "Q": "\u265B", "R": "\u265C", "B": "\u265D", "N": "\u265E", "P": "\u265F"}
+GLYPHS = {"K": "\u265A", "Q": "\u265B", "R": "\u265C", "B": "\u265D", "N": "\u265E", "P": "\u265F",
+          "A": "\u265B\u265E"}
 
 
 def bumpy(cx, cy, rx, ry, a0, a1, n, out, rot=0.0):
@@ -105,7 +107,7 @@ def plinth(s, glyph, tower=False):
         s.path("M20,97 Q20,92 26,91 L74,91 Q80,92 80,97 Z", fill="shade")
         s.path("M28,91 L30,79 L70,79 L72,91 Z", fill="base")
         s.path("M24,79 Q24,75 30,75 L70,75 Q76,75 76,79 Z", fill="shade")
-    s.text(50, 90 if not tower else 92, glyph, 12)
+    s.text(50, 90 if not tower else 92, glyph, 12 if len(glyph) == 1 else 9.5)
 
 
 def shoulders(s, fill="shade", collar=None):
@@ -310,6 +312,42 @@ def tesla(s, cx=50, cy=36, crown_on=True):
     s.line(f"M{cx - 2.6},{cy + 16.2} L{cx + 2.6},{cy + 16.2}", sw=0.9)
 
 
+def noether(s, cx=50, cy=36, crown_on=True):
+    # Low bun behind the head, showing at the back.
+    s.ellipse(cx + 11, cy - 8, 6.5, 5.5, fill="hairdark", sw=1.6)
+    # Dark hair, parted in the middle and pulled back.
+    s.path(f"M{cx - 13},{cy + 6} Q{cx - 15},{cy - 9} {cx - 6},{cy - 13} Q{cx},{cy - 15} {cx + 6},{cy - 13} "
+           f"Q{cx + 15},{cy - 9} {cx + 13},{cy + 6} Z", fill="hairdark")
+    # Round face.
+    s.path(f"M{cx - 11.5},{cy - 1} Q{cx - 12.5},{cy + 13} {cx},{cy + 16} Q{cx + 12.5},{cy + 13} {cx + 11.5},{cy - 1} "
+           f"Q{cx + 9},{cy - 8} {cx + 3},{cy - 8.6} Q{cx + 1},{cy - 9} {cx},{cy - 10.4} Q{cx - 1},{cy - 9} {cx - 3},{cy - 8.6} "
+           f"Q{cx - 9},{cy - 8} {cx - 11.5},{cy - 1} Z", fill="base")
+    s.line(f"M{cx},{cy - 10.4} L{cx},{cy - 14} M{cx - 2},{cy - 10.6} Q{cx - 8},{cy - 12} {cx - 11},{cy - 3} "
+           f"M{cx + 2},{cy - 10.6} Q{cx + 8},{cy - 12} {cx + 11},{cy - 3}", stroke="deep", sw=0.9)
+    # Round glasses.
+    s.ellipse(cx - 4.9, cy + 4.4, 3.6, 3.3, fill="light", stroke="line", sw=1.2, extra='fill-opacity="0.35"')
+    s.ellipse(cx + 4.9, cy + 4.4, 3.6, 3.3, fill="light", stroke="line", sw=1.2, extra='fill-opacity="0.35"')
+    s.line(f"M{cx - 1.3},{cy + 4} Q{cx},{cy + 3} {cx + 1.3},{cy + 4} M{cx - 8.5},{cy + 3.8} L{cx - 11.3},{cy + 2.6} "
+           f"M{cx + 8.5},{cy + 3.8} L{cx + 11.3},{cy + 2.6}", stroke="line", sw=1.0)
+    eyes(s, cy + 4.5, 4.9, cx)
+    s.line(f"M{cx - 7.5},{cy + 0.2} Q{cx - 5},{cy - 0.8} {cx - 2.5},{cy + 0.2} M{cx + 7.5},{cy + 0.2} Q{cx + 5},{cy - 0.8} {cx + 2.5},{cy + 0.2}", sw=0.9)
+    s.line(f"M{cx - 0.2},{cy + 6.5} Q{cx - 1.6},{cy + 10} {cx - 1.4},{cy + 10.4} Q{cx},{cy + 11} {cx + 1.4},{cy + 10.4}", sw=1.0)
+    # Warm smile.
+    s.line(f"M{cx - 4},{cy + 12.6} Q{cx},{cy + 15} {cx + 4},{cy + 12.6}", sw=1.2)
+    if crown_on:
+        coronet(s, cx, cy - 11, 13, 4.6)
+        star(s, cx, cy - 20.5, 3.2)
+
+
+def star(s, cx, cy, r):
+    pts = []
+    for i in range(10):
+        a = math.radians(-90 + i * 36)
+        rr = r if i % 2 == 0 else r * 0.45
+        pts.append(f"{cx + rr * math.cos(a):.2f},{cy + rr * math.sin(a):.2f}")
+    s.path("M" + " L".join(pts) + " Z", fill="accent", sw=1.0)
+
+
 def atom(s, cx=50, cy=40, r=24):
     for rot in (0, 60, 120):
         s.add(f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * 0.36:.2f}" fill="none" stroke="{s.p["line"]}" '
@@ -356,6 +394,14 @@ def bust(kind, color):
         curie(s, 50, 34)
         s.end()
         plinth(s, g)
+    elif kind == "A":
+        shoulders(s, "shade", "v")
+        # Brooch at the collar.
+        neck(s, 48, 58, 5.5)
+        s.group(HEAD_ZOOM)
+        noether(s, 50, 35)
+        s.end()
+        plinth(s, g)
     elif kind == "N":
         shoulders(s, "shade", None)
         neck(s, 48, 58, 5.5)
@@ -399,6 +445,8 @@ def head(kind, color):
         einstein(s, 50, 50)
     elif kind == "Q":
         curie(s, 50, 52)
+    elif kind == "A":
+        noether(s, 50, 53)
     elif kind == "N":
         newton(s, 50, 48)
     elif kind == "B":
@@ -408,7 +456,7 @@ def head(kind, color):
     s.end()
     # Chess symbol badge.
     s.ellipse(80, 82, 11, 11, fill="base", sw=1.8)
-    s.text(80, 87, GLYPHS[kind], 13, fill="line")
+    s.text(80, 87 if kind != "A" else 85.5, GLYPHS[kind], 13 if kind != "A" else 8.5, fill="detail")
     return s
 
 
@@ -417,7 +465,7 @@ def main():
     os.makedirs(OUT_SVG, exist_ok=True)
     for style, fn in (("physbust", bust), ("physhead", head)):
         for color in "wb":
-            for kind in "KQRBNP":
+            for kind in "KQRBNPA":
                 svg = fn(kind, color).render()
                 name = f"{style}_{color}{kind.lower()}"
                 svg_path = os.path.join(OUT_SVG, name + ".svg")

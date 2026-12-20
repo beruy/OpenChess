@@ -17,6 +17,7 @@ object SpokenMoves {
         'R' -> "Rook"
         'B' -> "Bishop"
         'N' -> "Knight"
+        'A' -> "Super queen"
         else -> null
     }
 
@@ -66,7 +67,7 @@ object SpokenMoves {
         return if (p % 2 == 0) "$number. ${san(sanText)}" else san(sanText)
     }
 
-    private val SAN = Regex("^(O-O-O|O-O)([+#]?)$|^([KQRBN]?)([a-h]?)([1-8]?)(x?)([a-h][1-8])(?:=([QRBN]))?([+#]?)$")
+    private val SAN = Regex("^(O-O-O|O-O)([+#]?)$|^([KQRBNA]?)([a-h]?)([1-8]?)(x?)([a-h][1-8])(?:=([QRBN]))?([+#]?)$")
 
     /**
      * The recorded voice clips that make up a move, e.g. Nbxd7+ ->

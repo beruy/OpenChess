@@ -61,6 +61,7 @@ fun pieceName(piece: Int): String {
         Piece.ROOK -> "rook"
         Piece.QUEEN -> "queen"
         Piece.KING -> "king"
+        Piece.AMAZON -> "super queen"
         else -> ""
     }
     return "$color $type"

@@ -26,11 +26,21 @@ data class AppSettings(
     val speechRate: Float = 1f,
     val lastLevel: Int = 3,
     /** 0 = white, 1 = black, 2 = random. */
-    val lastColor: Int = 0
+    val lastColor: Int = 0,
+    /** Last game started with super queens (queen + knight) instead of queens. */
+    val lastSuperQueen: Boolean = false,
+    /** Women in Physics: Marie Curie as the queen and Chien-Shiung Wu as the knight. */
+    val curieQueen: Boolean = false,
+    /** Physicists' duel: the women play White (light pieces) or Black. */
+    val duelWomenWhite: Boolean = true,
+    /** Physicists' duel: who stands for king, queen, rook, bishop, knight and super queen. */
+    val duelWomen: List<String> = Duel.DEFAULT_WOMEN,
+    val duelMen: List<String> = Duel.DEFAULT_MEN
 ) {
     val preset: ThemePreset? get() = ThemePresets.byId(presetId)
     val board: BoardTheme get() = BoardThemes.byId(boardId)
-    val pieces: PieceSet get() = PieceSets.byId(piecesId)
+    val pieces: PieceSet
+        get() = if (piecesId.startsWith("duel")) Duel.forSettings(this) else PieceSets.resolve(piecesId, curieQueen)
 }
 
 class SettingsRepository(context: Context) {
@@ -55,7 +65,12 @@ class SettingsRepository(context: Context) {
             speakMoves = prefs.getBoolean("speakmoves", d.speakMoves),
             speechRate = prefs.getFloat("speechrate", d.speechRate),
             lastLevel = prefs.getInt("level", d.lastLevel),
-            lastColor = prefs.getInt("color", d.lastColor)
+            lastColor = prefs.getInt("color", d.lastColor),
+            lastSuperQueen = prefs.getBoolean("superqueen", d.lastSuperQueen),
+            curieQueen = prefs.getBoolean("curiequeen", d.curieQueen),
+            duelWomenWhite = prefs.getBoolean("duelwomenwhite", d.duelWomenWhite),
+            duelWomen = Duel.parseCast(prefs.getString("duelwomen", null), women = true),
+            duelMen = Duel.parseCast(prefs.getString("duelmen", null), women = false)
         )
     }
 
@@ -78,6 +93,11 @@ class SettingsRepository(context: Context) {
             .putFloat("speechrate", s.speechRate)
             .putInt("level", s.lastLevel)
             .putInt("color", s.lastColor)
+            .putBoolean("superqueen", s.lastSuperQueen)
+            .putBoolean("curiequeen", s.curieQueen)
+            .putBoolean("duelwomenwhite", s.duelWomenWhite)
+            .putString("duelwomen", s.duelWomen.joinToString(","))
+            .putString("duelmen", s.duelMen.joinToString(","))
             .apply()
     }
 

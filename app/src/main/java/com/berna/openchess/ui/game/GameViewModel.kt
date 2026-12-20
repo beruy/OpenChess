@@ -42,7 +42,8 @@ data class GameUi(
     val material: Int = 0,
     val opening: String? = null,
     val startMoveNumber: Int = 1,
-    val startsWithBlack: Boolean = false
+    val startsWithBlack: Boolean = false,
+    val startFen: String = com.berna.openchess.chess.Position.START_FEN
 )
 
 class GameViewModel(application: Application) : AndroidViewModel(application) {
@@ -102,7 +103,10 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
 
     // ------------------------------------------------------------------ new game / restore
 
-    fun newGame(newMode: GameMode, color: Int, newLevel: Int) {
+    /** "Super queen" for that variant, null for standard chess. */
+    val variantName: String? get() = Game.variantOf(ui.startFen)
+
+    fun newGame(newMode: GameMode, color: Int, newLevel: Int, superQueen: Boolean = false) {
         cancelEngine()
         mode = newMode
         humanColor = when (color) {
@@ -112,7 +116,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
         level = newLevel.coerceIn(1, 10)
         flipped = newMode == GameMode.COMPUTER && humanColor == Piece.BLACK
-        game = Game()
+        game = Game(if (superQueen) Game.SUPER_QUEEN_FEN else com.berna.openchess.chess.Position.START_FEN)
         clearSelection()
         hint = null
         showResult = false
@@ -344,7 +348,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             material = material,
             opening = if (game.isStandardStart) app.openings.identify(game.sans) else null,
             startMoveNumber = start.fullmove,
-            startsWithBlack = start.side == Piece.BLACK
+            startsWithBlack = start.side == Piece.BLACK,
+            startFen = game.startFen
         )
     }
 

@@ -18,9 +18,16 @@ class PieceSet(
     }
 
     fun drawable(color: Int, type: Int): Int = drawable(Piece.make(color, type))
+
+    /** A copy with other pictures for one piece type (used for the Curie/Wu swap). */
+    fun replacing(newId: String, type: Int, whiteRes: Int, blackRes: Int): PieceSet {
+        val w = white.copyOf().also { it[type - 1] = whiteRes }
+        val b = black.copyOf().also { it[type - 1] = blackRes }
+        return PieceSet(newId, name, author, license, w, b)
+    }
 }
 
-enum class BoardStyle { PLAIN, BLACKBOARD }
+enum class BoardStyle { PLAIN, BLACKBOARD, EMERALD }
 
 data class BoardTheme(
     val id: String,
@@ -55,6 +62,12 @@ object BoardThemes {
             lastMove = Color(0x55FFF4B0), selected = Color(0x88FFF4B0),
             coordLight = Color(0xCCF4F1E4), coordDark = Color(0xCCF4F1E4),
             style = BoardStyle.BLACKBOARD
+        ),
+        BoardTheme(
+            "emerald", "Emerald and gold", Color(0xFF9BBEA8), Color(0xFF2C665A),
+            lastMove = Color(0x66F2D27A), selected = Color(0x99F2D27A),
+            coordLight = Color(0xFF6B5428), coordDark = Color(0xFFE9CF8E),
+            style = BoardStyle.EMERALD
         )
     )
 
@@ -85,20 +98,79 @@ object ThemePresets {
         ThemePreset("physics", "Physics", "Blackboard with Einstein, Curie, Newton, Galileo, Tesla and atoms",
             "blackboard", "physbust", Color(0xFF2F6F52), Color(0xFFF2D46B)),
         ThemePreset("physics-medals", "Physics medallions", "Marble board with the physicists' heads",
-            "marble", "physhead", Color(0xFF7A6A4F), Color(0xFFE7CF95))
+            "marble", "physhead", Color(0xFF7A6A4F), Color(0xFFE7CF95)),
+        ThemePreset("women-physics", "Women in Physics", "Blackboard with Meitner, Wu, Rubin, Goeppert Mayer, Curie and stars",
+            "blackboard", "physwbust", Color(0xFF6B4A8A), Color(0xFFD9B8F2)),
+        ThemePreset("women-physics-medals", "Women in Physics medallions", "Lavender board with the physicists' heads",
+            "purple", "physwhead", Color(0xFF6A4FA3), Color(0xFFC9B3F0)),
+        ThemePreset("duel", "Women vs Men", "Women physicists against men physicists; you choose who is who",
+            "blackboard", "duelbust", Color(0xFF8A4A6B), Color(0xFFF0B8D4)),
+        ThemePreset("duel-medals", "Women vs Men medallions", "The duel with the physicists' heads on marble",
+            "marble", "duelhead", Color(0xFF7A4F6A), Color(0xFFE7B9D3)),
+        ThemePreset("collector-physics", "Physics collector", "Emerald board with ivory and bronze busts of the physicists",
+            "emerald", "colphys", Color(0xFF2C665A), Color(0xFFE9CF8E)),
+        ThemePreset("collector-women", "Women in Physics collector", "Emerald board with ivory and bronze busts of women physicists",
+            "emerald", "colwomen", Color(0xFF2C665A), Color(0xFFE9CF8E)),
+        ThemePreset("collector-duel", "Women vs Men collector", "The duel with ivory and bronze busts; you choose who is who",
+            "emerald", "duelcbust", Color(0xFF2C665A), Color(0xFFE9CF8E)),
+        ThemePreset("collector-duel-medals", "Women vs Men collector medallions", "The duel with gold-framed medallions",
+            "emerald", "duelchead", Color(0xFF2C665A), Color(0xFFE9CF8E))
     )
 
     fun byId(id: String): ThemePreset? = all.firstOrNull { it.id == id }
 }
 
-/** Who is who in the physics sets. */
+/** One row of a "Who is who" list: the piece type, the person (or object) and why. */
+data class LegendEntry(val type: Int, val who: String, val about: String)
+
+/**
+ * Who is who in a physics piece set, or null for the other sets. [curieQueen] swaps
+ * Chien-Shiung Wu and Marie Curie in the Women in Physics sets.
+ */
+fun physicsLegend(piecesId: String, curieQueen: Boolean = false): List<LegendEntry>? = when (piecesId) {
+    "physbust", "physhead", "colphys", "colphyshead" -> PHYSICS_LEGEND
+    "physwbust", "physwhead", "colwomen", "colwomenhead" -> if (curieQueen) WOMEN_PHYSICS_LEGEND_CURIE_QUEEN else WOMEN_PHYSICS_LEGEND
+    else -> null
+}
+
+private val NOETHER = LegendEntry(
+    Piece.AMAZON, "Emmy Noether",
+    "Symmetry and conservation laws (Noether's theorem). The super queen, only in the Super queen game."
+)
+private val WU = "Chien-Shiung Wu"
+private const val WU_ABOUT = "\"The First Lady of Physics\". Her experiment showed that nature can tell left from right (parity is not conserved)."
+private const val CURIE = "Marie Curie"
+private const val CURIE_ABOUT = "Radioactivity; the only person with Nobel prizes in two sciences."
+
+/** Who is who in the Women in Physics sets. */
+val WOMEN_PHYSICS_LEGEND = listOf(
+    LegendEntry(Piece.KING, "Lise Meitner", "Explained nuclear fission."),
+    LegendEntry(Piece.QUEEN, WU, WU_ABOUT),
+    LegendEntry(Piece.ROOK, "Vera Rubin", "Galaxy rotation and the evidence for dark matter (the spiral galaxy)."),
+    LegendEntry(Piece.BISHOP, "Maria Goeppert Mayer", "The nuclear shell model (the nested shells)."),
+    LegendEntry(Piece.KNIGHT, CURIE, "$CURIE_ABOUT The glowing tube holds radium."),
+    LegendEntry(Piece.PAWN, "A star marked H", "Cecilia Payne-Gaposchkin showed that stars are made mostly of hydrogen."),
+    NOETHER
+)
+
+/** The same set with Marie Curie as the queen and Chien-Shiung Wu as the knight. */
+val WOMEN_PHYSICS_LEGEND_CURIE_QUEEN = WOMEN_PHYSICS_LEGEND.map {
+    when (it.type) {
+        Piece.QUEEN -> LegendEntry(Piece.QUEEN, CURIE, CURIE_ABOUT)
+        Piece.KNIGHT -> LegendEntry(Piece.KNIGHT, WU, "$WU_ABOUT The hand mirror stands for that experiment.")
+        else -> it
+    }
+}
+
+/** Who is who in the Physics sets. */
 val PHYSICS_LEGEND = listOf(
-    "King" to "Albert Einstein — relativity, E = mc²",
-    "Queen" to "Marie Curie — radioactivity, two Nobel prizes",
-    "Rook" to "Nikola Tesla — alternating current (and his Wardenclyffe Tower)",
-    "Bishop" to "Galileo Galilei — the telescope, which he points along the diagonal",
-    "Knight" to "Isaac Newton — gravity and the laws of motion (with his apple)",
-    "Pawn" to "An atom — small, many, and full of potential"
+    LegendEntry(Piece.KING, "Albert Einstein", "Relativity, E = mc²."),
+    LegendEntry(Piece.QUEEN, CURIE, CURIE_ABOUT),
+    LegendEntry(Piece.ROOK, "Nikola Tesla", "Alternating current (the lightning, and his Wardenclyffe Tower)."),
+    LegendEntry(Piece.BISHOP, "Galileo Galilei", "The telescope, which he points along the diagonal."),
+    LegendEntry(Piece.KNIGHT, "Isaac Newton", "Gravity and the laws of motion (the apple)."),
+    LegendEntry(Piece.PAWN, "An atom", "Small, many, and full of potential."),
+    NOETHER
 )
 
 /** Faint chalk formulas drawn on the blackboard board. */

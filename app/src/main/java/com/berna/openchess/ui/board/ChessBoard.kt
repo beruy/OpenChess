@@ -138,7 +138,7 @@ fun ChessBoard(
         val resources = LocalContext.current.resources
         val bitmaps = remember(pieces.id) {
             HashMap<Int, ImageBitmap>().apply {
-                for (c in 0..1) for (t in 1..6) {
+                for (c in 0..1) for (t in 1..7) {
                     put(Piece.make(c, t), ImageBitmap.imageResource(resources, pieces.drawable(c, t)))
                 }
             }
@@ -289,6 +289,10 @@ private fun castlingRookMove(m: Int): Pair<Int, Int>? {
 }
 
 private fun DrawScope.drawSquares(theme: BoardTheme, flipped: Boolean, sq: Float) {
+    if (theme.style == BoardStyle.EMERALD) {
+        drawEmerald(sq)
+        return
+    }
     drawRect(theme.dark)
     for (y in 0 until 8) for (x in 0 until 8) {
         if ((x + y) % 2 == 0) drawRect(theme.light, Offset(x * sq, y * sq), Size(sq, sq))
@@ -356,4 +360,28 @@ private fun DrawScope.drawArrow(fromTl: Offset, toTl: Offset, sq: Float, color: 
         moveTo(b.x, b.y); lineTo(left.x, left.y); lineTo(right.x, right.y); close()
     }
     drawPath(path, color)
+}
+
+/** Emerald squares, each with a soft diagonal sheen, a dark vignette and a thin gold frame. */
+private val EMERALD_LIGHT = listOf(Color(0xFFA6C8B2), Color(0xFF8FB49F))
+private val EMERALD_DARK = listOf(Color(0xFF357364), Color(0xFF23584D))
+private val GOLD_LINE = listOf(Color(0xFF96703C), Color(0xFFFFE2A0), Color(0xFFAA763E), Color(0xFFEFCF8A), Color(0xFF916938))
+
+private fun DrawScope.drawEmerald(sq: Float) {
+    for (y in 0 until 8) for (x in 0 until 8) {
+        val tl = Offset(x * sq, y * sq)
+        val colors = if ((x + y) % 2 == 0) EMERALD_LIGHT else EMERALD_DARK
+        drawRect(Brush.linearGradient(colors, start = tl, end = tl + Offset(sq * 0.74f, sq)), tl, Size(sq, sq))
+    }
+    drawRect(
+        Brush.radialGradient(
+            0.53f to Color(0x00001410), 1f to Color(0x30001410),
+            center = Offset(size.width / 2, size.height / 2), radius = size.minDimension * 0.72f
+        )
+    )
+    val w = sq * 0.035f
+    drawRect(
+        Brush.linearGradient(GOLD_LINE, start = Offset.Zero, end = Offset(size.width, size.height * 0.6f)),
+        Offset(w / 2, w / 2), Size(size.width - w, size.height - w), style = Stroke(w)
+    )
 }

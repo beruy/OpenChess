@@ -68,7 +68,7 @@ object Notation {
         return parseLoose(pos, want.replace("x", ""), legal)
     }
 
-    private val LOOSE = Regex("^([NBRQK])?([a-h])?([1-8])?([a-h][1-8])=?([NBRQ])?$")
+    private val LOOSE = Regex("^([NBRQKA])?([a-h])?([1-8])?([a-h][1-8])=?([NBRQ])?$")
 
     /** Accepts SAN with extra disambiguation (Rad1 where Rd1 is enough) or a missing "x". */
     private fun parseLoose(pos: Position, text: String, legal: IntArray): Int {

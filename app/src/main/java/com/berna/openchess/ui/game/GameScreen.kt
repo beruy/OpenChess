@@ -24,6 +24,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Undo
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.SwapVert
@@ -63,6 +64,8 @@ import com.berna.openchess.ui.components.AudioCheckboxes
 import com.berna.openchess.ui.components.CapturedRow
 import com.berna.openchess.ui.components.PromotionDialog
 import com.berna.openchess.ui.components.ScreenHeader
+import com.berna.openchess.ui.components.WhoIsWhoDialog
+import com.berna.openchess.ui.components.hasWhoIsWho
 import com.berna.openchess.ui.theme.HintBlue
 
 @Composable
@@ -72,11 +75,16 @@ fun GameScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
     val context = LocalContext.current
     var showNewGame by remember { mutableStateOf(false) }
     var confirmResign by remember { mutableStateOf(false) }
+    var showWhoIsWho by remember { mutableStateOf(false) }
 
-    val title = if (vm.mode == GameMode.COMPUTER) "Computer · level ${vm.level} (${vm.levelName})" else "Two players"
+    val title = (if (vm.mode == GameMode.COMPUTER) "Computer · level ${vm.level} (${vm.levelName})" else "Two players") +
+        (vm.variantName?.let { " · $it" } ?: "")
 
     Column(Modifier.fillMaxSize()) {
         ScreenHeader(title, onBack = { nav.back() }) {
+            if (hasWhoIsWho(settings.piecesId)) {
+                IconButton(onClick = { showWhoIsWho = true }) { Icon(Icons.Filled.Info, contentDescription = "Who is who") }
+            }
             IconButton(onClick = { vm.flip() }) { Icon(Icons.Filled.SwapVert, contentDescription = "Flip board") }
             IconButton(onClick = {
                 val send = Intent(Intent.ACTION_SEND).apply {
@@ -136,6 +144,8 @@ fun GameScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
         PromotionDialog(settings.pieces, ui.sideToMove, onChoose = { t -> vm.choosePromotion(t) }, onDismiss = { vm.cancelPromotion() })
     }
 
+    if (showWhoIsWho) WhoIsWhoDialog(app) { showWhoIsWho = false }
+
     if (confirmResign) {
         AlertDialog(
             onDismissRequest = { confirmResign = false },
@@ -167,10 +177,11 @@ fun GameScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
             initialMode = vm.mode,
             initialLevel = vm.level,
             initialColor = settings.lastColor,
+            initialSuperQueen = settings.lastSuperQueen,
             onDismiss = { showNewGame = false },
-            onStart = { m, color, level ->
-                app.settings.update { it.copy(lastLevel = level, lastColor = color) }
-                vm.newGame(m, color, level)
+            onStart = { m, color, level, superQueen ->
+                app.settings.update { it.copy(lastLevel = level, lastColor = color, lastSuperQueen = superQueen) }
+                vm.newGame(m, color, level, superQueen)
                 showNewGame = false
             }
         )

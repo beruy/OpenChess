@@ -13,8 +13,9 @@ import kotlin.math.max
  * Scores are in centipawns from the side to move's point of view.
  */
 object Evaluator {
-    val VALUE = intArrayOf(0, 100, 320, 330, 500, 900, 0)
-    private val PHASE = intArrayOf(0, 0, 1, 1, 2, 4, 0)
+    /** Index = piece type; the last entry is the super queen (queen + knight). */
+    val VALUE = intArrayOf(0, 100, 320, 330, 500, 900, 0, 1250)
+    private val PHASE = intArrayOf(0, 0, 1, 1, 2, 4, 0, 4)
 
     // Tables are written from White's side with a8 first (as printed), index = (7 - rank) * 8 + file.
     private val PAWN_T = intArrayOf(
@@ -87,7 +88,9 @@ object Evaluator {
         -30, -30, 0, 0, 0, 0, -30, -30,
         -50, -30, -30, -30, -30, -30, -30, -50
     )
-    private val PST = arrayOf(IntArray(64), PAWN_T, KNIGHT_T, BISHOP_T, ROOK_T, QUEEN_T, KING_MG)
+    // The super queen likes the centre like a knight does, but less strongly.
+    private val AMAZON_T = IntArray(64) { (QUEEN_T[it] + KNIGHT_T[it]) / 2 }
+    private val PST = arrayOf(IntArray(64), PAWN_T, KNIGHT_T, BISHOP_T, ROOK_T, QUEEN_T, KING_MG, AMAZON_T)
 
     private val PASSED_MG = intArrayOf(0, 5, 10, 15, 25, 40, 60, 0)
     private val PASSED_EG = intArrayOf(0, 10, 20, 35, 60, 100, 150, 0)

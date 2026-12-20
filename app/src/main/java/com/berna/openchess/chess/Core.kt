@@ -12,6 +12,8 @@ object Piece {
     const val ROOK = 4
     const val QUEEN = 5
     const val KING = 6
+    /** The super queen (also called the Amazon): moves like a queen or a knight. */
+    const val AMAZON = 7
 
     const val WHITE = 0
     const val BLACK = 1
@@ -20,8 +22,8 @@ object Piece {
     fun type(p: Int): Int = p and 7
     fun color(p: Int): Int = p shr 3
 
-    /** Upper-case letter used in SAN and FEN ("P" for pawns). */
-    fun letter(type: Int): Char = " PNBRQK"[type]
+    /** Upper-case letter used in SAN and FEN ("P" for pawns, "A" for the super queen). */
+    fun letter(type: Int): Char = " PNBRQKA"[type]
 
     fun fenChar(p: Int): Char {
         val c = letter(type(p))
@@ -36,6 +38,7 @@ object Piece {
             'R' -> ROOK
             'Q' -> QUEEN
             'K' -> KING
+            'A' -> AMAZON
             else -> return EMPTY
         }
         return make(if (ch.isUpperCase()) WHITE else BLACK, type)
@@ -48,6 +51,7 @@ object Piece {
         'Q' -> QUEEN
         'K' -> KING
         'P' -> PAWN
+        'A' -> AMAZON
         else -> EMPTY
     }
 }
@@ -175,7 +179,7 @@ object Zobrist {
 
     init {
         val rnd = java.util.Random(0x0C0FFEE5EEDL)
-        piece = Array(15) { LongArray(64) { rnd.nextLong() } }
+        piece = Array(16) { LongArray(64) { rnd.nextLong() } }
         castle = LongArray(16) { rnd.nextLong() }
         epFile = LongArray(8) { rnd.nextLong() }
         side = rnd.nextLong()
