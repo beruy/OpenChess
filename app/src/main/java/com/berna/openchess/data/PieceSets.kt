@@ -59,7 +59,9 @@ object PieceSets {
         Duel.collectorSet("colwomen", "Women in Physics (collector busts)", 'b', WOMEN_CAST, "star"),
         Duel.collectorSet("colwomenhead", "Women in Physics (collector medallions)", 'h', WOMEN_CAST, "star"),
         Duel.pieceSet("duelcbust", "Physicists' duel (collector busts)", 'c', true, Duel.DEFAULT_WOMEN, Duel.DEFAULT_MEN),
-        Duel.pieceSet("duelchead", "Physicists' duel (collector medallions)", 'm', true, Duel.DEFAULT_WOMEN, Duel.DEFAULT_MEN)
+        Duel.pieceSet("duelchead", "Physicists' duel (collector medallions)", 'm', true, Duel.DEFAULT_WOMEN, Duel.DEFAULT_MEN),
+        // Opens after three wins at level 5 (see AppSettings.nobelUnlocked).
+        Nobel.pieceSet(Nobel.DEFAULT_WHITE, Nobel.DEFAULT_BLACK)
     )
 
     fun byId(id: String): PieceSet = all.firstOrNull { it.id == id } ?: all[0]

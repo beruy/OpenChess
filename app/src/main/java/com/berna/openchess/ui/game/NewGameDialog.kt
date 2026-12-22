@@ -22,7 +22,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.berna.openchess.data.AppSettings
 import com.berna.openchess.data.GameMode
+import com.berna.openchess.ui.components.LevelPicker
 import com.berna.openchess.engine.Levels
 import kotlin.math.roundToInt
 
@@ -33,13 +35,14 @@ fun NewGameDialog(
     initialLevel: Int,
     initialColor: Int,
     initialSuperQueen: Boolean,
+    settings: AppSettings,
     onDismiss: () -> Unit,
     onStart: (mode: GameMode, color: Int, level: Int, superQueen: Boolean) -> Unit
 ) {
     var superQueen by remember { mutableStateOf(initialSuperQueen) }
     var mode by remember { mutableStateOf(initialMode) }
     var color by remember { mutableIntStateOf(initialColor.coerceIn(0, 2)) }
-    var level by remember { mutableFloatStateOf(initialLevel.coerceIn(1, 10).toFloat()) }
+    var level by remember { mutableIntStateOf(initialLevel.coerceIn(1, settings.maxLevel)) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -73,24 +76,7 @@ fun NewGameDialog(
                             FilterChip(selected = color == value, onClick = { color = value }, label = { Text(label) })
                         }
                     }
-                    val lv = Levels.get(level.roundToInt())
-                    Text(
-                        "Level ${lv.number}: ${lv.name}",
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.SemiBold
-                    )
-                    Slider(
-                        value = level,
-                        onValueChange = { level = it },
-                        valueRange = 1f..10f,
-                        steps = 8,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    Text(
-                        levelDescription(lv.number),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
+                    LevelPicker(level, { level = it }, settings, ::levelDescription)
                 } else {
                     Text(
                         "White and Black take turns on this device. Turn on \"Flip board after each move\" " +
@@ -101,7 +87,7 @@ fun NewGameDialog(
             }
         },
         confirmButton = {
-            Button(onClick = { onStart(mode, color, level.roundToInt(), superQueen) }) { Text("Start") }
+            Button(onClick = { onStart(mode, color, level, superQueen) }) { Text("Start") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
     )

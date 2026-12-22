@@ -47,10 +47,16 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import android.content.Intent
+import android.content.pm.ApplicationInfo
+import androidx.compose.ui.draw.alpha
+import com.berna.openchess.data.AppSettings
+import com.berna.openchess.data.Nobel
+import com.berna.openchess.engine.Levels
 import com.berna.openchess.OpenChessApp
 import com.berna.openchess.audio.Narrator
 import com.berna.openchess.chess.Piece
 import com.berna.openchess.data.SpeechScript
+import com.berna.openchess.data.BoardStyle
 import com.berna.openchess.data.BoardTheme
 import com.berna.openchess.data.BoardThemes
 import com.berna.openchess.data.DarkMode
@@ -71,6 +77,8 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
     val s by app.settings.state.collectAsState()
     val context = LocalContext.current
     var confirmReset by remember { mutableStateOf(false) }
+    var confirmProgressReset by remember { mutableStateOf(false) }
+    var confirmFrame by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize()) {
         ScreenHeader("Themes and settings", onBack = { nav.back() })
@@ -83,7 +91,10 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
         ) {
             Section("Themes")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                for (p in ThemePresets.all) PresetCard(p, s.presetId == p.id) { app.settings.applyPreset(p) }
+                for (p in ThemePresets.all) {
+                    val locked = p.piecesId == Nobel.PIECES_ID && !s.nobelUnlocked
+                    PresetCard(p, s.presetId == p.id, locked) { if (!locked) app.settings.applyPreset(p) }
+                }
             }
             if (s.presetId == "custom") {
                 Text("Custom mix of board and pieces.", style = MaterialTheme.typography.bodySmall,
@@ -94,20 +105,27 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 for (b in BoardThemes.all) BoardSwatch(b, s.boardId == b.id) { app.settings.setBoard(b.id) }
             }
+            if (s.board.style == BoardStyle.STOCKHOLM) {
+                Toggle("Show the Stockholm frame (gold stars and laurels)", s.stockholmFrame) { v ->
+                    if (v) confirmFrame = true else app.settings.update { it.copy(stockholmFrame = false) }
+                }
+            }
 
             Section("Pieces")
             for (set in PieceSets.all) {
                 val chosen = s.piecesId == set.id
+                val locked = set.id == Nobel.PIECES_ID && !s.nobelUnlocked
                 Surface(
                     shape = RoundedCornerShape(14.dp),
                     color = if (chosen) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainer,
                     border = if (chosen) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clickable { app.settings.setPieces(set.id) }
+                        .clickable(enabled = !locked) { app.settings.setPieces(set.id) }
                 ) {
-                    Column(Modifier.padding(12.dp)) {
+                    Column(Modifier.padding(12.dp).alpha(if (locked) 0.55f else 1f)) {
                         Text(set.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                        if (locked) LockedNote(s)
                         Row(Modifier.horizontalScroll(rememberScrollState()).padding(vertical = 6.dp)) {
                             for (t in listOf(Piece.KING, Piece.QUEEN, Piece.ROOK, Piece.BISHOP, Piece.KNIGHT, Piece.PAWN, Piece.AMAZON)) {
                                 PieceImage(set, Piece.make(Piece.WHITE, t), 48.dp)
@@ -195,10 +213,50 @@ fun SettingsScreen(app: OpenChessApp, nav: Navigator) {
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
+            Section("Progress against the computer")
+            ProgressTable(s)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(onClick = { confirmProgressReset = true }) { Text("Reset level progress") }
+            }
+            val debuggable = (context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
+            if (debuggable) {
+                Toggle("Open every level and the Nobel pieces (debug builds only)", s.unlockAll) { v ->
+                    app.settings.update { it.copy(unlockAll = v) }
+                }
+            }
+
             Section("Opening practice")
             OutlinedButton(onClick = { confirmReset = true }) { Text("Reset opening progress") }
             Spacer(Modifier.height(24.dp))
         }
+    }
+
+    if (confirmFrame) {
+        AlertDialog(
+            onDismissRequest = { confirmFrame = false },
+            title = { Text("Show the Stockholm frame?") },
+            text = {
+                Text(
+                    "A night-blue frame with gold stars and laurel branches is drawn around the board. " +
+                        "It takes about 16% of the board's width, so the squares and pieces get smaller. " +
+                        "You can turn it off here at any time."
+                )
+            },
+            confirmButton = {
+                Button(onClick = { app.settings.update { it.copy(stockholmFrame = true) }; confirmFrame = false }) { Text("Show the frame") }
+            },
+            dismissButton = { TextButton(onClick = { confirmFrame = false }) { Text("Cancel") } }
+        )
+    }
+
+    if (confirmProgressReset) {
+        AlertDialog(
+            onDismissRequest = { confirmProgressReset = false },
+            title = { Text("Reset level progress?") },
+            text = { Text("All wins are forgotten: only level 1 stays open, and the Nobel laureates pieces lock again.") },
+            confirmButton = { Button(onClick = { app.settings.resetProgress(); confirmProgressReset = false }) { Text("Reset") } },
+            dismissButton = { TextButton(onClick = { confirmProgressReset = false }) { Text("Cancel") } }
+        )
     }
 
     if (confirmReset) {
@@ -246,7 +304,7 @@ private fun MiniBoard(theme: BoardTheme, modifier: Modifier) {
 }
 
 @Composable
-private fun PresetCard(p: ThemePreset, chosen: Boolean, onClick: () -> Unit) {
+private fun PresetCard(p: ThemePreset, chosen: Boolean, locked: Boolean, onClick: () -> Unit) {
     val board = BoardThemes.byId(p.boardId)
     val pieces = PieceSets.byId(p.piecesId)
     Surface(
@@ -257,7 +315,7 @@ private fun PresetCard(p: ThemePreset, chosen: Boolean, onClick: () -> Unit) {
             .widthIn(min = 150.dp, max = 220.dp)
             .clickable(onClick = onClick)
     ) {
-        Column(Modifier.padding(10.dp)) {
+        Column(Modifier.padding(10.dp).alpha(if (locked) 0.55f else 1f)) {
             Box(Modifier.size(width = 196.dp, height = 98.dp)) {
                 MiniBoard(board, Modifier.size(196.dp, 98.dp).background(board.dark, RoundedCornerShape(8.dp)))
                 Row(Modifier.padding(top = 25.dp, start = 4.dp)) {
@@ -271,7 +329,51 @@ private fun PresetCard(p: ThemePreset, chosen: Boolean, onClick: () -> Unit) {
             Text(p.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
             Text(p.description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.width(196.dp))
+            if (locked) Text("🔒 Locked", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
         }
+    }
+}
+
+@Composable
+private fun LockedNote(s: AppSettings) {
+    val need = AppSettings.WINS_TO_PASS
+    Text(
+        "🔒 Opens after $need wins against the computer at level ${AppSettings.NOBEL_LEVEL} " +
+            "(${minOf(s.winsAt(AppSettings.NOBEL_LEVEL), need)} of $need so far).",
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.primary
+    )
+}
+
+/** Each level with its wins: passed, open, or still locked. */
+@Composable
+private fun ProgressTable(s: AppSettings) {
+    val need = AppSettings.WINS_TO_PASS
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(
+            "Each level opens after $need wins at the level before. $need wins at level ${AppSettings.NOBEL_LEVEL} " +
+                "also open the Nobel laureates pieces. Wins in ordinary chess and in Tri-Level Chess both count.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        for (lv in Levels.all) {
+            val wins = s.winsAt(lv.number)
+            val state = when {
+                lv.number > s.maxLevel -> "🔒 locked"
+                wins >= need -> "✓ passed · $wins wins"
+                else -> "open · $wins of $need wins"
+            }
+            Row(Modifier.fillMaxWidth()) {
+                Text("Level ${lv.number}: ${lv.name}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                Text(state, style = MaterialTheme.typography.bodyMedium,
+                    color = if (lv.number > s.maxLevel) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.primary)
+            }
+        }
+        Text(
+            if (s.nobelUnlocked) "Nobel laureates pieces: open." else "Nobel laureates pieces: 🔒 locked.",
+            style = MaterialTheme.typography.bodyMedium,
+            fontWeight = FontWeight.SemiBold
+        )
     }
 }
 

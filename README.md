@@ -81,6 +81,23 @@ colour, and turns each bust into a gold-framed medallion with the person's sign 
 two duel sets, in which Jocelyn Bell Burnell (radio pulsars) can also be chosen. They come with the
 *Emerald and gold* board: emerald squares with a soft sheen and a thin gold frame.
 
+### Nobel laureates and the level ladder
+
+The *Nobel laureates* pieces include every Nobel laureate in physics, 1901–2026 (230 people;
+`tools/nobel_laureates.csv`). Any laureate can stand for any piece, on either side: White pieces
+are ivory busts, Black pieces bronze. *Who is who* shows each laureate's prize year and what the
+prize was for, and has a searchable list for choosing. Only the busts ship with the app; the crown
+and the plinth emblem are added on the device (`data/Nobel.kt`, prepared by `tools/nobel_pieces.py`).
+
+They come with the *Stockholm* board, designed for them with ChatGPT: pale blue and sapphire squares
+with a night-blue and gold edge.
+
+The series is earned by playing. Against the computer only level 1 is open at first; three wins at
+a level open the next one, and three wins at level 5 open the Nobel laureates pieces. Wins in
+ordinary chess and in Tri-Level Chess both count, a game counts once even if moves are taken back,
+and *Settings → Progress against the computer* shows each level. Debug builds have a switch that
+opens everything, for testing.
+
 ### Physicists' duel: women vs men
 
 Women physicists play against men physicists. In Settings (or the *Who is who* window) you choose

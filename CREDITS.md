@@ -21,6 +21,12 @@ The 40 parts in `tools/collector_parts/` (busts, pawns, crowns and emblems) and 
 interpretations. `tools/collector_pieces.py` assembles them into the piece pictures. Released with the
 app under GPL-3.0.
 
+## Nobel laureates
+
+The list of laureates and prize years follows nobelprize.org; the one-line summaries of each prize
+are our own wording. The busts and the colours of the *Stockholm* board are made with ChatGPT for
+this project; the portraits are artistic interpretations.
+
 ## Voice and sounds
 
 The spoken lessons in `app/src/main/assets/voice/` were generated with

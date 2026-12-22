@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -26,6 +27,7 @@ import androidx.compose.material.icons.automirrored.filled.HelpOutline
 import androidx.compose.material.icons.automirrored.filled.Undo
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.SwapVert
 import androidx.compose.material.icons.filled.ViewInAr
 import androidx.compose.material3.AlertDialog
@@ -68,6 +70,7 @@ import com.berna.openchess.tri.TriRules
 import com.berna.openchess.ui.Navigator
 import com.berna.openchess.ui.components.AudioCheckboxes
 import com.berna.openchess.ui.components.CapturedRow
+import com.berna.openchess.ui.components.LevelPicker
 import com.berna.openchess.ui.components.PromotionDialog
 import com.berna.openchess.ui.components.ScreenHeader
 import kotlin.math.roundToInt
@@ -80,7 +83,8 @@ fun TriGameScreen(app: OpenChessApp, nav: Navigator) {
     var showNewGame by remember { mutableStateOf(ui.texts.isEmpty() && !ui.outcome.isOver) }
     var showRules by remember { mutableStateOf(false) }
     var confirmResign by remember { mutableStateOf(false) }
-    var show3d by remember { mutableStateOf(app.triGames.show3d) }
+    var main3d by remember { mutableStateOf(app.triGames.main3d) }
+    val show3d = true
 
     val marks = TriMarks(
         selected = vm.selected,
@@ -102,8 +106,11 @@ fun TriGameScreen(app: OpenChessApp, nav: Navigator) {
             IconButton(onClick = { showRules = true }) {
                 Icon(Icons.AutoMirrored.Filled.HelpOutline, contentDescription = "How to play")
             }
-            IconButton(onClick = { show3d = !show3d; app.triGames.show3d = show3d }) {
-                Icon(Icons.Filled.ViewInAr, contentDescription = if (show3d) "Hide the 3D view" else "Show the 3D view")
+            IconButton(onClick = { main3d = !main3d; app.triGames.main3d = main3d }) {
+                Icon(
+                    if (main3d) Icons.Filled.Layers else Icons.Filled.ViewInAr,
+                    contentDescription = if (main3d) "Flat levels in the middle" else "3D view in the middle"
+                )
             }
             IconButton(onClick = { vm.flip() }) { Icon(Icons.Filled.SwapVert, contentDescription = "Flip the boards") }
         }
@@ -165,7 +172,77 @@ fun TriGameScreen(app: OpenChessApp, nav: Navigator) {
                 }
             }
 
-            if (maxOf(stairUnit, tallUnit) < minUnit) {
+            // The 3D view, playable: tap a piece, then a square; drag to turn.
+            val play3d: @Composable (Modifier) -> Unit = { m ->
+                Card(
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+                    modifier = m
+                ) {
+                    Box(Modifier.fillMaxSize()) {
+                        Tri3DView(
+                            ui.position, marks, settings.board, settings.pieces, vm.flipped,
+                            Modifier.fillMaxSize().padding(6.dp),
+                            onCell = vm::onCellTap, onPin = vm::onPinTap
+                        )
+                        Text(
+                            "Drag to turn · tap a piece, then a square" +
+                                if (vm.rules.movableBoards) " · pick up attack boards by their handles on the levels" else "",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.align(Alignment.BottomStart).padding(10.dp)
+                        )
+                    }
+                }
+            }
+            val statusOverlay: @Composable () -> Unit = {
+                Column(Modifier.padding(10.dp).widthIn(max = 320.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    StatusCard(vm)
+                    CapturedLine(vm, settings)
+                }
+            }
+            val bottomBar: @Composable (Modifier) -> Unit = { m ->
+                if (fullWidth >= 700.dp) {
+                    Row(m, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        MoveList(ui.texts, Modifier.weight(1f).fillMaxHeight())
+                        Column(Modifier.width(360.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Buttons(vm, onNew = { showNewGame = true }, onResign = { confirmResign = true })
+                            AudioCheckboxes(app, games = true)
+                        }
+                    }
+                } else {
+                    Column(m, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Buttons(vm, onNew = { showNewGame = true }, onResign = { confirmResign = true })
+                        MoveList(ui.texts, Modifier.weight(1f).fillMaxWidth())
+                    }
+                }
+            }
+
+            if (main3d) {
+                if (w > h) {
+                    // Landscape: 3D on the left, the stacked levels on the right.
+                    Row(Modifier.fillMaxSize().padding(bottom = 6.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Box(Modifier.weight(1f).fillMaxWidth()) {
+                                play3d(Modifier.fillMaxSize())
+                                statusOverlay()
+                            }
+                            bottomBar(Modifier.fillMaxWidth().height(112.dp))
+                        }
+                        board(Modifier.fillMaxHeight().aspectRatio(tallL.width / tallL.height), false)
+                    }
+                } else {
+                    // Portrait: 3D on top, the levels as a staircase below.
+                    Column(Modifier.fillMaxSize().padding(bottom = 6.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Box(Modifier.weight(1f).fillMaxWidth()) {
+                            play3d(Modifier.fillMaxSize())
+                            statusOverlay()
+                        }
+                        board(Modifier.fillMaxWidth().aspectRatio(wideL.width / wideL.height), true)
+                        bottomBar(Modifier.fillMaxWidth().height(if (fullWidth >= 700.dp) 112.dp else 150.dp))
+                    }
+                }
+            } else if (maxOf(stairUnit, tallUnit) < minUnit) {
                 // Small phone: the levels at full width, everything else below, scrolling.
                 val l = if (w > h) wideL else tallL
                 Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -236,6 +313,7 @@ fun TriGameScreen(app: OpenChessApp, nav: Navigator) {
             initialRules = app.triGames.lastRules,
             initialLevel = app.triGames.lastLevel,
             initialColor = app.triGames.lastColor,
+            settings = settings,
             onDismiss = { showNewGame = false },
             onStart = { mode, rules, color, level ->
                 app.triGames.lastRules = rules
@@ -269,7 +347,7 @@ fun TriGameScreen(app: OpenChessApp, nav: Navigator) {
         AlertDialog(
             onDismissRequest = { vm.showResult = false },
             title = { Text(headline) },
-            text = { Text(o.description + ".") },
+            text = { Text(o.description + "." + (vm.progressNews?.let { "\n\n$it" } ?: "")) },
             confirmButton = { Button(onClick = { vm.showResult = false; showNewGame = true }) { Text("New game") } },
             dismissButton = { TextButton(onClick = { vm.showResult = false }) { Text("Look at the boards") } }
         )
@@ -384,13 +462,14 @@ fun TriNewGameDialog(
     initialRules: TriRules,
     initialLevel: Int,
     initialColor: Int,
+    settings: AppSettings,
     onDismiss: () -> Unit,
     onStart: (mode: GameMode, rules: TriRules, color: Int, level: Int) -> Unit
 ) {
     var mode by remember { mutableStateOf(GameMode.COMPUTER) }
     var rules by remember { mutableStateOf(initialRules) }
     var color by remember { mutableIntStateOf(initialColor.coerceIn(0, 2)) }
-    var level by remember { mutableFloatStateOf(initialLevel.coerceIn(1, 10).toFloat()) }
+    var level by remember { mutableIntStateOf(initialLevel.coerceIn(1, settings.maxLevel)) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -421,13 +500,11 @@ fun TriNewGameDialog(
                             FilterChip(selected = color == value, onClick = { color = value }, label = { Text(label) })
                         }
                     }
-                    val lv = Levels.get(level.roundToInt())
-                    Text("Level ${lv.number}: ${lv.name}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-                    Slider(value = level, onValueChange = { level = it }, valueRange = 1f..10f, steps = 8, modifier = Modifier.fillMaxWidth())
+                    LevelPicker(level, { level = it }, settings)
                 }
             }
         },
-        confirmButton = { Button(onClick = { onStart(mode, rules, color, level.roundToInt()) }) { Text("Start") } },
+        confirmButton = { Button(onClick = { onStart(mode, rules, color, level) }) { Text("Start") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
     )
 }

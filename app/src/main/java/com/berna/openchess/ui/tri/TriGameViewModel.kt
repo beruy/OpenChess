@@ -80,6 +80,11 @@ class TriGameViewModel(application: Application) : AndroidViewModel(application)
     var thinking by mutableStateOf(false)
         private set
     var showResult by mutableStateOf(false)
+    /** What the last win did for the level ladder, shown in the result dialog. */
+    var progressNews by mutableStateOf<String?>(null)
+        private set
+    /** A game counts once, even if moves are taken back and the win is played again. */
+    private var winCounted = false
     /** A short line under the board, such as why a tap did nothing. */
     var notice by mutableStateOf<String?>(null)
         private set
@@ -117,6 +122,8 @@ class TriGameViewModel(application: Application) : AndroidViewModel(application)
         level = newLevel.coerceIn(1, 10)
         flipped = newMode == GameMode.COMPUTER && humanColor == Piece.BLACK
         game = TriGame(newRules)
+        winCounted = false
+        progressNews = null
         clearSelection()
         showResult = false
         notice = null
@@ -239,6 +246,11 @@ class TriGameViewModel(application: Application) : AndroidViewModel(application)
         )
         if (outcome.isOver) {
             app.sounds.play(Sounds.Kind.END, 350)
+            progressNews = null
+            if (mode == GameMode.COMPUTER && outcome.winner == humanColor && !winCounted) {
+                winCounted = true
+                progressNews = app.settings.recordWin(level).text
+            }
             showResult = true
         }
         if (mode == GameMode.TWO_PLAYERS && app.settings.state.value.autoFlip) {

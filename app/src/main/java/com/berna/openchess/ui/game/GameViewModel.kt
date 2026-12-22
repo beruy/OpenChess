@@ -80,6 +80,11 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         private set
     /** Set when a game has just ended, so the screen can show a result dialog once. */
     var showResult by mutableStateOf(false)
+    /** What the last win did for the level ladder, shown in the result dialog. */
+    var progressNews by mutableStateOf<String?>(null)
+        private set
+    /** A game counts once, even if moves are taken back and the win is played again. */
+    private var winCounted = false
 
     init {
         val saved = app.savedGames.load()
@@ -117,6 +122,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         level = newLevel.coerceIn(1, 10)
         flipped = newMode == GameMode.COMPUTER && humanColor == Piece.BLACK
         game = Game(if (superQueen) Game.SUPER_QUEEN_FEN else com.berna.openchess.chess.Position.START_FEN)
+        winCounted = false
+        progressNews = null
         clearSelection()
         hint = null
         showResult = false
@@ -239,7 +246,14 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         if (mode == GameMode.TWO_PLAYERS && app.settings.state.value.autoFlip) {
             flipped = game.sideToMove == Piece.BLACK
         }
-        if (outcome.isOver) showResult = true
+        if (outcome.isOver) {
+            progressNews = null
+            if (mode == GameMode.COMPUTER && outcome.winner == humanColor && !winCounted) {
+                winCounted = true
+                progressNews = app.settings.recordWin(level).text
+            }
+            showResult = true
+        }
         if (app.settings.state.value.speakMoves) {
             val items = ArrayList<Say>()
             if (byComputer || mode == GameMode.TWO_PLAYERS) items.add(Say.MoveSan(san))

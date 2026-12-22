@@ -62,7 +62,8 @@ class TriGameStore(context: Context) {
         get() = prefs.getInt("lastColor", 0)
         set(v) = prefs.edit().putInt("lastColor", v).apply()
 
-    var show3d: Boolean
-        get() = prefs.getBoolean("show3d", true)
-        set(v) = prefs.edit().putBoolean("show3d", v).apply()
+    /** The 3D view in the middle (playable), with the flat levels small at the side. */
+    var main3d: Boolean
+        get() = prefs.getBoolean("main3d", false)
+        set(v) = prefs.edit().putBoolean("main3d", v).apply()
 }

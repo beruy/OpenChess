@@ -37,6 +37,20 @@ import com.berna.openchess.data.AppSettings
 import com.berna.openchess.data.Duel
 import com.berna.openchess.data.DuelPerson
 import com.berna.openchess.data.physicsLegend
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.imageResource
+import com.berna.openchess.data.Nobel
+import com.berna.openchess.data.NobelArt
+import com.berna.openchess.data.NobelLaureates
 
 fun roleName(type: Int): String = when (type) {
     Piece.KING -> "King"
@@ -50,7 +64,8 @@ fun roleName(type: Int): String = when (type) {
 }
 
 /** True when the chosen piece set has scientists to explain. */
-fun hasWhoIsWho(piecesId: String): Boolean = physicsLegend(piecesId) != null || piecesId.startsWith("duel")
+fun hasWhoIsWho(piecesId: String): Boolean =
+    physicsLegend(piecesId) != null || piecesId.startsWith("duel") || piecesId == Nobel.PIECES_ID
 
 /**
  * Which scientist each piece is, with both colours of the piece and a line about their
@@ -61,6 +76,10 @@ fun WhoIsWho(app: OpenChessApp, modifier: Modifier = Modifier) {
     val s by app.settings.state.collectAsState()
     if (s.piecesId.startsWith("duel")) {
         DuelSetup(app, s, modifier)
+        return
+    }
+    if (s.piecesId == Nobel.PIECES_ID) {
+        NobelSetup(app, s, modifier)
         return
     }
     val legend = physicsLegend(s.piecesId, s.curieQueen) ?: return
@@ -187,4 +206,134 @@ private fun PersonPicker(current: DuelPerson, pool: List<DuelPerson>, onPick: (D
             }
         }
     }
+}
+
+/**
+ * Nobel laureates: for each side, who stands for each piece, with the year of the prize and
+ * what it was for. Anyone can be chosen for any piece, on either side.
+ */
+@Composable
+private fun NobelSetup(app: OpenChessApp, s: AppSettings, modifier: Modifier) {
+    val pieces = s.pieces
+    var picking by remember { mutableStateOf<Pair<Int, Int>?>(null) }
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(
+            "Any Nobel laureate in physics can stand for any piece. Tap Change to choose.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        for (color in listOf(Piece.WHITE, Piece.BLACK)) {
+            val cast = Nobel.effectiveCast(if (color == Piece.WHITE) s.nobelWhite else s.nobelBlack)
+            Text(
+                if (color == Piece.WHITE) "White (ivory)" else "Black (bronze)",
+                style = MaterialTheme.typography.labelLarge,
+                fontWeight = FontWeight.Bold
+            )
+            Nobel.ROLES.forEachIndexed { index, type ->
+                val person = NobelLaureates.get(cast[index])
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    PieceImage(pieces, Piece.make(color, type), 52.dp)
+                    Spacer(Modifier.width(10.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text("${roleName(type)}: ${person?.name ?: cast[index]}",
+                            style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                        if (person != null) {
+                            Text("Nobel Prize ${person.yearText}: ${person.reason}",
+                                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                    TextButton(onClick = { picking = color to index }) { Text("Change") }
+                }
+            }
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            PieceImage(pieces, Piece.make(Piece.WHITE, Piece.PAWN), 44.dp)
+            PieceImage(pieces, Piece.make(Piece.BLACK, Piece.PAWN), 44.dp)
+            Spacer(Modifier.width(10.dp))
+            Text(
+                NobelArt.PAWNS.let { (w, b) ->
+                    fun word(k: String) = if (k == "medal") "the Nobel medal" else "the $k"
+                    if (w == b) "Pawns: ${word(w)}." else "Pawns: ${word(w)} for White, ${word(b)} for Black."
+                },
+                style = MaterialTheme.typography.bodySmall
+            )
+        }
+        Text(
+            "${NobelArt.available.size} of ${NobelLaureates.all.size} laureates have pictures so far. " +
+                "Each piece also carries its chess symbol on the plinth.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+    picking?.let { (color, index) ->
+        val current = Nobel.effectiveCast(if (color == Piece.WHITE) s.nobelWhite else s.nobelBlack)
+        NobelPicker(
+            title = "${if (color == Piece.WHITE) "White" else "Black"} ${roleName(Nobel.ROLES[index]).lowercase()}",
+            color = color,
+            selected = current[index],
+            onPick = { id ->
+                app.settings.update {
+                    if (color == Piece.WHITE) it.copy(nobelWhite = Nobel.withRole(current, index, id))
+                    else it.copy(nobelBlack = Nobel.withRole(current, index, id))
+                }
+                picking = null
+            },
+            onDismiss = { picking = null }
+        )
+    }
+}
+
+/** A searchable list of the laureates who have pictures, by year. */
+@Composable
+private fun NobelPicker(title: String, color: Int, selected: String, onPick: (String) -> Unit, onDismiss: () -> Unit) {
+    var query by remember { mutableStateOf("") }
+    val people = remember { NobelArt.available.mapNotNull { NobelLaureates.get(it) } }
+    val shown = people.filter { p ->
+        val q = query.trim().lowercase()
+        q.isEmpty() || p.name.lowercase().contains(q) || p.yearText.contains(q) || p.reason.lowercase().contains(q)
+    }
+    val res = LocalContext.current.resources
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedTextField(
+                    value = query,
+                    onValueChange = { query = it },
+                    singleLine = true,
+                    placeholder = { Text("Name, year or topic") },
+                    modifier = Modifier.fillMaxWidth()
+                )
+                LazyColumn(Modifier.fillMaxWidth().heightIn(max = 440.dp)) {
+                    items(shown, key = { it.id }) { p ->
+                        val bust = NobelArt.bust(p.id, color)
+                        Row(
+                            Modifier
+                                .fillMaxWidth()
+                                .clickable { onPick(p.id) }
+                                .background(
+                                    if (p.id == selected) MaterialTheme.colorScheme.secondaryContainer
+                                    else MaterialTheme.colorScheme.surface
+                                )
+                                .padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            if (bust != null) {
+                                val image = remember(bust.res) { ImageBitmap.imageResource(res, bust.res) }
+                                Image(image, contentDescription = null, modifier = Modifier.size(44.dp))
+                            }
+                            Spacer(Modifier.width(8.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text("${p.yearText} · ${p.name}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                                Text(p.reason, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+                }
+                if (shown.isEmpty()) Text("No laureate matches.", style = MaterialTheme.typography.bodySmall)
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
+    )
 }

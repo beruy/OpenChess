@@ -166,7 +166,10 @@ fun GameScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
         AlertDialog(
             onDismissRequest = { vm.showResult = false },
             title = { Text(headline) },
-            text = { Text(o.description + "." + if (ui.opening != null) "\nOpening: ${ui.opening}" else "") },
+            text = {
+                Text(o.description + "." + (if (ui.opening != null) "\nOpening: ${ui.opening}" else "") +
+                    (vm.progressNews?.let { "\n\n$it" } ?: ""))
+            },
             confirmButton = { Button(onClick = { vm.showResult = false; showNewGame = true }) { Text("New game") } },
             dismissButton = { TextButton(onClick = { vm.showResult = false }) { Text("Look at the board") } }
         )
@@ -178,6 +181,7 @@ fun GameScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
             initialLevel = vm.level,
             initialColor = settings.lastColor,
             initialSuperQueen = settings.lastSuperQueen,
+            settings = settings,
             onDismiss = { showNewGame = false },
             onStart = { m, color, level, superQueen ->
                 app.settings.update { it.copy(lastLevel = level, lastColor = color, lastSuperQueen = superQueen) }
@@ -196,6 +200,7 @@ private fun GameBoard(vm: GameViewModel, settings: AppSettings, modifier: Modifi
         board = ui.board,
         flipped = vm.flipped,
         theme = settings.board,
+        showFrame = settings.stockholmFrame,
         pieces = settings.pieces,
         modifier = modifier,
         selected = vm.selected,

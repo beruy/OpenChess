@@ -119,6 +119,7 @@ fun HomeScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
                 board = startBoard,
                 flipped = false,
                 theme = settings.board,
+                showFrame = settings.stockholmFrame,
                 pieces = settings.pieces,
                 showCoordinates = settings.showCoordinates,
                 interactive = false,
@@ -150,6 +151,7 @@ fun HomeScreen(app: OpenChessApp, vm: GameViewModel, nav: Navigator) {
             initialLevel = settings.lastLevel,
             initialColor = settings.lastColor,
             initialSuperQueen = settings.lastSuperQueen,
+            settings = settings,
             onDismiss = { newGameMode = null },
             onStart = { m, color, level, superQueen ->
                 app.settings.update { it.copy(lastLevel = level, lastColor = color, lastSuperQueen = superQueen) }

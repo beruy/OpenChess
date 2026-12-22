@@ -22,6 +22,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import com.berna.openchess.R
+import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -51,6 +54,7 @@ import com.berna.openchess.data.BLACKBOARD_FORMULAS
 import com.berna.openchess.data.BoardStyle
 import com.berna.openchess.data.BoardTheme
 import com.berna.openchess.data.PieceSet
+import com.berna.openchess.ui.components.PieceBitmaps
 import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.hypot
@@ -88,8 +92,31 @@ fun ChessBoard(
     canPick: (Int) -> Boolean = { false },
     onTap: (Int) -> Unit = {},
     onDragStart: (Int) -> Unit = {},
-    onDrop: (from: Int, to: Int) -> Unit = { _, _ -> }
+    onDrop: (from: Int, to: Int) -> Unit = { _, _ -> },
+    /** With the Stockholm board: draw its night-blue frame with gold stars and laurels around the squares. */
+    showFrame: Boolean = false,
+    /** Set by the framed board for the board inside it, which then skips its own thin rim. */
+    framed: Boolean = false
 ) {
+    if (showFrame && theme.style == BoardStyle.STOCKHOLM) {
+        BoxWithConstraints(modifier.aspectRatio(1f)) {
+            Image(
+                painter = painterResource(R.drawable.board_stockholm_frame),
+                contentDescription = null,
+                modifier = Modifier.fillMaxSize()
+            )
+            ChessBoard(
+                board = board, flipped = flipped, theme = theme, pieces = pieces,
+                modifier = Modifier.fillMaxSize().padding(maxWidth * STOCKHOLM_FRAME_INSET),
+                selected = selected, targets = targets, lastMove = lastMove, checkSquare = checkSquare,
+                arrows = arrows, markedSquares = markedSquares, showCoordinates = showCoordinates,
+                highlightLastMove = highlightLastMove, showTargets = showTargets, animate = animate,
+                animationKey = animationKey, interactive = interactive, canPick = canPick, onTap = onTap,
+                onDragStart = onDragStart, onDrop = onDrop, showFrame = false, framed = true
+            )
+        }
+        return
+    }
     BoxWithConstraints(modifier.aspectRatio(1f)) {
         val density = LocalDensity.current
         val boardPx = constraints.maxWidth.toFloat()
@@ -139,14 +166,14 @@ fun ChessBoard(
         val bitmaps = remember(pieces.id) {
             HashMap<Int, ImageBitmap>().apply {
                 for (c in 0..1) for (t in 1..7) {
-                    put(Piece.make(c, t), ImageBitmap.imageResource(resources, pieces.drawable(c, t)))
+                    put(Piece.make(c, t), PieceBitmaps.get(resources, pieces, Piece.make(c, t)))
                 }
             }
         }
 
         // Squares and markings.
         Canvas(Modifier.fillMaxSize()) {
-            drawSquares(theme, flipped, sqPx)
+            drawSquares(theme, flipped, sqPx, framed)
             if (theme.style == BoardStyle.BLACKBOARD) drawChalk(textMeasurer, flipped, sqPx)
             if (highlightLastMove && lastMove != Move.NONE) {
                 drawRect(theme.lastMove, squareTopLeft(Move.from(lastMove)), Size(sqPx, sqPx))
@@ -288,7 +315,7 @@ private fun castlingRookMove(m: Int): Pair<Int, Int>? {
     return if (to > from) (from + 3) to (from + 1) else (from - 4) to (from - 1)
 }
 
-private fun DrawScope.drawSquares(theme: BoardTheme, flipped: Boolean, sq: Float) {
+private fun DrawScope.drawSquares(theme: BoardTheme, flipped: Boolean, sq: Float, framed: Boolean = false) {
     if (theme.style == BoardStyle.EMERALD) {
         drawEmerald(sq)
         return
@@ -300,6 +327,13 @@ private fun DrawScope.drawSquares(theme: BoardTheme, flipped: Boolean, sq: Float
     if (theme.style == BoardStyle.BLACKBOARD) {
         // Chalk dust: a soft light wash near the top and a darker frame.
         drawRect(Brush.verticalGradient(listOf(Color(0x18FFFFFF), Color(0x00FFFFFF), Color(0x14000000))))
+    }
+    if (theme.style == BoardStyle.STOCKHOLM && !framed) {
+        // Night-blue rim with a thin gold line inside, after the Stockholm frame.
+        val rim = sq * 0.05f
+        drawRect(Color(0xFF03112C), Offset(rim / 2, rim / 2), Size(size.width - rim, size.height - rim), style = Stroke(rim))
+        val g = sq * 0.018f
+        drawRect(Color(0xFFF2D493), Offset(rim + g / 2, rim + g / 2), Size(size.width - 2 * rim - g, size.height - 2 * rim - g), style = Stroke(g))
     }
 }
 
@@ -361,6 +395,9 @@ private fun DrawScope.drawArrow(fromTl: Offset, toTl: Offset, sq: Float, color: 
     }
     drawPath(path, color)
 }
+
+/** The Stockholm frame image is 2448 pixels wide; the squares start 200 pixels in. */
+private const val STOCKHOLM_FRAME_INSET = 200f / 2448f
 
 /** Emerald squares, each with a soft diagonal sheen, a dark vignette and a thin gold frame. */
 private val EMERALD_LIGHT = listOf(Color(0xFFA6C8B2), Color(0xFF8FB49F))

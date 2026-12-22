@@ -3,14 +3,19 @@ package com.berna.openchess.data
 import androidx.compose.ui.graphics.Color
 import com.berna.openchess.chess.Piece
 
-/** A set of piece pictures. Arrays are indexed by piece type - 1 (pawn, knight, bishop, rook, queen, king). */
+/**
+ * A set of piece pictures. Arrays are indexed by piece type - 1 (pawn, knight, bishop, rook, queen, king).
+ * A set with a [composer] draws its pictures while the app runs (see ui/components/PieceBitmaps.kt);
+ * its arrays then only hold stand-in pictures.
+ */
 class PieceSet(
     val id: String,
     val name: String,
     val author: String,
     val license: String,
     private val white: IntArray,
-    private val black: IntArray
+    private val black: IntArray,
+    val composer: PieceComposer? = null
 ) {
     fun drawable(piece: Int): Int {
         val t = Piece.type(piece) - 1
@@ -27,7 +32,7 @@ class PieceSet(
     }
 }
 
-enum class BoardStyle { PLAIN, BLACKBOARD, EMERALD }
+enum class BoardStyle { PLAIN, BLACKBOARD, EMERALD, STOCKHOLM }
 
 data class BoardTheme(
     val id: String,
@@ -68,6 +73,13 @@ object BoardThemes {
             lastMove = Color(0x66F2D27A), selected = Color(0x99F2D27A),
             coordLight = Color(0xFF6B5428), coordDark = Color(0xFFE9CF8E),
             style = BoardStyle.EMERALD
+        ),
+        // Designed for the Nobel laureates with ChatGPT: sapphire and pale blue with a navy and gold edge.
+        BoardTheme(
+            "stockholm", "Stockholm", Color(0xFFAAC4CD), Color(0xFF355876),
+            lastMove = Color(0x66FFE29A), selected = Color(0x99FFCA58),
+            coordLight = Color(0xFF163852), coordDark = Color(0xFFF6E2B2),
+            style = BoardStyle.STOCKHOLM
         )
     )
 
@@ -114,7 +126,9 @@ object ThemePresets {
         ThemePreset("collector-duel", "Women vs Men collector", "The duel with ivory and bronze busts; you choose who is who",
             "emerald", "duelcbust", Color(0xFF2C665A), Color(0xFFE9CF8E)),
         ThemePreset("collector-duel-medals", "Women vs Men collector medallions", "The duel with gold-framed medallions",
-            "emerald", "duelchead", Color(0xFF2C665A), Color(0xFFE9CF8E))
+            "emerald", "duelchead", Color(0xFF2C665A), Color(0xFFE9CF8E)),
+        ThemePreset("nobel", "Nobel laureates", "Every Nobel laureate in physics; you choose who is who. Opens after three wins at level 5",
+            "stockholm", Nobel.PIECES_ID, Color(0xFF355876), Color(0xFFF2D493))
     )
 
     fun byId(id: String): ThemePreset? = all.firstOrNull { it.id == id }
