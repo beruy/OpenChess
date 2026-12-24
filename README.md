@@ -85,7 +85,8 @@ two duel sets, in which Jocelyn Bell Burnell (radio pulsars) can also be chosen.
 
 The *Nobel laureates* pieces include every Nobel laureate in physics, 1901–2026 (230 people;
 `tools/nobel_laureates.csv`). Any laureate can stand for any piece, on either side: White pieces
-are ivory busts, Black pieces bronze. *Who is who* shows each laureate's prize year and what the
+are ivory busts, Black pieces bronze. Every laureate has a bust of their own, with the Nobel medal
+on the left and a small sign for their work on the right; the pawns carry the medal. *Who is who* shows each laureate's prize year and what the
 prize was for, and has a searchable list for choosing. Only the busts ship with the app; the crown
 and the plinth emblem are added on the device (`data/Nobel.kt`, prepared by `tools/nobel_pieces.py`).
 

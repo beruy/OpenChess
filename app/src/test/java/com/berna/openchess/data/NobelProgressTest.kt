@@ -24,6 +24,13 @@ class NobelProgressTest {
         assertTrue(Nobel.effectiveCast(Nobel.DEFAULT_BLACK).all { NobelArt.has(it) })
     }
 
+    @Test fun everyLaureateHasABust() {
+        assertEquals(NobelLaureates.all.map { it.id }, NobelArt.available)
+        // The default line-ups are kept as they are, with no stand-ins.
+        assertEquals(Nobel.DEFAULT_WHITE, Nobel.effectiveCast(Nobel.DEFAULT_WHITE))
+        assertEquals(Nobel.DEFAULT_BLACK, Nobel.effectiveCast(Nobel.DEFAULT_BLACK))
+    }
+
     @Test fun levelsOpenOneByOne() {
         var s = AppSettings()
         assertEquals(1, s.maxLevel)

@@ -12,3 +12,6 @@ build/
 *.aab
 *.zip
 tools/physicists_svg/
+
+# Source drawings for the Nobel pieces (rebuilt from the zip, see tools/nobel_parts/README.md)
+tools/nobel_parts/*.png

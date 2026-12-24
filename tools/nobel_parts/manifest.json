@@ -1,0 +1,4905 @@
+{
+  "series": "Nobel Physics 1901–2026",
+  "badge": {
+    "includedInBusts": true,
+    "layer": "badge_nobel.png",
+    "icon": "emblem_nobel.png",
+    "bounds": [
+      20,
+      120,
+      78,
+      78
+    ]
+  },
+  "bustSize": [
+    512,
+    512
+  ],
+  "materials": [
+    "ivory",
+    "bronze"
+  ],
+  "headTop": 110,
+  "baseBounds": [
+    89,
+    387,
+    334,
+    110
+  ],
+  "suggestedOverlayRects": {
+    "crown": [
+      144,
+      35,
+      224,
+      112
+    ],
+    "chessEmblem": [
+      225,
+      411,
+      62,
+      62
+    ]
+  },
+  "laureates": [
+    {
+      "id": "wilhelmconradrontgen",
+      "name": "Wilhelm Conrad Röntgen",
+      "physicsYear": 1901,
+      "physicsYears": [
+        1901
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1901/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1901/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_wilhelmconradrontgen.png",
+      "bronze": "bust_bronze_wilhelmconradrontgen.png"
+    },
+    {
+      "id": "hendrikantoonlorentz",
+      "name": "Hendrik Antoon Lorentz",
+      "physicsYear": 1902,
+      "physicsYears": [
+        1902
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1902/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1902/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_hendrikantoonlorentz.png",
+      "bronze": "bust_bronze_hendrikantoonlorentz.png"
+    },
+    {
+      "id": "pieterzeeman",
+      "name": "Pieter Zeeman",
+      "physicsYear": 1902,
+      "physicsYears": [
+        1902
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1902/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1902/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_pieterzeeman.png",
+      "bronze": "bust_bronze_pieterzeeman.png"
+    },
+    {
+      "id": "antoinehenribecquerel",
+      "name": "Antoine Henri Becquerel",
+      "physicsYear": 1903,
+      "physicsYears": [
+        1903
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1903/summary/"
+      ],
+      "symbol": "Radyoaktif madde tüpü",
+      "ivory": "bust_ivory_antoinehenribecquerel.png",
+      "bronze": "bust_bronze_antoinehenribecquerel.png"
+    },
+    {
+      "id": "pierrecurie",
+      "name": "Pierre Curie",
+      "physicsYear": 1903,
+      "physicsYears": [
+        1903
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1903/summary/"
+      ],
+      "symbol": "Piezoelektrik kuvars",
+      "ivory": "bust_ivory_pierrecurie.png",
+      "bronze": "bust_bronze_pierrecurie.png"
+    },
+    {
+      "id": "curie",
+      "name": "Marie Skłodowska Curie",
+      "physicsYear": 1903,
+      "physicsYears": [
+        1903
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1903/summary/"
+      ],
+      "symbol": "Radyoaktif madde tüpü",
+      "ivory": "bust_ivory_curie.png",
+      "bronze": "bust_bronze_curie.png"
+    },
+    {
+      "id": "lordrayleighjohnwilliamstrutt",
+      "name": "Lord Rayleigh (John William Strutt)",
+      "physicsYear": 1904,
+      "physicsYears": [
+        1904
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1904/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1904/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_lordrayleighjohnwilliamstrutt.png",
+      "bronze": "bust_bronze_lordrayleighjohnwilliamstrutt.png"
+    },
+    {
+      "id": "philippeduardantonvonlenard",
+      "name": "Philipp Eduard Anton von Lenard",
+      "physicsYear": 1905,
+      "physicsYears": [
+        1905
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1905/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1905/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_philippeduardantonvonlenard.png",
+      "bronze": "bust_bronze_philippeduardantonvonlenard.png"
+    },
+    {
+      "id": "josephjohnthomson",
+      "name": "Joseph John Thomson",
+      "physicsYear": 1906,
+      "physicsYears": [
+        1906
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1906/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1906/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_josephjohnthomson.png",
+      "bronze": "bust_bronze_josephjohnthomson.png"
+    },
+    {
+      "id": "albertabrahammichelson",
+      "name": "Albert Abraham Michelson",
+      "physicsYear": 1907,
+      "physicsYears": [
+        1907
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1907/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1907/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_albertabrahammichelson.png",
+      "bronze": "bust_bronze_albertabrahammichelson.png"
+    },
+    {
+      "id": "gabriellippmann",
+      "name": "Gabriel Lippmann",
+      "physicsYear": 1908,
+      "physicsYears": [
+        1908
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1908/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1908/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_gabriellippmann.png",
+      "bronze": "bust_bronze_gabriellippmann.png"
+    },
+    {
+      "id": "guglielmomarconi",
+      "name": "Guglielmo Marconi",
+      "physicsYear": 1909,
+      "physicsYears": [
+        1909
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1909/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1909/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_guglielmomarconi.png",
+      "bronze": "bust_bronze_guglielmomarconi.png"
+    },
+    {
+      "id": "karlferdinandbraun",
+      "name": "Karl Ferdinand Braun",
+      "physicsYear": 1909,
+      "physicsYears": [
+        1909
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1909/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1909/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_karlferdinandbraun.png",
+      "bronze": "bust_bronze_karlferdinandbraun.png"
+    },
+    {
+      "id": "johannesdiderikvanderwaals",
+      "name": "Johannes Diderik van der Waals",
+      "physicsYear": 1910,
+      "physicsYears": [
+        1910
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1910/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1910/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_johannesdiderikvanderwaals.png",
+      "bronze": "bust_bronze_johannesdiderikvanderwaals.png"
+    },
+    {
+      "id": "wilhelmwien",
+      "name": "Wilhelm Wien",
+      "physicsYear": 1911,
+      "physicsYears": [
+        1911
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1911/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1911/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_wilhelmwien.png",
+      "bronze": "bust_bronze_wilhelmwien.png"
+    },
+    {
+      "id": "nilsgustafdalen",
+      "name": "Nils Gustaf Dalén",
+      "physicsYear": 1912,
+      "physicsYears": [
+        1912
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1912/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1912/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_nilsgustafdalen.png",
+      "bronze": "bust_bronze_nilsgustafdalen.png"
+    },
+    {
+      "id": "heikekamerlinghonnes",
+      "name": "Heike Kamerlingh Onnes",
+      "physicsYear": 1913,
+      "physicsYears": [
+        1913
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1913/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1913/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_heikekamerlinghonnes.png",
+      "bronze": "bust_bronze_heikekamerlinghonnes.png"
+    },
+    {
+      "id": "maxvonlaue",
+      "name": "Max von Laue",
+      "physicsYear": 1914,
+      "physicsYears": [
+        1914
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1914/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1914/summary/"
+      ],
+      "symbol": "Kristal",
+      "ivory": "bust_ivory_maxvonlaue.png",
+      "bronze": "bust_bronze_maxvonlaue.png"
+    },
+    {
+      "id": "williamhenrybragg",
+      "name": "William Henry Bragg",
+      "physicsYear": 1915,
+      "physicsYears": [
+        1915
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1915/summary/"
+      ],
+      "symbol": "Kristal",
+      "ivory": "bust_ivory_williamhenrybragg.png",
+      "bronze": "bust_bronze_williamhenrybragg.png"
+    },
+    {
+      "id": "williamlawrencebragg",
+      "name": "William Lawrence Bragg",
+      "physicsYear": 1915,
+      "physicsYears": [
+        1915
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1915/summary/"
+      ],
+      "symbol": "Kristal",
+      "ivory": "bust_ivory_williamlawrencebragg.png",
+      "bronze": "bust_bronze_williamlawrencebragg.png"
+    },
+    {
+      "id": "charlesgloverbarkla",
+      "name": "Charles Glover Barkla",
+      "physicsYear": 1917,
+      "physicsYears": [
+        1917
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1917/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1917/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_charlesgloverbarkla.png",
+      "bronze": "bust_bronze_charlesgloverbarkla.png"
+    },
+    {
+      "id": "planck",
+      "name": "Max Planck",
+      "physicsYear": 1918,
+      "physicsYears": [
+        1918
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1918/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1918/summary/"
+      ],
+      "symbol": "Kesikli enerji düzeyleri",
+      "ivory": "bust_ivory_planck.png",
+      "bronze": "bust_bronze_planck.png"
+    },
+    {
+      "id": "johannesstark",
+      "name": "Johannes Stark",
+      "physicsYear": 1919,
+      "physicsYears": [
+        1919
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1919/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1919/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_johannesstark.png",
+      "bronze": "bust_bronze_johannesstark.png"
+    },
+    {
+      "id": "charlesedouardguillaume",
+      "name": "Charles Édouard Guillaume",
+      "physicsYear": 1920,
+      "physicsYears": [
+        1920
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1920/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1920/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_charlesedouardguillaume.png",
+      "bronze": "bust_bronze_charlesedouardguillaume.png"
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "physicsYear": 1921,
+      "physicsYears": [
+        1921
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1921/summary/"
+      ],
+      "symbol": null,
+      "ivory": "bust_ivory_einstein.png",
+      "bronze": "bust_bronze_einstein.png"
+    },
+    {
+      "id": "bohr",
+      "name": "Niels Bohr",
+      "physicsYear": 1922,
+      "physicsYears": [
+        1922
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1922/summary/"
+      ],
+      "symbol": "Atom yörüngeleri",
+      "ivory": "bust_ivory_bohr.png",
+      "bronze": "bust_bronze_bohr.png"
+    },
+    {
+      "id": "robertandrewsmillikan",
+      "name": "Robert Andrews Millikan",
+      "physicsYear": 1923,
+      "physicsYears": [
+        1923
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1923/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1923/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_robertandrewsmillikan.png",
+      "bronze": "bust_bronze_robertandrewsmillikan.png"
+    },
+    {
+      "id": "karlmannegeorgsiegbahn",
+      "name": "Karl Manne Georg Siegbahn",
+      "physicsYear": 1924,
+      "physicsYears": [
+        1924
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1924/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1924/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_karlmannegeorgsiegbahn.png",
+      "bronze": "bust_bronze_karlmannegeorgsiegbahn.png"
+    },
+    {
+      "id": "jamesfranck",
+      "name": "James Franck",
+      "physicsYear": 1925,
+      "physicsYears": [
+        1925
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1925/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1925/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_jamesfranck.png",
+      "bronze": "bust_bronze_jamesfranck.png"
+    },
+    {
+      "id": "gustavludwighertz",
+      "name": "Gustav Ludwig Hertz",
+      "physicsYear": 1925,
+      "physicsYears": [
+        1925
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1925/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1925/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_gustavludwighertz.png",
+      "bronze": "bust_bronze_gustavludwighertz.png"
+    },
+    {
+      "id": "jeanbaptisteperrin",
+      "name": "Jean Baptiste Perrin",
+      "physicsYear": 1926,
+      "physicsYears": [
+        1926
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1926/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1926/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_jeanbaptisteperrin.png",
+      "bronze": "bust_bronze_jeanbaptisteperrin.png"
+    },
+    {
+      "id": "arthurhollycompton",
+      "name": "Arthur Holly Compton",
+      "physicsYear": 1927,
+      "physicsYears": [
+        1927
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1927/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1927/summary/"
+      ],
+      "symbol": "Saçılma",
+      "ivory": "bust_ivory_arthurhollycompton.png",
+      "bronze": "bust_bronze_arthurhollycompton.png"
+    },
+    {
+      "id": "charlesthomsonreeswilson",
+      "name": "Charles Thomson Rees Wilson",
+      "physicsYear": 1927,
+      "physicsYears": [
+        1927
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1927/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1927/summary/"
+      ],
+      "symbol": "Mikroskop",
+      "ivory": "bust_ivory_charlesthomsonreeswilson.png",
+      "bronze": "bust_bronze_charlesthomsonreeswilson.png"
+    },
+    {
+      "id": "owenwillansrichardson",
+      "name": "Owen Willans Richardson",
+      "physicsYear": 1928,
+      "physicsYears": [
+        1928
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1928/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1928/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_owenwillansrichardson.png",
+      "bronze": "bust_bronze_owenwillansrichardson.png"
+    },
+    {
+      "id": "louisvictorpierreraymonddebroglie",
+      "name": "Louis-Victor Pierre Raymond de Broglie",
+      "physicsYear": 1929,
+      "physicsYears": [
+        1929
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1929/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1929/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_louisvictorpierreraymonddebroglie.png",
+      "bronze": "bust_bronze_louisvictorpierreraymonddebroglie.png"
+    },
+    {
+      "id": "raman",
+      "name": "C. V. Raman",
+      "physicsYear": 1930,
+      "physicsYears": [
+        1930
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1930/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1930/summary/"
+      ],
+      "symbol": "Işık saçılması",
+      "ivory": "bust_ivory_raman.png",
+      "bronze": "bust_bronze_raman.png"
+    },
+    {
+      "id": "heisenberg",
+      "name": "Werner Heisenberg",
+      "physicsYear": 1932,
+      "physicsYears": [
+        1932
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1932/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1932/summary/"
+      ],
+      "symbol": "Belirsizlik bulutu",
+      "ivory": "bust_ivory_heisenberg.png",
+      "bronze": "bust_bronze_heisenberg.png"
+    },
+    {
+      "id": "schrodinger",
+      "name": "Erwin Schrödinger",
+      "physicsYear": 1933,
+      "physicsYears": [
+        1933
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1933/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1933/summary/"
+      ],
+      "symbol": "Schrödinger’in kedisi",
+      "ivory": "bust_ivory_schrodinger.png",
+      "bronze": "bust_bronze_schrodinger.png"
+    },
+    {
+      "id": "dirac",
+      "name": "Paul Dirac",
+      "physicsYear": 1933,
+      "physicsYears": [
+        1933
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1933/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1933/summary/"
+      ],
+      "symbol": "Parçacık ve karşı parçacık",
+      "ivory": "bust_ivory_dirac.png",
+      "bronze": "bust_bronze_dirac.png"
+    },
+    {
+      "id": "jameschadwick",
+      "name": "James Chadwick",
+      "physicsYear": 1935,
+      "physicsYears": [
+        1935
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1935/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1935/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_jameschadwick.png",
+      "bronze": "bust_bronze_jameschadwick.png"
+    },
+    {
+      "id": "victorfranzhess",
+      "name": "Victor Franz Hess",
+      "physicsYear": 1936,
+      "physicsYears": [
+        1936
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1936/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1936/summary/"
+      ],
+      "symbol": "Yıldız",
+      "ivory": "bust_ivory_victorfranzhess.png",
+      "bronze": "bust_bronze_victorfranzhess.png"
+    },
+    {
+      "id": "carldavidanderson",
+      "name": "Carl David Anderson",
+      "physicsYear": 1936,
+      "physicsYears": [
+        1936
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1936/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1936/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_carldavidanderson.png",
+      "bronze": "bust_bronze_carldavidanderson.png"
+    },
+    {
+      "id": "clintonjosephdavisson",
+      "name": "Clinton Joseph Davisson",
+      "physicsYear": 1937,
+      "physicsYears": [
+        1937
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1937/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1937/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_clintonjosephdavisson.png",
+      "bronze": "bust_bronze_clintonjosephdavisson.png"
+    },
+    {
+      "id": "georgepagetthomson",
+      "name": "George Paget Thomson",
+      "physicsYear": 1937,
+      "physicsYears": [
+        1937
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1937/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1937/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_georgepagetthomson.png",
+      "bronze": "bust_bronze_georgepagetthomson.png"
+    },
+    {
+      "id": "enricofermi",
+      "name": "Enrico Fermi",
+      "physicsYear": 1938,
+      "physicsYears": [
+        1938
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1938/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1938/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_enricofermi.png",
+      "bronze": "bust_bronze_enricofermi.png"
+    },
+    {
+      "id": "ernestorlandolawrence",
+      "name": "Ernest Orlando Lawrence",
+      "physicsYear": 1939,
+      "physicsYears": [
+        1939
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1939/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1939/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_ernestorlandolawrence.png",
+      "bronze": "bust_bronze_ernestorlandolawrence.png"
+    },
+    {
+      "id": "ottostern",
+      "name": "Otto Stern",
+      "physicsYear": 1943,
+      "physicsYears": [
+        1943
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1943/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_ottostern.png",
+      "bronze": "bust_bronze_ottostern.png"
+    },
+    {
+      "id": "isidorisaacrabi",
+      "name": "Isidor Isaac Rabi",
+      "physicsYear": 1944,
+      "physicsYears": [
+        1944
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1944/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1944/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_isidorisaacrabi.png",
+      "bronze": "bust_bronze_isidorisaacrabi.png"
+    },
+    {
+      "id": "wolfgangpauli",
+      "name": "Wolfgang Pauli",
+      "physicsYear": 1945,
+      "physicsYears": [
+        1945
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1945/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1945/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_wolfgangpauli.png",
+      "bronze": "bust_bronze_wolfgangpauli.png"
+    },
+    {
+      "id": "percywilliamsbridgman",
+      "name": "Percy Williams Bridgman",
+      "physicsYear": 1946,
+      "physicsYears": [
+        1946
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1946/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1946/summary/"
+      ],
+      "symbol": "Kristal",
+      "ivory": "bust_ivory_percywilliamsbridgman.png",
+      "bronze": "bust_bronze_percywilliamsbridgman.png"
+    },
+    {
+      "id": "edwardvictorappleton",
+      "name": "Edward Victor Appleton",
+      "physicsYear": 1947,
+      "physicsYears": [
+        1947
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1947/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1947/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_edwardvictorappleton.png",
+      "bronze": "bust_bronze_edwardvictorappleton.png"
+    },
+    {
+      "id": "patrickmaynardstuartblackett",
+      "name": "Patrick Maynard Stuart Blackett",
+      "physicsYear": 1948,
+      "physicsYears": [
+        1948
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1948/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1948/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_patrickmaynardstuartblackett.png",
+      "bronze": "bust_bronze_patrickmaynardstuartblackett.png"
+    },
+    {
+      "id": "yukawa",
+      "name": "Hideki Yukawa",
+      "physicsYear": 1949,
+      "physicsYears": [
+        1949
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1949/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1949/summary/"
+      ],
+      "symbol": "Mezon değişimi",
+      "ivory": "bust_ivory_yukawa.png",
+      "bronze": "bust_bronze_yukawa.png"
+    },
+    {
+      "id": "cecilfrankpowell",
+      "name": "Cecil Frank Powell",
+      "physicsYear": 1950,
+      "physicsYears": [
+        1950
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1950/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1950/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_cecilfrankpowell.png",
+      "bronze": "bust_bronze_cecilfrankpowell.png"
+    },
+    {
+      "id": "johndouglascockcroft",
+      "name": "John Douglas Cockcroft",
+      "physicsYear": 1951,
+      "physicsYears": [
+        1951
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1951/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1951/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_johndouglascockcroft.png",
+      "bronze": "bust_bronze_johndouglascockcroft.png"
+    },
+    {
+      "id": "ernestthomassintonwalton",
+      "name": "Ernest Thomas Sinton Walton",
+      "physicsYear": 1951,
+      "physicsYears": [
+        1951
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1951/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1951/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_ernestthomassintonwalton.png",
+      "bronze": "bust_bronze_ernestthomassintonwalton.png"
+    },
+    {
+      "id": "felixbloch",
+      "name": "Felix Bloch",
+      "physicsYear": 1952,
+      "physicsYears": [
+        1952
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1952/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1952/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_felixbloch.png",
+      "bronze": "bust_bronze_felixbloch.png"
+    },
+    {
+      "id": "edwardmillspurcell",
+      "name": "Edward Mills Purcell",
+      "physicsYear": 1952,
+      "physicsYears": [
+        1952
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1952/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1952/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_edwardmillspurcell.png",
+      "bronze": "bust_bronze_edwardmillspurcell.png"
+    },
+    {
+      "id": "fritszernike",
+      "name": "Frits Zernike",
+      "physicsYear": 1953,
+      "physicsYears": [
+        1953
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1953/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1953/summary/"
+      ],
+      "symbol": "Mikroskop",
+      "ivory": "bust_ivory_fritszernike.png",
+      "bronze": "bust_bronze_fritszernike.png"
+    },
+    {
+      "id": "maxborn",
+      "name": "Max Born",
+      "physicsYear": 1954,
+      "physicsYears": [
+        1954
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1954/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1954/summary/"
+      ],
+      "symbol": "Olasılık bulutu",
+      "ivory": "bust_ivory_maxborn.png",
+      "bronze": "bust_bronze_maxborn.png"
+    },
+    {
+      "id": "waltherbothe",
+      "name": "Walther Bothe",
+      "physicsYear": 1954,
+      "physicsYears": [
+        1954
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1954/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1954/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_waltherbothe.png",
+      "bronze": "bust_bronze_waltherbothe.png"
+    },
+    {
+      "id": "williseugenelamb",
+      "name": "Willis Eugene Lamb",
+      "physicsYear": 1955,
+      "physicsYears": [
+        1955
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1955/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1955/summary/"
+      ],
+      "symbol": "Enerji düzeyleri",
+      "ivory": "bust_ivory_williseugenelamb.png",
+      "bronze": "bust_bronze_williseugenelamb.png"
+    },
+    {
+      "id": "polykarpkusch",
+      "name": "Polykarp Kusch",
+      "physicsYear": 1955,
+      "physicsYears": [
+        1955
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1955/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1955/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_polykarpkusch.png",
+      "bronze": "bust_bronze_polykarpkusch.png"
+    },
+    {
+      "id": "williambradfordshockley",
+      "name": "William Bradford Shockley",
+      "physicsYear": 1956,
+      "physicsYears": [
+        1956
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1956/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_williambradfordshockley.png",
+      "bronze": "bust_bronze_williambradfordshockley.png"
+    },
+    {
+      "id": "johnbardeen",
+      "name": "John Bardeen",
+      "physicsYear": 1956,
+      "physicsYears": [
+        1956,
+        1972
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1956/summary/",
+        "https://www.nobelprize.org/prizes/physics/1972/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_johnbardeen.png",
+      "bronze": "bust_bronze_johnbardeen.png"
+    },
+    {
+      "id": "walterhouserbrattain",
+      "name": "Walter Houser Brattain",
+      "physicsYear": 1956,
+      "physicsYears": [
+        1956
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1956/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_walterhouserbrattain.png",
+      "bronze": "bust_bronze_walterhouserbrattain.png"
+    },
+    {
+      "id": "chenningyang",
+      "name": "Chen Ning Yang",
+      "physicsYear": 1957,
+      "physicsYears": [
+        1957
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1957/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1957/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_chenningyang.png",
+      "bronze": "bust_bronze_chenningyang.png"
+    },
+    {
+      "id": "tsungdaolee",
+      "name": "Tsung-Dao Lee",
+      "physicsYear": 1957,
+      "physicsYears": [
+        1957
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1957/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1957/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_tsungdaolee.png",
+      "bronze": "bust_bronze_tsungdaolee.png"
+    },
+    {
+      "id": "pavelalekseyevichcherenkov",
+      "name": "Pavel Alekseyevich Cherenkov",
+      "physicsYear": 1958,
+      "physicsYears": [
+        1958
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1958/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_pavelalekseyevichcherenkov.png",
+      "bronze": "bust_bronze_pavelalekseyevichcherenkov.png"
+    },
+    {
+      "id": "ilyamikhailovichfrank",
+      "name": "Ilya Mikhailovich Frank",
+      "physicsYear": 1958,
+      "physicsYears": [
+        1958
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1958/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_ilyamikhailovichfrank.png",
+      "bronze": "bust_bronze_ilyamikhailovichfrank.png"
+    },
+    {
+      "id": "igoryevgenyevichtamm",
+      "name": "Igor Yevgenyevich Tamm",
+      "physicsYear": 1958,
+      "physicsYears": [
+        1958
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1958/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_igoryevgenyevichtamm.png",
+      "bronze": "bust_bronze_igoryevgenyevichtamm.png"
+    },
+    {
+      "id": "emilioginosegre",
+      "name": "Emilio Gino Segrè",
+      "physicsYear": 1959,
+      "physicsYears": [
+        1959
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1959/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1959/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_emilioginosegre.png",
+      "bronze": "bust_bronze_emilioginosegre.png"
+    },
+    {
+      "id": "owenchamberlain",
+      "name": "Owen Chamberlain",
+      "physicsYear": 1959,
+      "physicsYears": [
+        1959
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1959/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1959/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_owenchamberlain.png",
+      "bronze": "bust_bronze_owenchamberlain.png"
+    },
+    {
+      "id": "donaldarthurglaser",
+      "name": "Donald Arthur Glaser",
+      "physicsYear": 1960,
+      "physicsYears": [
+        1960
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1960/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1960/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_donaldarthurglaser.png",
+      "bronze": "bust_bronze_donaldarthurglaser.png"
+    },
+    {
+      "id": "roberthofstadter",
+      "name": "Robert Hofstadter",
+      "physicsYear": 1961,
+      "physicsYears": [
+        1961
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1961/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1961/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_roberthofstadter.png",
+      "bronze": "bust_bronze_roberthofstadter.png"
+    },
+    {
+      "id": "rudolfludwigmossbauer",
+      "name": "Rudolf Ludwig Mössbauer",
+      "physicsYear": 1961,
+      "physicsYears": [
+        1961
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1961/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1961/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_rudolfludwigmossbauer.png",
+      "bronze": "bust_bronze_rudolfludwigmossbauer.png"
+    },
+    {
+      "id": "levdavidovichlandau",
+      "name": "Lev Davidovich Landau",
+      "physicsYear": 1962,
+      "physicsYears": [
+        1962
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1962/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1962/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_levdavidovichlandau.png",
+      "bronze": "bust_bronze_levdavidovichlandau.png"
+    },
+    {
+      "id": "eugenepaulwigner",
+      "name": "Eugene Paul Wigner",
+      "physicsYear": 1963,
+      "physicsYears": [
+        1963
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1963/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_eugenepaulwigner.png",
+      "bronze": "bust_bronze_eugenepaulwigner.png"
+    },
+    {
+      "id": "goeppert",
+      "name": "Maria Goeppert Mayer",
+      "physicsYear": 1963,
+      "physicsYears": [
+        1963
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1963/summary/"
+      ],
+      "symbol": "Çekirdek kabukları",
+      "ivory": "bust_ivory_goeppert.png",
+      "bronze": "bust_bronze_goeppert.png"
+    },
+    {
+      "id": "jhansdjensen",
+      "name": "J. Hans D. Jensen",
+      "physicsYear": 1963,
+      "physicsYears": [
+        1963
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1963/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_jhansdjensen.png",
+      "bronze": "bust_bronze_jhansdjensen.png"
+    },
+    {
+      "id": "charleshardtownes",
+      "name": "Charles Hard Townes",
+      "physicsYear": 1964,
+      "physicsYears": [
+        1964
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1964/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_charleshardtownes.png",
+      "bronze": "bust_bronze_charleshardtownes.png"
+    },
+    {
+      "id": "nicolaygennadiyevichbasov",
+      "name": "Nicolay Gennadiyevich Basov",
+      "physicsYear": 1964,
+      "physicsYears": [
+        1964
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1964/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_nicolaygennadiyevichbasov.png",
+      "bronze": "bust_bronze_nicolaygennadiyevichbasov.png"
+    },
+    {
+      "id": "aleksandrmikhailovichprokhorov",
+      "name": "Aleksandr Mikhailovich Prokhorov",
+      "physicsYear": 1964,
+      "physicsYears": [
+        1964
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1964/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_aleksandrmikhailovichprokhorov.png",
+      "bronze": "bust_bronze_aleksandrmikhailovichprokhorov.png"
+    },
+    {
+      "id": "sinitirotomonaga",
+      "name": "Sin-Itiro Tomonaga",
+      "physicsYear": 1965,
+      "physicsYears": [
+        1965
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1965/summary/"
+      ],
+      "symbol": "Parçacık çifti",
+      "ivory": "bust_ivory_sinitirotomonaga.png",
+      "bronze": "bust_bronze_sinitirotomonaga.png"
+    },
+    {
+      "id": "julianschwinger",
+      "name": "Julian Schwinger",
+      "physicsYear": 1965,
+      "physicsYears": [
+        1965
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1965/summary/"
+      ],
+      "symbol": "Parçacık çifti",
+      "ivory": "bust_ivory_julianschwinger.png",
+      "bronze": "bust_bronze_julianschwinger.png"
+    },
+    {
+      "id": "feynman",
+      "name": "Richard Feynman",
+      "physicsYear": 1965,
+      "physicsYears": [
+        1965
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1965/summary/"
+      ],
+      "symbol": "Bongo davulları",
+      "ivory": "bust_ivory_feynman.png",
+      "bronze": "bust_bronze_feynman.png"
+    },
+    {
+      "id": "alfredkastler",
+      "name": "Alfred Kastler",
+      "physicsYear": 1966,
+      "physicsYears": [
+        1966
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1966/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1966/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_alfredkastler.png",
+      "bronze": "bust_bronze_alfredkastler.png"
+    },
+    {
+      "id": "hansalbrechtbethe",
+      "name": "Hans Albrecht Bethe",
+      "physicsYear": 1967,
+      "physicsYears": [
+        1967
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1967/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1967/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_hansalbrechtbethe.png",
+      "bronze": "bust_bronze_hansalbrechtbethe.png"
+    },
+    {
+      "id": "luiswalteralvarez",
+      "name": "Luis Walter Alvarez",
+      "physicsYear": 1968,
+      "physicsYears": [
+        1968
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1968/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1968/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_luiswalteralvarez.png",
+      "bronze": "bust_bronze_luiswalteralvarez.png"
+    },
+    {
+      "id": "murraygellmann",
+      "name": "Murray Gell-Mann",
+      "physicsYear": 1969,
+      "physicsYears": [
+        1969
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1969/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1969/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_murraygellmann.png",
+      "bronze": "bust_bronze_murraygellmann.png"
+    },
+    {
+      "id": "hannesolofgostaalfven",
+      "name": "Hannes Olof Gösta Alfvén",
+      "physicsYear": 1970,
+      "physicsYears": [
+        1970
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1970/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1970/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_hannesolofgostaalfven.png",
+      "bronze": "bust_bronze_hannesolofgostaalfven.png"
+    },
+    {
+      "id": "louiseugenefelixneel",
+      "name": "Louis Eugène Félix Néel",
+      "physicsYear": 1970,
+      "physicsYears": [
+        1970
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1970/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1970/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_louiseugenefelixneel.png",
+      "bronze": "bust_bronze_louiseugenefelixneel.png"
+    },
+    {
+      "id": "dennisgabor",
+      "name": "Dennis Gabor",
+      "physicsYear": 1971,
+      "physicsYears": [
+        1971
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1971/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1971/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_dennisgabor.png",
+      "bronze": "bust_bronze_dennisgabor.png"
+    },
+    {
+      "id": "leonneilcooper",
+      "name": "Leon Neil Cooper",
+      "physicsYear": 1972,
+      "physicsYears": [
+        1972
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1972/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1972/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_leonneilcooper.png",
+      "bronze": "bust_bronze_leonneilcooper.png"
+    },
+    {
+      "id": "johnrobertschrieffer",
+      "name": "John Robert Schrieffer",
+      "physicsYear": 1972,
+      "physicsYears": [
+        1972
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1972/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1972/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_johnrobertschrieffer.png",
+      "bronze": "bust_bronze_johnrobertschrieffer.png"
+    },
+    {
+      "id": "leoesaki",
+      "name": "Leo Esaki",
+      "physicsYear": 1973,
+      "physicsYears": [
+        1973
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1973/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_leoesaki.png",
+      "bronze": "bust_bronze_leoesaki.png"
+    },
+    {
+      "id": "ivargiaever",
+      "name": "Ivar Giaever",
+      "physicsYear": 1973,
+      "physicsYears": [
+        1973
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1973/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_ivargiaever.png",
+      "bronze": "bust_bronze_ivargiaever.png"
+    },
+    {
+      "id": "briandavidjosephson",
+      "name": "Brian David Josephson",
+      "physicsYear": 1973,
+      "physicsYears": [
+        1973
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1973/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_briandavidjosephson.png",
+      "bronze": "bust_bronze_briandavidjosephson.png"
+    },
+    {
+      "id": "martinryle",
+      "name": "Martin Ryle",
+      "physicsYear": 1974,
+      "physicsYears": [
+        1974
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1974/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1974/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_martinryle.png",
+      "bronze": "bust_bronze_martinryle.png"
+    },
+    {
+      "id": "antonyhewish",
+      "name": "Antony Hewish",
+      "physicsYear": 1974,
+      "physicsYears": [
+        1974
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1974/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1974/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_antonyhewish.png",
+      "bronze": "bust_bronze_antonyhewish.png"
+    },
+    {
+      "id": "aagebohr",
+      "name": "Aage Bohr",
+      "physicsYear": 1975,
+      "physicsYears": [
+        1975
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1975/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_aagebohr.png",
+      "bronze": "bust_bronze_aagebohr.png"
+    },
+    {
+      "id": "benroymottelson",
+      "name": "Ben Roy Mottelson",
+      "physicsYear": 1975,
+      "physicsYears": [
+        1975
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1975/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_benroymottelson.png",
+      "bronze": "bust_bronze_benroymottelson.png"
+    },
+    {
+      "id": "leojamesrainwater",
+      "name": "Leo James Rainwater",
+      "physicsYear": 1975,
+      "physicsYears": [
+        1975
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1975/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_leojamesrainwater.png",
+      "bronze": "bust_bronze_leojamesrainwater.png"
+    },
+    {
+      "id": "burtonrichter",
+      "name": "Burton Richter",
+      "physicsYear": 1976,
+      "physicsYears": [
+        1976
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1976/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1976/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_burtonrichter.png",
+      "bronze": "bust_bronze_burtonrichter.png"
+    },
+    {
+      "id": "samuelchaochungting",
+      "name": "Samuel Chao Chung Ting",
+      "physicsYear": 1976,
+      "physicsYears": [
+        1976
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1976/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1976/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_samuelchaochungting.png",
+      "bronze": "bust_bronze_samuelchaochungting.png"
+    },
+    {
+      "id": "philipwarrenanderson",
+      "name": "Philip Warren Anderson",
+      "physicsYear": 1977,
+      "physicsYears": [
+        1977
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1977/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_philipwarrenanderson.png",
+      "bronze": "bust_bronze_philipwarrenanderson.png"
+    },
+    {
+      "id": "nevillfrancismott",
+      "name": "Nevill Francis Mott",
+      "physicsYear": 1977,
+      "physicsYears": [
+        1977
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1977/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_nevillfrancismott.png",
+      "bronze": "bust_bronze_nevillfrancismott.png"
+    },
+    {
+      "id": "johnhasbrouckvanvleck",
+      "name": "John Hasbrouck Van Vleck",
+      "physicsYear": 1977,
+      "physicsYears": [
+        1977
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1977/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_johnhasbrouckvanvleck.png",
+      "bronze": "bust_bronze_johnhasbrouckvanvleck.png"
+    },
+    {
+      "id": "pyotrleonidovichkapitsa",
+      "name": "Pyotr Leonidovich Kapitsa",
+      "physicsYear": 1978,
+      "physicsYears": [
+        1978
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1978/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_pyotrleonidovichkapitsa.png",
+      "bronze": "bust_bronze_pyotrleonidovichkapitsa.png"
+    },
+    {
+      "id": "arnoallanpenzias",
+      "name": "Arno Allan Penzias",
+      "physicsYear": 1978,
+      "physicsYears": [
+        1978
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1978/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_arnoallanpenzias.png",
+      "bronze": "bust_bronze_arnoallanpenzias.png"
+    },
+    {
+      "id": "robertwoodrowwilson",
+      "name": "Robert Woodrow Wilson",
+      "physicsYear": 1978,
+      "physicsYears": [
+        1978
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1978/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_robertwoodrowwilson.png",
+      "bronze": "bust_bronze_robertwoodrowwilson.png"
+    },
+    {
+      "id": "sheldonleeglashow",
+      "name": "Sheldon Lee Glashow",
+      "physicsYear": 1979,
+      "physicsYears": [
+        1979
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1979/summary/"
+      ],
+      "symbol": "Birleşen etkileşimler",
+      "ivory": "bust_ivory_sheldonleeglashow.png",
+      "bronze": "bust_bronze_sheldonleeglashow.png"
+    },
+    {
+      "id": "salam",
+      "name": "Abdus Salam",
+      "physicsYear": 1979,
+      "physicsYears": [
+        1979
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1979/summary/"
+      ],
+      "symbol": "Elektrozayıf birleşme",
+      "ivory": "bust_ivory_salam.png",
+      "bronze": "bust_bronze_salam.png"
+    },
+    {
+      "id": "stevenweinberg",
+      "name": "Steven Weinberg",
+      "physicsYear": 1979,
+      "physicsYears": [
+        1979
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1979/summary/"
+      ],
+      "symbol": "Birleşen etkileşimler",
+      "ivory": "bust_ivory_stevenweinberg.png",
+      "bronze": "bust_bronze_stevenweinberg.png"
+    },
+    {
+      "id": "jameswatsoncronin",
+      "name": "James Watson Cronin",
+      "physicsYear": 1980,
+      "physicsYears": [
+        1980
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1980/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1980/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_jameswatsoncronin.png",
+      "bronze": "bust_bronze_jameswatsoncronin.png"
+    },
+    {
+      "id": "vallogsdonfitch",
+      "name": "Val Logsdon Fitch",
+      "physicsYear": 1980,
+      "physicsYears": [
+        1980
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1980/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1980/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_vallogsdonfitch.png",
+      "bronze": "bust_bronze_vallogsdonfitch.png"
+    },
+    {
+      "id": "nicolaasbloembergen",
+      "name": "Nicolaas Bloembergen",
+      "physicsYear": 1981,
+      "physicsYears": [
+        1981
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1981/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_nicolaasbloembergen.png",
+      "bronze": "bust_bronze_nicolaasbloembergen.png"
+    },
+    {
+      "id": "arthurleonardschawlow",
+      "name": "Arthur Leonard Schawlow",
+      "physicsYear": 1981,
+      "physicsYears": [
+        1981
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1981/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_arthurleonardschawlow.png",
+      "bronze": "bust_bronze_arthurleonardschawlow.png"
+    },
+    {
+      "id": "kaimsiegbahn",
+      "name": "Kai M. Siegbahn",
+      "physicsYear": 1981,
+      "physicsYears": [
+        1981
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1981/summary/"
+      ],
+      "symbol": "Elektron",
+      "ivory": "bust_ivory_kaimsiegbahn.png",
+      "bronze": "bust_bronze_kaimsiegbahn.png"
+    },
+    {
+      "id": "kennethgwilson",
+      "name": "Kenneth G. Wilson",
+      "physicsYear": 1982,
+      "physicsYears": [
+        1982
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1982/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1982/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_kennethgwilson.png",
+      "bronze": "bust_bronze_kennethgwilson.png"
+    },
+    {
+      "id": "subrahmanyanchandrasekhar",
+      "name": "Subrahmanyan Chandrasekhar",
+      "physicsYear": 1983,
+      "physicsYears": [
+        1983
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1983/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1983/summary/"
+      ],
+      "symbol": "Yıldız",
+      "ivory": "bust_ivory_subrahmanyanchandrasekhar.png",
+      "bronze": "bust_bronze_subrahmanyanchandrasekhar.png"
+    },
+    {
+      "id": "williamalfredfowler",
+      "name": "William Alfred Fowler",
+      "physicsYear": 1983,
+      "physicsYears": [
+        1983
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1983/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1983/summary/"
+      ],
+      "symbol": "Yıldız",
+      "ivory": "bust_ivory_williamalfredfowler.png",
+      "bronze": "bust_bronze_williamalfredfowler.png"
+    },
+    {
+      "id": "carlorubbia",
+      "name": "Carlo Rubbia",
+      "physicsYear": 1984,
+      "physicsYears": [
+        1984
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1984/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1984/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_carlorubbia.png",
+      "bronze": "bust_bronze_carlorubbia.png"
+    },
+    {
+      "id": "simonvandermeer",
+      "name": "Simon van der Meer",
+      "physicsYear": 1984,
+      "physicsYears": [
+        1984
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1984/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1984/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_simonvandermeer.png",
+      "bronze": "bust_bronze_simonvandermeer.png"
+    },
+    {
+      "id": "klausvonklitzing",
+      "name": "Klaus von Klitzing",
+      "physicsYear": 1985,
+      "physicsYears": [
+        1985
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1985/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1985/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_klausvonklitzing.png",
+      "bronze": "bust_bronze_klausvonklitzing.png"
+    },
+    {
+      "id": "ernstruska",
+      "name": "Ernst Ruska",
+      "physicsYear": 1986,
+      "physicsYears": [
+        1986
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1986/summary/"
+      ],
+      "symbol": "Mikroskop",
+      "ivory": "bust_ivory_ernstruska.png",
+      "bronze": "bust_bronze_ernstruska.png"
+    },
+    {
+      "id": "gerdbinnig",
+      "name": "Gerd Binnig",
+      "physicsYear": 1986,
+      "physicsYears": [
+        1986
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1986/summary/"
+      ],
+      "symbol": "Mikroskop",
+      "ivory": "bust_ivory_gerdbinnig.png",
+      "bronze": "bust_bronze_gerdbinnig.png"
+    },
+    {
+      "id": "heinrichrohrer",
+      "name": "Heinrich Rohrer",
+      "physicsYear": 1986,
+      "physicsYears": [
+        1986
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1986/summary/"
+      ],
+      "symbol": "Mikroskop",
+      "ivory": "bust_ivory_heinrichrohrer.png",
+      "bronze": "bust_bronze_heinrichrohrer.png"
+    },
+    {
+      "id": "jgeorgbednorz",
+      "name": "J. Georg Bednorz",
+      "physicsYear": 1987,
+      "physicsYears": [
+        1987
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1987/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1987/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_jgeorgbednorz.png",
+      "bronze": "bust_bronze_jgeorgbednorz.png"
+    },
+    {
+      "id": "kalexandermuller",
+      "name": "K. Alexander Müller",
+      "physicsYear": 1987,
+      "physicsYears": [
+        1987
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1987/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1987/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_kalexandermuller.png",
+      "bronze": "bust_bronze_kalexandermuller.png"
+    },
+    {
+      "id": "leonmlederman",
+      "name": "Leon M. Lederman",
+      "physicsYear": 1988,
+      "physicsYears": [
+        1988
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1988/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_leonmlederman.png",
+      "bronze": "bust_bronze_leonmlederman.png"
+    },
+    {
+      "id": "melvinschwartz",
+      "name": "Melvin Schwartz",
+      "physicsYear": 1988,
+      "physicsYears": [
+        1988
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1988/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_melvinschwartz.png",
+      "bronze": "bust_bronze_melvinschwartz.png"
+    },
+    {
+      "id": "jacksteinberger",
+      "name": "Jack Steinberger",
+      "physicsYear": 1988,
+      "physicsYears": [
+        1988
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1988/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_jacksteinberger.png",
+      "bronze": "bust_bronze_jacksteinberger.png"
+    },
+    {
+      "id": "normanframsey",
+      "name": "Norman F. Ramsey",
+      "physicsYear": 1989,
+      "physicsYears": [
+        1989
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1989/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_normanframsey.png",
+      "bronze": "bust_bronze_normanframsey.png"
+    },
+    {
+      "id": "hansgdehmelt",
+      "name": "Hans G. Dehmelt",
+      "physicsYear": 1989,
+      "physicsYears": [
+        1989
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1989/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_hansgdehmelt.png",
+      "bronze": "bust_bronze_hansgdehmelt.png"
+    },
+    {
+      "id": "wolfgangpaul",
+      "name": "Wolfgang Paul",
+      "physicsYear": 1989,
+      "physicsYears": [
+        1989
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1989/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_wolfgangpaul.png",
+      "bronze": "bust_bronze_wolfgangpaul.png"
+    },
+    {
+      "id": "jeromeifriedman",
+      "name": "Jerome I. Friedman",
+      "physicsYear": 1990,
+      "physicsYears": [
+        1990
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1990/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_jeromeifriedman.png",
+      "bronze": "bust_bronze_jeromeifriedman.png"
+    },
+    {
+      "id": "henrywkendall",
+      "name": "Henry W. Kendall",
+      "physicsYear": 1990,
+      "physicsYears": [
+        1990
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1990/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_henrywkendall.png",
+      "bronze": "bust_bronze_henrywkendall.png"
+    },
+    {
+      "id": "richardetaylor",
+      "name": "Richard E. Taylor",
+      "physicsYear": 1990,
+      "physicsYears": [
+        1990
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1990/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_richardetaylor.png",
+      "bronze": "bust_bronze_richardetaylor.png"
+    },
+    {
+      "id": "pierregillesdegennes",
+      "name": "Pierre-Gilles de Gennes",
+      "physicsYear": 1991,
+      "physicsYears": [
+        1991
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1991/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1991/summary/"
+      ],
+      "symbol": "Kristal",
+      "ivory": "bust_ivory_pierregillesdegennes.png",
+      "bronze": "bust_bronze_pierregillesdegennes.png"
+    },
+    {
+      "id": "georgescharpak",
+      "name": "Georges Charpak",
+      "physicsYear": 1992,
+      "physicsYears": [
+        1992
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1992/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1992/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_georgescharpak.png",
+      "bronze": "bust_bronze_georgescharpak.png"
+    },
+    {
+      "id": "russellahulse",
+      "name": "Russell A. Hulse",
+      "physicsYear": 1993,
+      "physicsYears": [
+        1993
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1993/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1993/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_russellahulse.png",
+      "bronze": "bust_bronze_russellahulse.png"
+    },
+    {
+      "id": "josephhtaylorjr",
+      "name": "Joseph H. Taylor Jr.",
+      "physicsYear": 1993,
+      "physicsYears": [
+        1993
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1993/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1993/summary/"
+      ],
+      "symbol": "Radyo dalgaları",
+      "ivory": "bust_ivory_josephhtaylorjr.png",
+      "bronze": "bust_bronze_josephhtaylorjr.png"
+    },
+    {
+      "id": "bertramnbrockhouse",
+      "name": "Bertram N. Brockhouse",
+      "physicsYear": 1994,
+      "physicsYears": [
+        1994
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1994/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1994/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_bertramnbrockhouse.png",
+      "bronze": "bust_bronze_bertramnbrockhouse.png"
+    },
+    {
+      "id": "cliffordgshull",
+      "name": "Clifford G. Shull",
+      "physicsYear": 1994,
+      "physicsYears": [
+        1994
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1994/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1994/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_cliffordgshull.png",
+      "bronze": "bust_bronze_cliffordgshull.png"
+    },
+    {
+      "id": "martinlperl",
+      "name": "Martin L. Perl",
+      "physicsYear": 1995,
+      "physicsYears": [
+        1995
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1995/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1995/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_martinlperl.png",
+      "bronze": "bust_bronze_martinlperl.png"
+    },
+    {
+      "id": "frederickreines",
+      "name": "Frederick Reines",
+      "physicsYear": 1995,
+      "physicsYears": [
+        1995
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1995/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1995/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_frederickreines.png",
+      "bronze": "bust_bronze_frederickreines.png"
+    },
+    {
+      "id": "davidmlee",
+      "name": "David M. Lee",
+      "physicsYear": 1996,
+      "physicsYears": [
+        1996
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1996/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_davidmlee.png",
+      "bronze": "bust_bronze_davidmlee.png"
+    },
+    {
+      "id": "douglasdosheroff",
+      "name": "Douglas D. Osheroff",
+      "physicsYear": 1996,
+      "physicsYears": [
+        1996
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1996/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_douglasdosheroff.png",
+      "bronze": "bust_bronze_douglasdosheroff.png"
+    },
+    {
+      "id": "robertcrichardson",
+      "name": "Robert C. Richardson",
+      "physicsYear": 1996,
+      "physicsYears": [
+        1996
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1996/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_robertcrichardson.png",
+      "bronze": "bust_bronze_robertcrichardson.png"
+    },
+    {
+      "id": "stevenchu",
+      "name": "Steven Chu",
+      "physicsYear": 1997,
+      "physicsYears": [
+        1997
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1997/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_stevenchu.png",
+      "bronze": "bust_bronze_stevenchu.png"
+    },
+    {
+      "id": "claudecohentannoudji",
+      "name": "Claude Cohen-Tannoudji",
+      "physicsYear": 1997,
+      "physicsYears": [
+        1997
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1997/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_claudecohentannoudji.png",
+      "bronze": "bust_bronze_claudecohentannoudji.png"
+    },
+    {
+      "id": "williamdphillips",
+      "name": "William D. Phillips",
+      "physicsYear": 1997,
+      "physicsYears": [
+        1997
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1997/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_williamdphillips.png",
+      "bronze": "bust_bronze_williamdphillips.png"
+    },
+    {
+      "id": "robertblaughlin",
+      "name": "Robert B. Laughlin",
+      "physicsYear": 1998,
+      "physicsYears": [
+        1998
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1998/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_robertblaughlin.png",
+      "bronze": "bust_bronze_robertblaughlin.png"
+    },
+    {
+      "id": "horstlstormer",
+      "name": "Horst L. Störmer",
+      "physicsYear": 1998,
+      "physicsYears": [
+        1998
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1998/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_horstlstormer.png",
+      "bronze": "bust_bronze_horstlstormer.png"
+    },
+    {
+      "id": "danielctsui",
+      "name": "Daniel C. Tsui",
+      "physicsYear": 1998,
+      "physicsYears": [
+        1998
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1998/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_danielctsui.png",
+      "bronze": "bust_bronze_danielctsui.png"
+    },
+    {
+      "id": "gerardusthooft",
+      "name": "Gerardus 't Hooft",
+      "physicsYear": 1999,
+      "physicsYears": [
+        1999
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1999/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1999/summary/"
+      ],
+      "symbol": "Birleşen etkileşimler",
+      "ivory": "bust_ivory_gerardusthooft.png",
+      "bronze": "bust_bronze_gerardusthooft.png"
+    },
+    {
+      "id": "martinusjgveltman",
+      "name": "Martinus J. G. Veltman",
+      "physicsYear": 1999,
+      "physicsYears": [
+        1999
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/1999/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1999/summary/"
+      ],
+      "symbol": "Birleşen etkileşimler",
+      "ivory": "bust_ivory_martinusjgveltman.png",
+      "bronze": "bust_bronze_martinusjgveltman.png"
+    },
+    {
+      "id": "zhoresialferov",
+      "name": "Zhores I. Alferov",
+      "physicsYear": 2000,
+      "physicsYears": [
+        2000
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2000/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_zhoresialferov.png",
+      "bronze": "bust_bronze_zhoresialferov.png"
+    },
+    {
+      "id": "herbertkroemer",
+      "name": "Herbert Kroemer",
+      "physicsYear": 2000,
+      "physicsYears": [
+        2000
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2000/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_herbertkroemer.png",
+      "bronze": "bust_bronze_herbertkroemer.png"
+    },
+    {
+      "id": "jackskilby",
+      "name": "Jack S. Kilby",
+      "physicsYear": 2000,
+      "physicsYears": [
+        2000
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2000/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_jackskilby.png",
+      "bronze": "bust_bronze_jackskilby.png"
+    },
+    {
+      "id": "ericacornell",
+      "name": "Eric A. Cornell",
+      "physicsYear": 2001,
+      "physicsYears": [
+        2001
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2001/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_ericacornell.png",
+      "bronze": "bust_bronze_ericacornell.png"
+    },
+    {
+      "id": "wolfgangketterle",
+      "name": "Wolfgang Ketterle",
+      "physicsYear": 2001,
+      "physicsYears": [
+        2001
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2001/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_wolfgangketterle.png",
+      "bronze": "bust_bronze_wolfgangketterle.png"
+    },
+    {
+      "id": "carlewieman",
+      "name": "Carl E. Wieman",
+      "physicsYear": 2001,
+      "physicsYears": [
+        2001
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2001/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_carlewieman.png",
+      "bronze": "bust_bronze_carlewieman.png"
+    },
+    {
+      "id": "raymonddavisjr",
+      "name": "Raymond Davis Jr.",
+      "physicsYear": 2002,
+      "physicsYears": [
+        2002
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2002/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_raymonddavisjr.png",
+      "bronze": "bust_bronze_raymonddavisjr.png"
+    },
+    {
+      "id": "masatoshikoshiba",
+      "name": "Masatoshi Koshiba",
+      "physicsYear": 2002,
+      "physicsYears": [
+        2002
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2002/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_masatoshikoshiba.png",
+      "bronze": "bust_bronze_masatoshikoshiba.png"
+    },
+    {
+      "id": "riccardogiacconi",
+      "name": "Riccardo Giacconi",
+      "physicsYear": 2002,
+      "physicsYears": [
+        2002
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2002/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_riccardogiacconi.png",
+      "bronze": "bust_bronze_riccardogiacconi.png"
+    },
+    {
+      "id": "alexeiaabrikosov",
+      "name": "Alexei A. Abrikosov",
+      "physicsYear": 2003,
+      "physicsYears": [
+        2003
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2003/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_alexeiaabrikosov.png",
+      "bronze": "bust_bronze_alexeiaabrikosov.png"
+    },
+    {
+      "id": "vitalylginzburg",
+      "name": "Vitaly L. Ginzburg",
+      "physicsYear": 2003,
+      "physicsYears": [
+        2003
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2003/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_vitalylginzburg.png",
+      "bronze": "bust_bronze_vitalylginzburg.png"
+    },
+    {
+      "id": "anthonyjleggett",
+      "name": "Anthony J. Leggett",
+      "physicsYear": 2003,
+      "physicsYears": [
+        2003
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2003/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_anthonyjleggett.png",
+      "bronze": "bust_bronze_anthonyjleggett.png"
+    },
+    {
+      "id": "davidjgross",
+      "name": "David J. Gross",
+      "physicsYear": 2004,
+      "physicsYears": [
+        2004
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2004/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_davidjgross.png",
+      "bronze": "bust_bronze_davidjgross.png"
+    },
+    {
+      "id": "hdavidpolitzer",
+      "name": "H. David Politzer",
+      "physicsYear": 2004,
+      "physicsYears": [
+        2004
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2004/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_hdavidpolitzer.png",
+      "bronze": "bust_bronze_hdavidpolitzer.png"
+    },
+    {
+      "id": "frankwilczek",
+      "name": "Frank Wilczek",
+      "physicsYear": 2004,
+      "physicsYears": [
+        2004
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2004/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_frankwilczek.png",
+      "bronze": "bust_bronze_frankwilczek.png"
+    },
+    {
+      "id": "royjglauber",
+      "name": "Roy J. Glauber",
+      "physicsYear": 2005,
+      "physicsYears": [
+        2005
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2005/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_royjglauber.png",
+      "bronze": "bust_bronze_royjglauber.png"
+    },
+    {
+      "id": "johnlhall",
+      "name": "John L. Hall",
+      "physicsYear": 2005,
+      "physicsYears": [
+        2005
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2005/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_johnlhall.png",
+      "bronze": "bust_bronze_johnlhall.png"
+    },
+    {
+      "id": "theodorwhansch",
+      "name": "Theodor W. Hänsch",
+      "physicsYear": 2005,
+      "physicsYears": [
+        2005
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2005/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_theodorwhansch.png",
+      "bronze": "bust_bronze_theodorwhansch.png"
+    },
+    {
+      "id": "johncmather",
+      "name": "John C. Mather",
+      "physicsYear": 2006,
+      "physicsYears": [
+        2006
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2006/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2006/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_johncmather.png",
+      "bronze": "bust_bronze_johncmather.png"
+    },
+    {
+      "id": "georgefsmoot",
+      "name": "George F. Smoot",
+      "physicsYear": 2006,
+      "physicsYears": [
+        2006
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2006/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2006/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_georgefsmoot.png",
+      "bronze": "bust_bronze_georgefsmoot.png"
+    },
+    {
+      "id": "albertfert",
+      "name": "Albert Fert",
+      "physicsYear": 2007,
+      "physicsYears": [
+        2007
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2007/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2007/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_albertfert.png",
+      "bronze": "bust_bronze_albertfert.png"
+    },
+    {
+      "id": "petergrunberg",
+      "name": "Peter Grünberg",
+      "physicsYear": 2007,
+      "physicsYears": [
+        2007
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2007/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2007/summary/"
+      ],
+      "symbol": "Mıknatıs",
+      "ivory": "bust_ivory_petergrunberg.png",
+      "bronze": "bust_bronze_petergrunberg.png"
+    },
+    {
+      "id": "yoichironambu",
+      "name": "Yoichiro Nambu",
+      "physicsYear": 2008,
+      "physicsYears": [
+        2008
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2008/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_yoichironambu.png",
+      "bronze": "bust_bronze_yoichironambu.png"
+    },
+    {
+      "id": "makotokobayashi",
+      "name": "Makoto Kobayashi",
+      "physicsYear": 2008,
+      "physicsYears": [
+        2008
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2008/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_makotokobayashi.png",
+      "bronze": "bust_bronze_makotokobayashi.png"
+    },
+    {
+      "id": "toshihidemaskawa",
+      "name": "Toshihide Maskawa",
+      "physicsYear": 2008,
+      "physicsYears": [
+        2008
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2008/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_toshihidemaskawa.png",
+      "bronze": "bust_bronze_toshihidemaskawa.png"
+    },
+    {
+      "id": "charleskuenkao",
+      "name": "Charles Kuen Kao",
+      "physicsYear": 2009,
+      "physicsYears": [
+        2009
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2009/summary/"
+      ],
+      "symbol": "Prizma",
+      "ivory": "bust_ivory_charleskuenkao.png",
+      "bronze": "bust_bronze_charleskuenkao.png"
+    },
+    {
+      "id": "willardsboyle",
+      "name": "Willard S. Boyle",
+      "physicsYear": 2009,
+      "physicsYears": [
+        2009
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2009/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_willardsboyle.png",
+      "bronze": "bust_bronze_willardsboyle.png"
+    },
+    {
+      "id": "georgeesmith",
+      "name": "George E. Smith",
+      "physicsYear": 2009,
+      "physicsYears": [
+        2009
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2009/summary/"
+      ],
+      "symbol": "Yarı iletken",
+      "ivory": "bust_ivory_georgeesmith.png",
+      "bronze": "bust_bronze_georgeesmith.png"
+    },
+    {
+      "id": "andregeim",
+      "name": "Andre Geim",
+      "physicsYear": 2010,
+      "physicsYears": [
+        2010
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2010/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2010/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_andregeim.png",
+      "bronze": "bust_bronze_andregeim.png"
+    },
+    {
+      "id": "konstantinnovoselov",
+      "name": "Konstantin Novoselov",
+      "physicsYear": 2010,
+      "physicsYears": [
+        2010
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2010/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2010/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_konstantinnovoselov.png",
+      "bronze": "bust_bronze_konstantinnovoselov.png"
+    },
+    {
+      "id": "saulperlmutter",
+      "name": "Saul Perlmutter",
+      "physicsYear": 2011,
+      "physicsYears": [
+        2011
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2011/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_saulperlmutter.png",
+      "bronze": "bust_bronze_saulperlmutter.png"
+    },
+    {
+      "id": "brianpschmidt",
+      "name": "Brian P. Schmidt",
+      "physicsYear": 2011,
+      "physicsYears": [
+        2011
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2011/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_brianpschmidt.png",
+      "bronze": "bust_bronze_brianpschmidt.png"
+    },
+    {
+      "id": "adamgriess",
+      "name": "Adam G. Riess",
+      "physicsYear": 2011,
+      "physicsYears": [
+        2011
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2011/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_adamgriess.png",
+      "bronze": "bust_bronze_adamgriess.png"
+    },
+    {
+      "id": "sergeharoche",
+      "name": "Serge Haroche",
+      "physicsYear": 2012,
+      "physicsYears": [
+        2012
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2012/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2012/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_sergeharoche.png",
+      "bronze": "bust_bronze_sergeharoche.png"
+    },
+    {
+      "id": "davidjwineland",
+      "name": "David J. Wineland",
+      "physicsYear": 2012,
+      "physicsYears": [
+        2012
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2012/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2012/summary/"
+      ],
+      "symbol": "Atom",
+      "ivory": "bust_ivory_davidjwineland.png",
+      "bronze": "bust_bronze_davidjwineland.png"
+    },
+    {
+      "id": "francoisenglert",
+      "name": "François Englert",
+      "physicsYear": 2013,
+      "physicsYears": [
+        2013
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2013/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2013/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_francoisenglert.png",
+      "bronze": "bust_bronze_francoisenglert.png"
+    },
+    {
+      "id": "peterwhiggs",
+      "name": "Peter W. Higgs",
+      "physicsYear": 2013,
+      "physicsYears": [
+        2013
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2013/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2013/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_peterwhiggs.png",
+      "bronze": "bust_bronze_peterwhiggs.png"
+    },
+    {
+      "id": "isamuakasaki",
+      "name": "Isamu Akasaki",
+      "physicsYear": 2014,
+      "physicsYears": [
+        2014
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2014/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_isamuakasaki.png",
+      "bronze": "bust_bronze_isamuakasaki.png"
+    },
+    {
+      "id": "hiroshiamano",
+      "name": "Hiroshi Amano",
+      "physicsYear": 2014,
+      "physicsYears": [
+        2014
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2014/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_hiroshiamano.png",
+      "bronze": "bust_bronze_hiroshiamano.png"
+    },
+    {
+      "id": "shujinakamura",
+      "name": "Shuji Nakamura",
+      "physicsYear": 2014,
+      "physicsYears": [
+        2014
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2014/summary/"
+      ],
+      "symbol": "Işın",
+      "ivory": "bust_ivory_shujinakamura.png",
+      "bronze": "bust_bronze_shujinakamura.png"
+    },
+    {
+      "id": "takaakikajita",
+      "name": "Takaaki Kajita",
+      "physicsYear": 2015,
+      "physicsYears": [
+        2015
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2015/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2015/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_takaakikajita.png",
+      "bronze": "bust_bronze_takaakikajita.png"
+    },
+    {
+      "id": "arthurbmcdonald",
+      "name": "Arthur B. McDonald",
+      "physicsYear": 2015,
+      "physicsYears": [
+        2015
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2015/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2015/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_arthurbmcdonald.png",
+      "bronze": "bust_bronze_arthurbmcdonald.png"
+    },
+    {
+      "id": "davidjthouless",
+      "name": "David J. Thouless",
+      "physicsYear": 2016,
+      "physicsYears": [
+        2016
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2016/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_davidjthouless.png",
+      "bronze": "bust_bronze_davidjthouless.png"
+    },
+    {
+      "id": "fduncanmhaldane",
+      "name": "F. Duncan M. Haldane",
+      "physicsYear": 2016,
+      "physicsYears": [
+        2016
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2016/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_fduncanmhaldane.png",
+      "bronze": "bust_bronze_fduncanmhaldane.png"
+    },
+    {
+      "id": "jmichaelkosterlitz",
+      "name": "J. Michael Kosterlitz",
+      "physicsYear": 2016,
+      "physicsYears": [
+        2016
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2016/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_jmichaelkosterlitz.png",
+      "bronze": "bust_bronze_jmichaelkosterlitz.png"
+    },
+    {
+      "id": "rainerweiss",
+      "name": "Rainer Weiss",
+      "physicsYear": 2017,
+      "physicsYears": [
+        2017
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2017/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_rainerweiss.png",
+      "bronze": "bust_bronze_rainerweiss.png"
+    },
+    {
+      "id": "barrycbarish",
+      "name": "Barry C. Barish",
+      "physicsYear": 2017,
+      "physicsYears": [
+        2017
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2017/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_barrycbarish.png",
+      "bronze": "bust_bronze_barrycbarish.png"
+    },
+    {
+      "id": "kipsthorne",
+      "name": "Kip S. Thorne",
+      "physicsYear": 2017,
+      "physicsYears": [
+        2017
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2017/summary/"
+      ],
+      "symbol": "Dalga",
+      "ivory": "bust_ivory_kipsthorne.png",
+      "bronze": "bust_bronze_kipsthorne.png"
+    },
+    {
+      "id": "arthurashkin",
+      "name": "Arthur Ashkin",
+      "physicsYear": 2018,
+      "physicsYears": [
+        2018
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2018/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_arthurashkin.png",
+      "bronze": "bust_bronze_arthurashkin.png"
+    },
+    {
+      "id": "gerardmourou",
+      "name": "Gérard Mourou",
+      "physicsYear": 2018,
+      "physicsYears": [
+        2018
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2018/summary/"
+      ],
+      "symbol": "Lazer",
+      "ivory": "bust_ivory_gerardmourou.png",
+      "bronze": "bust_bronze_gerardmourou.png"
+    },
+    {
+      "id": "strickland",
+      "name": "Donna Strickland",
+      "physicsYear": 2018,
+      "physicsYears": [
+        2018
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2018/summary/"
+      ],
+      "symbol": "Lazer atması",
+      "ivory": "bust_ivory_strickland.png",
+      "bronze": "bust_bronze_strickland.png"
+    },
+    {
+      "id": "jamespeebles",
+      "name": "James Peebles",
+      "physicsYear": 2019,
+      "physicsYears": [
+        2019
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2019/summary/"
+      ],
+      "symbol": "Gökada",
+      "ivory": "bust_ivory_jamespeebles.png",
+      "bronze": "bust_bronze_jamespeebles.png"
+    },
+    {
+      "id": "michelmayor",
+      "name": "Michel Mayor",
+      "physicsYear": 2019,
+      "physicsYears": [
+        2019
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2019/summary/"
+      ],
+      "symbol": "Yıldız",
+      "ivory": "bust_ivory_michelmayor.png",
+      "bronze": "bust_bronze_michelmayor.png"
+    },
+    {
+      "id": "didierqueloz",
+      "name": "Didier Queloz",
+      "physicsYear": 2019,
+      "physicsYears": [
+        2019
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2019/summary/"
+      ],
+      "symbol": "Yıldız",
+      "ivory": "bust_ivory_didierqueloz.png",
+      "bronze": "bust_bronze_didierqueloz.png"
+    },
+    {
+      "id": "rogerpenrose",
+      "name": "Roger Penrose",
+      "physicsYear": 2020,
+      "physicsYears": [
+        2020
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2020/summary/"
+      ],
+      "symbol": "Kara delik",
+      "ivory": "bust_ivory_rogerpenrose.png",
+      "bronze": "bust_bronze_rogerpenrose.png"
+    },
+    {
+      "id": "reinhardgenzel",
+      "name": "Reinhard Genzel",
+      "physicsYear": 2020,
+      "physicsYears": [
+        2020
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2020/summary/"
+      ],
+      "symbol": "Kara delik",
+      "ivory": "bust_ivory_reinhardgenzel.png",
+      "bronze": "bust_bronze_reinhardgenzel.png"
+    },
+    {
+      "id": "ghez",
+      "name": "Andrea Ghez",
+      "physicsYear": 2020,
+      "physicsYears": [
+        2020
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2020/summary/"
+      ],
+      "symbol": "Kara delik",
+      "ivory": "bust_ivory_ghez.png",
+      "bronze": "bust_bronze_ghez.png"
+    },
+    {
+      "id": "syukuromanabe",
+      "name": "Syukuro Manabe",
+      "physicsYear": 2021,
+      "physicsYears": [
+        2021
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2021/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_syukuromanabe.png",
+      "bronze": "bust_bronze_syukuromanabe.png"
+    },
+    {
+      "id": "klaushasselmann",
+      "name": "Klaus Hasselmann",
+      "physicsYear": 2021,
+      "physicsYears": [
+        2021
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2021/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_klaushasselmann.png",
+      "bronze": "bust_bronze_klaushasselmann.png"
+    },
+    {
+      "id": "giorgioparisi",
+      "name": "Giorgio Parisi",
+      "physicsYear": 2021,
+      "physicsYears": [
+        2021
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2021/summary/"
+      ],
+      "symbol": "Örgü",
+      "ivory": "bust_ivory_giorgioparisi.png",
+      "bronze": "bust_bronze_giorgioparisi.png"
+    },
+    {
+      "id": "alainaspect",
+      "name": "Alain Aspect",
+      "physicsYear": 2022,
+      "physicsYears": [
+        2022
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      ],
+      "symbol": "Parçacık çifti",
+      "ivory": "bust_ivory_alainaspect.png",
+      "bronze": "bust_bronze_alainaspect.png"
+    },
+    {
+      "id": "johnfclauser",
+      "name": "John F. Clauser",
+      "physicsYear": 2022,
+      "physicsYears": [
+        2022
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      ],
+      "symbol": "Parçacık çifti",
+      "ivory": "bust_ivory_johnfclauser.png",
+      "bronze": "bust_bronze_johnfclauser.png"
+    },
+    {
+      "id": "antonzeilinger",
+      "name": "Anton Zeilinger",
+      "physicsYear": 2022,
+      "physicsYears": [
+        2022
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      ],
+      "symbol": "Parçacık çifti",
+      "ivory": "bust_ivory_antonzeilinger.png",
+      "bronze": "bust_bronze_antonzeilinger.png"
+    },
+    {
+      "id": "pierreagostini",
+      "name": "Pierre Agostini",
+      "physicsYear": 2023,
+      "physicsYears": [
+        2023
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2023/summary/"
+      ],
+      "symbol": "Atosaniye darbesi",
+      "ivory": "bust_ivory_pierreagostini.png",
+      "bronze": "bust_bronze_pierreagostini.png"
+    },
+    {
+      "id": "ferenckrausz",
+      "name": "Ferenc Krausz",
+      "physicsYear": 2023,
+      "physicsYears": [
+        2023
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2023/summary/"
+      ],
+      "symbol": "Atosaniye darbesi",
+      "ivory": "bust_ivory_ferenckrausz.png",
+      "bronze": "bust_bronze_ferenckrausz.png"
+    },
+    {
+      "id": "lhuillier",
+      "name": "Anne L’Huillier",
+      "physicsYear": 2023,
+      "physicsYears": [
+        2023
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2023/summary/"
+      ],
+      "symbol": "Attosaniyelik ışık atımları",
+      "ivory": "bust_ivory_lhuillier.png",
+      "bronze": "bust_bronze_lhuillier.png"
+    },
+    {
+      "id": "johnjhopfield",
+      "name": "John J. Hopfield",
+      "physicsYear": 2024,
+      "physicsYears": [
+        2024
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2024/summary/"
+      ],
+      "symbol": "Sinir ağı",
+      "ivory": "bust_ivory_johnjhopfield.png",
+      "bronze": "bust_bronze_johnjhopfield.png"
+    },
+    {
+      "id": "geoffreyhinton",
+      "name": "Geoffrey Hinton",
+      "physicsYear": 2024,
+      "physicsYears": [
+        2024
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2024/summary/"
+      ],
+      "symbol": "Sinir ağı",
+      "ivory": "bust_ivory_geoffreyhinton.png",
+      "bronze": "bust_bronze_geoffreyhinton.png"
+    },
+    {
+      "id": "johnclarke",
+      "name": "John Clarke",
+      "physicsYear": 2025,
+      "physicsYears": [
+        2025
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2025/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_johnclarke.png",
+      "bronze": "bust_bronze_johnclarke.png"
+    },
+    {
+      "id": "michelhdevoret",
+      "name": "Michel H. Devoret",
+      "physicsYear": 2025,
+      "physicsYears": [
+        2025
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2025/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_michelhdevoret.png",
+      "bronze": "bust_bronze_michelhdevoret.png"
+    },
+    {
+      "id": "johnmmartinis",
+      "name": "John M. Martinis",
+      "physicsYear": 2025,
+      "physicsYears": [
+        2025
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2025/summary/"
+      ],
+      "symbol": "Düşük sıcaklık",
+      "ivory": "bust_ivory_johnmmartinis.png",
+      "bronze": "bust_bronze_johnmmartinis.png"
+    },
+    {
+      "id": "francishalzen",
+      "name": "Francis Halzen",
+      "physicsYear": 2026,
+      "physicsYears": [
+        2026
+      ],
+      "source": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2026/summary/"
+      ],
+      "symbol": "Parçacıklar",
+      "ivory": "bust_ivory_francishalzen.png",
+      "bronze": "bust_bronze_francishalzen.png"
+    }
+  ],
+  "pawns": [
+    "atom",
+    "star",
+    "nobel"
+  ],
+  "crowns": [
+    "king",
+    "queen",
+    "super"
+  ],
+  "chessEmblems": [
+    "k",
+    "q",
+    "r",
+    "b",
+    "n",
+    "p",
+    "a"
+  ],
+  "portraitNote": "Illustrative AI-generated likenesses, not authenticated historical portraits.",
+  "awards": [
+    {
+      "year": 1901,
+      "id": "wilhelmconradrontgen",
+      "name": "Wilhelm Conrad Röntgen",
+      "source": "https://www.nobelprize.org/prizes/physics/1901/summary/"
+    },
+    {
+      "year": 1902,
+      "id": "hendrikantoonlorentz",
+      "name": "Hendrik Antoon Lorentz",
+      "source": "https://www.nobelprize.org/prizes/physics/1902/summary/"
+    },
+    {
+      "year": 1902,
+      "id": "pieterzeeman",
+      "name": "Pieter Zeeman",
+      "source": "https://www.nobelprize.org/prizes/physics/1902/summary/"
+    },
+    {
+      "year": 1903,
+      "id": "antoinehenribecquerel",
+      "name": "Antoine Henri Becquerel",
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/"
+    },
+    {
+      "year": 1903,
+      "id": "pierrecurie",
+      "name": "Pierre Curie",
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/"
+    },
+    {
+      "year": 1903,
+      "id": "curie",
+      "name": "Marie Skłodowska Curie",
+      "source": "https://www.nobelprize.org/prizes/physics/1903/summary/"
+    },
+    {
+      "year": 1904,
+      "id": "lordrayleighjohnwilliamstrutt",
+      "name": "Lord Rayleigh (John William Strutt)",
+      "source": "https://www.nobelprize.org/prizes/physics/1904/summary/"
+    },
+    {
+      "year": 1905,
+      "id": "philippeduardantonvonlenard",
+      "name": "Philipp Eduard Anton von Lenard",
+      "source": "https://www.nobelprize.org/prizes/physics/1905/summary/"
+    },
+    {
+      "year": 1906,
+      "id": "josephjohnthomson",
+      "name": "Joseph John Thomson",
+      "source": "https://www.nobelprize.org/prizes/physics/1906/summary/"
+    },
+    {
+      "year": 1907,
+      "id": "albertabrahammichelson",
+      "name": "Albert Abraham Michelson",
+      "source": "https://www.nobelprize.org/prizes/physics/1907/summary/"
+    },
+    {
+      "year": 1908,
+      "id": "gabriellippmann",
+      "name": "Gabriel Lippmann",
+      "source": "https://www.nobelprize.org/prizes/physics/1908/summary/"
+    },
+    {
+      "year": 1909,
+      "id": "guglielmomarconi",
+      "name": "Guglielmo Marconi",
+      "source": "https://www.nobelprize.org/prizes/physics/1909/summary/"
+    },
+    {
+      "year": 1909,
+      "id": "karlferdinandbraun",
+      "name": "Karl Ferdinand Braun",
+      "source": "https://www.nobelprize.org/prizes/physics/1909/summary/"
+    },
+    {
+      "year": 1910,
+      "id": "johannesdiderikvanderwaals",
+      "name": "Johannes Diderik van der Waals",
+      "source": "https://www.nobelprize.org/prizes/physics/1910/summary/"
+    },
+    {
+      "year": 1911,
+      "id": "wilhelmwien",
+      "name": "Wilhelm Wien",
+      "source": "https://www.nobelprize.org/prizes/physics/1911/summary/"
+    },
+    {
+      "year": 1912,
+      "id": "nilsgustafdalen",
+      "name": "Nils Gustaf Dalén",
+      "source": "https://www.nobelprize.org/prizes/physics/1912/summary/"
+    },
+    {
+      "year": 1913,
+      "id": "heikekamerlinghonnes",
+      "name": "Heike Kamerlingh Onnes",
+      "source": "https://www.nobelprize.org/prizes/physics/1913/summary/"
+    },
+    {
+      "year": 1914,
+      "id": "maxvonlaue",
+      "name": "Max von Laue",
+      "source": "https://www.nobelprize.org/prizes/physics/1914/summary/"
+    },
+    {
+      "year": 1915,
+      "id": "williamhenrybragg",
+      "name": "William Henry Bragg",
+      "source": "https://www.nobelprize.org/prizes/physics/1915/summary/"
+    },
+    {
+      "year": 1915,
+      "id": "williamlawrencebragg",
+      "name": "William Lawrence Bragg",
+      "source": "https://www.nobelprize.org/prizes/physics/1915/summary/"
+    },
+    {
+      "year": 1917,
+      "id": "charlesgloverbarkla",
+      "name": "Charles Glover Barkla",
+      "source": "https://www.nobelprize.org/prizes/physics/1917/summary/"
+    },
+    {
+      "year": 1918,
+      "id": "planck",
+      "name": "Max Planck",
+      "source": "https://www.nobelprize.org/prizes/physics/1918/summary/"
+    },
+    {
+      "year": 1919,
+      "id": "johannesstark",
+      "name": "Johannes Stark",
+      "source": "https://www.nobelprize.org/prizes/physics/1919/summary/"
+    },
+    {
+      "year": 1920,
+      "id": "charlesedouardguillaume",
+      "name": "Charles Édouard Guillaume",
+      "source": "https://www.nobelprize.org/prizes/physics/1920/summary/"
+    },
+    {
+      "year": 1921,
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "source": "https://www.nobelprize.org/prizes/physics/1921/summary/"
+    },
+    {
+      "year": 1922,
+      "id": "bohr",
+      "name": "Niels Bohr",
+      "source": "https://www.nobelprize.org/prizes/physics/1922/summary/"
+    },
+    {
+      "year": 1923,
+      "id": "robertandrewsmillikan",
+      "name": "Robert Andrews Millikan",
+      "source": "https://www.nobelprize.org/prizes/physics/1923/summary/"
+    },
+    {
+      "year": 1924,
+      "id": "karlmannegeorgsiegbahn",
+      "name": "Karl Manne Georg Siegbahn",
+      "source": "https://www.nobelprize.org/prizes/physics/1924/summary/"
+    },
+    {
+      "year": 1925,
+      "id": "jamesfranck",
+      "name": "James Franck",
+      "source": "https://www.nobelprize.org/prizes/physics/1925/summary/"
+    },
+    {
+      "year": 1925,
+      "id": "gustavludwighertz",
+      "name": "Gustav Ludwig Hertz",
+      "source": "https://www.nobelprize.org/prizes/physics/1925/summary/"
+    },
+    {
+      "year": 1926,
+      "id": "jeanbaptisteperrin",
+      "name": "Jean Baptiste Perrin",
+      "source": "https://www.nobelprize.org/prizes/physics/1926/summary/"
+    },
+    {
+      "year": 1927,
+      "id": "arthurhollycompton",
+      "name": "Arthur Holly Compton",
+      "source": "https://www.nobelprize.org/prizes/physics/1927/summary/"
+    },
+    {
+      "year": 1927,
+      "id": "charlesthomsonreeswilson",
+      "name": "Charles Thomson Rees Wilson",
+      "source": "https://www.nobelprize.org/prizes/physics/1927/summary/"
+    },
+    {
+      "year": 1928,
+      "id": "owenwillansrichardson",
+      "name": "Owen Willans Richardson",
+      "source": "https://www.nobelprize.org/prizes/physics/1928/summary/"
+    },
+    {
+      "year": 1929,
+      "id": "louisvictorpierreraymonddebroglie",
+      "name": "Louis-Victor Pierre Raymond de Broglie",
+      "source": "https://www.nobelprize.org/prizes/physics/1929/summary/"
+    },
+    {
+      "year": 1930,
+      "id": "raman",
+      "name": "C. V. Raman",
+      "source": "https://www.nobelprize.org/prizes/physics/1930/summary/"
+    },
+    {
+      "year": 1932,
+      "id": "heisenberg",
+      "name": "Werner Heisenberg",
+      "source": "https://www.nobelprize.org/prizes/physics/1932/summary/"
+    },
+    {
+      "year": 1933,
+      "id": "schrodinger",
+      "name": "Erwin Schrödinger",
+      "source": "https://www.nobelprize.org/prizes/physics/1933/summary/"
+    },
+    {
+      "year": 1933,
+      "id": "dirac",
+      "name": "Paul Dirac",
+      "source": "https://www.nobelprize.org/prizes/physics/1933/summary/"
+    },
+    {
+      "year": 1935,
+      "id": "jameschadwick",
+      "name": "James Chadwick",
+      "source": "https://www.nobelprize.org/prizes/physics/1935/summary/"
+    },
+    {
+      "year": 1936,
+      "id": "victorfranzhess",
+      "name": "Victor Franz Hess",
+      "source": "https://www.nobelprize.org/prizes/physics/1936/summary/"
+    },
+    {
+      "year": 1936,
+      "id": "carldavidanderson",
+      "name": "Carl David Anderson",
+      "source": "https://www.nobelprize.org/prizes/physics/1936/summary/"
+    },
+    {
+      "year": 1937,
+      "id": "clintonjosephdavisson",
+      "name": "Clinton Joseph Davisson",
+      "source": "https://www.nobelprize.org/prizes/physics/1937/summary/"
+    },
+    {
+      "year": 1937,
+      "id": "georgepagetthomson",
+      "name": "George Paget Thomson",
+      "source": "https://www.nobelprize.org/prizes/physics/1937/summary/"
+    },
+    {
+      "year": 1938,
+      "id": "enricofermi",
+      "name": "Enrico Fermi",
+      "source": "https://www.nobelprize.org/prizes/physics/1938/summary/"
+    },
+    {
+      "year": 1939,
+      "id": "ernestorlandolawrence",
+      "name": "Ernest Orlando Lawrence",
+      "source": "https://www.nobelprize.org/prizes/physics/1939/summary/"
+    },
+    {
+      "year": 1943,
+      "id": "ottostern",
+      "name": "Otto Stern",
+      "source": "https://www.nobelprize.org/prizes/physics/1943/summary/"
+    },
+    {
+      "year": 1944,
+      "id": "isidorisaacrabi",
+      "name": "Isidor Isaac Rabi",
+      "source": "https://www.nobelprize.org/prizes/physics/1944/summary/"
+    },
+    {
+      "year": 1945,
+      "id": "wolfgangpauli",
+      "name": "Wolfgang Pauli",
+      "source": "https://www.nobelprize.org/prizes/physics/1945/summary/"
+    },
+    {
+      "year": 1946,
+      "id": "percywilliamsbridgman",
+      "name": "Percy Williams Bridgman",
+      "source": "https://www.nobelprize.org/prizes/physics/1946/summary/"
+    },
+    {
+      "year": 1947,
+      "id": "edwardvictorappleton",
+      "name": "Edward Victor Appleton",
+      "source": "https://www.nobelprize.org/prizes/physics/1947/summary/"
+    },
+    {
+      "year": 1948,
+      "id": "patrickmaynardstuartblackett",
+      "name": "Patrick Maynard Stuart Blackett",
+      "source": "https://www.nobelprize.org/prizes/physics/1948/summary/"
+    },
+    {
+      "year": 1949,
+      "id": "yukawa",
+      "name": "Hideki Yukawa",
+      "source": "https://www.nobelprize.org/prizes/physics/1949/summary/"
+    },
+    {
+      "year": 1950,
+      "id": "cecilfrankpowell",
+      "name": "Cecil Frank Powell",
+      "source": "https://www.nobelprize.org/prizes/physics/1950/summary/"
+    },
+    {
+      "year": 1951,
+      "id": "johndouglascockcroft",
+      "name": "John Douglas Cockcroft",
+      "source": "https://www.nobelprize.org/prizes/physics/1951/summary/"
+    },
+    {
+      "year": 1951,
+      "id": "ernestthomassintonwalton",
+      "name": "Ernest Thomas Sinton Walton",
+      "source": "https://www.nobelprize.org/prizes/physics/1951/summary/"
+    },
+    {
+      "year": 1952,
+      "id": "felixbloch",
+      "name": "Felix Bloch",
+      "source": "https://www.nobelprize.org/prizes/physics/1952/summary/"
+    },
+    {
+      "year": 1952,
+      "id": "edwardmillspurcell",
+      "name": "Edward Mills Purcell",
+      "source": "https://www.nobelprize.org/prizes/physics/1952/summary/"
+    },
+    {
+      "year": 1953,
+      "id": "fritszernike",
+      "name": "Frits Zernike",
+      "source": "https://www.nobelprize.org/prizes/physics/1953/summary/"
+    },
+    {
+      "year": 1954,
+      "id": "maxborn",
+      "name": "Max Born",
+      "source": "https://www.nobelprize.org/prizes/physics/1954/summary/"
+    },
+    {
+      "year": 1954,
+      "id": "waltherbothe",
+      "name": "Walther Bothe",
+      "source": "https://www.nobelprize.org/prizes/physics/1954/summary/"
+    },
+    {
+      "year": 1955,
+      "id": "williseugenelamb",
+      "name": "Willis Eugene Lamb",
+      "source": "https://www.nobelprize.org/prizes/physics/1955/summary/"
+    },
+    {
+      "year": 1955,
+      "id": "polykarpkusch",
+      "name": "Polykarp Kusch",
+      "source": "https://www.nobelprize.org/prizes/physics/1955/summary/"
+    },
+    {
+      "year": 1956,
+      "id": "williambradfordshockley",
+      "name": "William Bradford Shockley",
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+    },
+    {
+      "year": 1956,
+      "id": "johnbardeen",
+      "name": "John Bardeen",
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+    },
+    {
+      "year": 1956,
+      "id": "walterhouserbrattain",
+      "name": "Walter Houser Brattain",
+      "source": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+    },
+    {
+      "year": 1957,
+      "id": "chenningyang",
+      "name": "Chen Ning Yang",
+      "source": "https://www.nobelprize.org/prizes/physics/1957/summary/"
+    },
+    {
+      "year": 1957,
+      "id": "tsungdaolee",
+      "name": "Tsung-Dao Lee",
+      "source": "https://www.nobelprize.org/prizes/physics/1957/summary/"
+    },
+    {
+      "year": 1958,
+      "id": "pavelalekseyevichcherenkov",
+      "name": "Pavel Alekseyevich Cherenkov",
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/"
+    },
+    {
+      "year": 1958,
+      "id": "ilyamikhailovichfrank",
+      "name": "Ilya Mikhailovich Frank",
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/"
+    },
+    {
+      "year": 1958,
+      "id": "igoryevgenyevichtamm",
+      "name": "Igor Yevgenyevich Tamm",
+      "source": "https://www.nobelprize.org/prizes/physics/1958/summary/"
+    },
+    {
+      "year": 1959,
+      "id": "emilioginosegre",
+      "name": "Emilio Gino Segrè",
+      "source": "https://www.nobelprize.org/prizes/physics/1959/summary/"
+    },
+    {
+      "year": 1959,
+      "id": "owenchamberlain",
+      "name": "Owen Chamberlain",
+      "source": "https://www.nobelprize.org/prizes/physics/1959/summary/"
+    },
+    {
+      "year": 1960,
+      "id": "donaldarthurglaser",
+      "name": "Donald Arthur Glaser",
+      "source": "https://www.nobelprize.org/prizes/physics/1960/summary/"
+    },
+    {
+      "year": 1961,
+      "id": "roberthofstadter",
+      "name": "Robert Hofstadter",
+      "source": "https://www.nobelprize.org/prizes/physics/1961/summary/"
+    },
+    {
+      "year": 1961,
+      "id": "rudolfludwigmossbauer",
+      "name": "Rudolf Ludwig Mössbauer",
+      "source": "https://www.nobelprize.org/prizes/physics/1961/summary/"
+    },
+    {
+      "year": 1962,
+      "id": "levdavidovichlandau",
+      "name": "Lev Davidovich Landau",
+      "source": "https://www.nobelprize.org/prizes/physics/1962/summary/"
+    },
+    {
+      "year": 1963,
+      "id": "eugenepaulwigner",
+      "name": "Eugene Paul Wigner",
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/"
+    },
+    {
+      "year": 1963,
+      "id": "goeppert",
+      "name": "Maria Goeppert Mayer",
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/"
+    },
+    {
+      "year": 1963,
+      "id": "jhansdjensen",
+      "name": "J. Hans D. Jensen",
+      "source": "https://www.nobelprize.org/prizes/physics/1963/summary/"
+    },
+    {
+      "year": 1964,
+      "id": "charleshardtownes",
+      "name": "Charles Hard Townes",
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/"
+    },
+    {
+      "year": 1964,
+      "id": "nicolaygennadiyevichbasov",
+      "name": "Nicolay Gennadiyevich Basov",
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/"
+    },
+    {
+      "year": 1964,
+      "id": "aleksandrmikhailovichprokhorov",
+      "name": "Aleksandr Mikhailovich Prokhorov",
+      "source": "https://www.nobelprize.org/prizes/physics/1964/summary/"
+    },
+    {
+      "year": 1965,
+      "id": "sinitirotomonaga",
+      "name": "Sin-Itiro Tomonaga",
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/"
+    },
+    {
+      "year": 1965,
+      "id": "julianschwinger",
+      "name": "Julian Schwinger",
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/"
+    },
+    {
+      "year": 1965,
+      "id": "feynman",
+      "name": "Richard Feynman",
+      "source": "https://www.nobelprize.org/prizes/physics/1965/summary/"
+    },
+    {
+      "year": 1966,
+      "id": "alfredkastler",
+      "name": "Alfred Kastler",
+      "source": "https://www.nobelprize.org/prizes/physics/1966/summary/"
+    },
+    {
+      "year": 1967,
+      "id": "hansalbrechtbethe",
+      "name": "Hans Albrecht Bethe",
+      "source": "https://www.nobelprize.org/prizes/physics/1967/summary/"
+    },
+    {
+      "year": 1968,
+      "id": "luiswalteralvarez",
+      "name": "Luis Walter Alvarez",
+      "source": "https://www.nobelprize.org/prizes/physics/1968/summary/"
+    },
+    {
+      "year": 1969,
+      "id": "murraygellmann",
+      "name": "Murray Gell-Mann",
+      "source": "https://www.nobelprize.org/prizes/physics/1969/summary/"
+    },
+    {
+      "year": 1970,
+      "id": "hannesolofgostaalfven",
+      "name": "Hannes Olof Gösta Alfvén",
+      "source": "https://www.nobelprize.org/prizes/physics/1970/summary/"
+    },
+    {
+      "year": 1970,
+      "id": "louiseugenefelixneel",
+      "name": "Louis Eugène Félix Néel",
+      "source": "https://www.nobelprize.org/prizes/physics/1970/summary/"
+    },
+    {
+      "year": 1971,
+      "id": "dennisgabor",
+      "name": "Dennis Gabor",
+      "source": "https://www.nobelprize.org/prizes/physics/1971/summary/"
+    },
+    {
+      "year": 1972,
+      "id": "johnbardeen",
+      "name": "John Bardeen",
+      "source": "https://www.nobelprize.org/prizes/physics/1972/summary/"
+    },
+    {
+      "year": 1972,
+      "id": "leonneilcooper",
+      "name": "Leon Neil Cooper",
+      "source": "https://www.nobelprize.org/prizes/physics/1972/summary/"
+    },
+    {
+      "year": 1972,
+      "id": "johnrobertschrieffer",
+      "name": "John Robert Schrieffer",
+      "source": "https://www.nobelprize.org/prizes/physics/1972/summary/"
+    },
+    {
+      "year": 1973,
+      "id": "leoesaki",
+      "name": "Leo Esaki",
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/"
+    },
+    {
+      "year": 1973,
+      "id": "ivargiaever",
+      "name": "Ivar Giaever",
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/"
+    },
+    {
+      "year": 1973,
+      "id": "briandavidjosephson",
+      "name": "Brian David Josephson",
+      "source": "https://www.nobelprize.org/prizes/physics/1973/summary/"
+    },
+    {
+      "year": 1974,
+      "id": "martinryle",
+      "name": "Martin Ryle",
+      "source": "https://www.nobelprize.org/prizes/physics/1974/summary/"
+    },
+    {
+      "year": 1974,
+      "id": "antonyhewish",
+      "name": "Antony Hewish",
+      "source": "https://www.nobelprize.org/prizes/physics/1974/summary/"
+    },
+    {
+      "year": 1975,
+      "id": "aagebohr",
+      "name": "Aage Bohr",
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/"
+    },
+    {
+      "year": 1975,
+      "id": "benroymottelson",
+      "name": "Ben Roy Mottelson",
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/"
+    },
+    {
+      "year": 1975,
+      "id": "leojamesrainwater",
+      "name": "Leo James Rainwater",
+      "source": "https://www.nobelprize.org/prizes/physics/1975/summary/"
+    },
+    {
+      "year": 1976,
+      "id": "burtonrichter",
+      "name": "Burton Richter",
+      "source": "https://www.nobelprize.org/prizes/physics/1976/summary/"
+    },
+    {
+      "year": 1976,
+      "id": "samuelchaochungting",
+      "name": "Samuel Chao Chung Ting",
+      "source": "https://www.nobelprize.org/prizes/physics/1976/summary/"
+    },
+    {
+      "year": 1977,
+      "id": "philipwarrenanderson",
+      "name": "Philip Warren Anderson",
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/"
+    },
+    {
+      "year": 1977,
+      "id": "nevillfrancismott",
+      "name": "Nevill Francis Mott",
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/"
+    },
+    {
+      "year": 1977,
+      "id": "johnhasbrouckvanvleck",
+      "name": "John Hasbrouck Van Vleck",
+      "source": "https://www.nobelprize.org/prizes/physics/1977/summary/"
+    },
+    {
+      "year": 1978,
+      "id": "pyotrleonidovichkapitsa",
+      "name": "Pyotr Leonidovich Kapitsa",
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/"
+    },
+    {
+      "year": 1978,
+      "id": "arnoallanpenzias",
+      "name": "Arno Allan Penzias",
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/"
+    },
+    {
+      "year": 1978,
+      "id": "robertwoodrowwilson",
+      "name": "Robert Woodrow Wilson",
+      "source": "https://www.nobelprize.org/prizes/physics/1978/summary/"
+    },
+    {
+      "year": 1979,
+      "id": "sheldonleeglashow",
+      "name": "Sheldon Lee Glashow",
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/"
+    },
+    {
+      "year": 1979,
+      "id": "salam",
+      "name": "Abdus Salam",
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/"
+    },
+    {
+      "year": 1979,
+      "id": "stevenweinberg",
+      "name": "Steven Weinberg",
+      "source": "https://www.nobelprize.org/prizes/physics/1979/summary/"
+    },
+    {
+      "year": 1980,
+      "id": "jameswatsoncronin",
+      "name": "James Watson Cronin",
+      "source": "https://www.nobelprize.org/prizes/physics/1980/summary/"
+    },
+    {
+      "year": 1980,
+      "id": "vallogsdonfitch",
+      "name": "Val Logsdon Fitch",
+      "source": "https://www.nobelprize.org/prizes/physics/1980/summary/"
+    },
+    {
+      "year": 1981,
+      "id": "nicolaasbloembergen",
+      "name": "Nicolaas Bloembergen",
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/"
+    },
+    {
+      "year": 1981,
+      "id": "arthurleonardschawlow",
+      "name": "Arthur Leonard Schawlow",
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/"
+    },
+    {
+      "year": 1981,
+      "id": "kaimsiegbahn",
+      "name": "Kai M. Siegbahn",
+      "source": "https://www.nobelprize.org/prizes/physics/1981/summary/"
+    },
+    {
+      "year": 1982,
+      "id": "kennethgwilson",
+      "name": "Kenneth G. Wilson",
+      "source": "https://www.nobelprize.org/prizes/physics/1982/summary/"
+    },
+    {
+      "year": 1983,
+      "id": "subrahmanyanchandrasekhar",
+      "name": "Subrahmanyan Chandrasekhar",
+      "source": "https://www.nobelprize.org/prizes/physics/1983/summary/"
+    },
+    {
+      "year": 1983,
+      "id": "williamalfredfowler",
+      "name": "William Alfred Fowler",
+      "source": "https://www.nobelprize.org/prizes/physics/1983/summary/"
+    },
+    {
+      "year": 1984,
+      "id": "carlorubbia",
+      "name": "Carlo Rubbia",
+      "source": "https://www.nobelprize.org/prizes/physics/1984/summary/"
+    },
+    {
+      "year": 1984,
+      "id": "simonvandermeer",
+      "name": "Simon van der Meer",
+      "source": "https://www.nobelprize.org/prizes/physics/1984/summary/"
+    },
+    {
+      "year": 1985,
+      "id": "klausvonklitzing",
+      "name": "Klaus von Klitzing",
+      "source": "https://www.nobelprize.org/prizes/physics/1985/summary/"
+    },
+    {
+      "year": 1986,
+      "id": "ernstruska",
+      "name": "Ernst Ruska",
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/"
+    },
+    {
+      "year": 1986,
+      "id": "gerdbinnig",
+      "name": "Gerd Binnig",
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/"
+    },
+    {
+      "year": 1986,
+      "id": "heinrichrohrer",
+      "name": "Heinrich Rohrer",
+      "source": "https://www.nobelprize.org/prizes/physics/1986/summary/"
+    },
+    {
+      "year": 1987,
+      "id": "jgeorgbednorz",
+      "name": "J. Georg Bednorz",
+      "source": "https://www.nobelprize.org/prizes/physics/1987/summary/"
+    },
+    {
+      "year": 1987,
+      "id": "kalexandermuller",
+      "name": "K. Alexander Müller",
+      "source": "https://www.nobelprize.org/prizes/physics/1987/summary/"
+    },
+    {
+      "year": 1988,
+      "id": "leonmlederman",
+      "name": "Leon M. Lederman",
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/"
+    },
+    {
+      "year": 1988,
+      "id": "melvinschwartz",
+      "name": "Melvin Schwartz",
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/"
+    },
+    {
+      "year": 1988,
+      "id": "jacksteinberger",
+      "name": "Jack Steinberger",
+      "source": "https://www.nobelprize.org/prizes/physics/1988/summary/"
+    },
+    {
+      "year": 1989,
+      "id": "normanframsey",
+      "name": "Norman F. Ramsey",
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/"
+    },
+    {
+      "year": 1989,
+      "id": "hansgdehmelt",
+      "name": "Hans G. Dehmelt",
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/"
+    },
+    {
+      "year": 1989,
+      "id": "wolfgangpaul",
+      "name": "Wolfgang Paul",
+      "source": "https://www.nobelprize.org/prizes/physics/1989/summary/"
+    },
+    {
+      "year": 1990,
+      "id": "jeromeifriedman",
+      "name": "Jerome I. Friedman",
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/"
+    },
+    {
+      "year": 1990,
+      "id": "henrywkendall",
+      "name": "Henry W. Kendall",
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/"
+    },
+    {
+      "year": 1990,
+      "id": "richardetaylor",
+      "name": "Richard E. Taylor",
+      "source": "https://www.nobelprize.org/prizes/physics/1990/summary/"
+    },
+    {
+      "year": 1991,
+      "id": "pierregillesdegennes",
+      "name": "Pierre-Gilles de Gennes",
+      "source": "https://www.nobelprize.org/prizes/physics/1991/summary/"
+    },
+    {
+      "year": 1992,
+      "id": "georgescharpak",
+      "name": "Georges Charpak",
+      "source": "https://www.nobelprize.org/prizes/physics/1992/summary/"
+    },
+    {
+      "year": 1993,
+      "id": "russellahulse",
+      "name": "Russell A. Hulse",
+      "source": "https://www.nobelprize.org/prizes/physics/1993/summary/"
+    },
+    {
+      "year": 1993,
+      "id": "josephhtaylorjr",
+      "name": "Joseph H. Taylor Jr.",
+      "source": "https://www.nobelprize.org/prizes/physics/1993/summary/"
+    },
+    {
+      "year": 1994,
+      "id": "bertramnbrockhouse",
+      "name": "Bertram N. Brockhouse",
+      "source": "https://www.nobelprize.org/prizes/physics/1994/summary/"
+    },
+    {
+      "year": 1994,
+      "id": "cliffordgshull",
+      "name": "Clifford G. Shull",
+      "source": "https://www.nobelprize.org/prizes/physics/1994/summary/"
+    },
+    {
+      "year": 1995,
+      "id": "martinlperl",
+      "name": "Martin L. Perl",
+      "source": "https://www.nobelprize.org/prizes/physics/1995/summary/"
+    },
+    {
+      "year": 1995,
+      "id": "frederickreines",
+      "name": "Frederick Reines",
+      "source": "https://www.nobelprize.org/prizes/physics/1995/summary/"
+    },
+    {
+      "year": 1996,
+      "id": "davidmlee",
+      "name": "David M. Lee",
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/"
+    },
+    {
+      "year": 1996,
+      "id": "douglasdosheroff",
+      "name": "Douglas D. Osheroff",
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/"
+    },
+    {
+      "year": 1996,
+      "id": "robertcrichardson",
+      "name": "Robert C. Richardson",
+      "source": "https://www.nobelprize.org/prizes/physics/1996/summary/"
+    },
+    {
+      "year": 1997,
+      "id": "stevenchu",
+      "name": "Steven Chu",
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/"
+    },
+    {
+      "year": 1997,
+      "id": "claudecohentannoudji",
+      "name": "Claude Cohen-Tannoudji",
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/"
+    },
+    {
+      "year": 1997,
+      "id": "williamdphillips",
+      "name": "William D. Phillips",
+      "source": "https://www.nobelprize.org/prizes/physics/1997/summary/"
+    },
+    {
+      "year": 1998,
+      "id": "robertblaughlin",
+      "name": "Robert B. Laughlin",
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/"
+    },
+    {
+      "year": 1998,
+      "id": "horstlstormer",
+      "name": "Horst L. Störmer",
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/"
+    },
+    {
+      "year": 1998,
+      "id": "danielctsui",
+      "name": "Daniel C. Tsui",
+      "source": "https://www.nobelprize.org/prizes/physics/1998/summary/"
+    },
+    {
+      "year": 1999,
+      "id": "gerardusthooft",
+      "name": "Gerardus 't Hooft",
+      "source": "https://www.nobelprize.org/prizes/physics/1999/summary/"
+    },
+    {
+      "year": 1999,
+      "id": "martinusjgveltman",
+      "name": "Martinus J. G. Veltman",
+      "source": "https://www.nobelprize.org/prizes/physics/1999/summary/"
+    },
+    {
+      "year": 2000,
+      "id": "zhoresialferov",
+      "name": "Zhores I. Alferov",
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/"
+    },
+    {
+      "year": 2000,
+      "id": "herbertkroemer",
+      "name": "Herbert Kroemer",
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/"
+    },
+    {
+      "year": 2000,
+      "id": "jackskilby",
+      "name": "Jack S. Kilby",
+      "source": "https://www.nobelprize.org/prizes/physics/2000/summary/"
+    },
+    {
+      "year": 2001,
+      "id": "ericacornell",
+      "name": "Eric A. Cornell",
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/"
+    },
+    {
+      "year": 2001,
+      "id": "wolfgangketterle",
+      "name": "Wolfgang Ketterle",
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/"
+    },
+    {
+      "year": 2001,
+      "id": "carlewieman",
+      "name": "Carl E. Wieman",
+      "source": "https://www.nobelprize.org/prizes/physics/2001/summary/"
+    },
+    {
+      "year": 2002,
+      "id": "raymonddavisjr",
+      "name": "Raymond Davis Jr.",
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/"
+    },
+    {
+      "year": 2002,
+      "id": "masatoshikoshiba",
+      "name": "Masatoshi Koshiba",
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/"
+    },
+    {
+      "year": 2002,
+      "id": "riccardogiacconi",
+      "name": "Riccardo Giacconi",
+      "source": "https://www.nobelprize.org/prizes/physics/2002/summary/"
+    },
+    {
+      "year": 2003,
+      "id": "alexeiaabrikosov",
+      "name": "Alexei A. Abrikosov",
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/"
+    },
+    {
+      "year": 2003,
+      "id": "vitalylginzburg",
+      "name": "Vitaly L. Ginzburg",
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/"
+    },
+    {
+      "year": 2003,
+      "id": "anthonyjleggett",
+      "name": "Anthony J. Leggett",
+      "source": "https://www.nobelprize.org/prizes/physics/2003/summary/"
+    },
+    {
+      "year": 2004,
+      "id": "davidjgross",
+      "name": "David J. Gross",
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    {
+      "year": 2004,
+      "id": "hdavidpolitzer",
+      "name": "H. David Politzer",
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    {
+      "year": 2004,
+      "id": "frankwilczek",
+      "name": "Frank Wilczek",
+      "source": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    {
+      "year": 2005,
+      "id": "royjglauber",
+      "name": "Roy J. Glauber",
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    {
+      "year": 2005,
+      "id": "johnlhall",
+      "name": "John L. Hall",
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    {
+      "year": 2005,
+      "id": "theodorwhansch",
+      "name": "Theodor W. Hänsch",
+      "source": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    {
+      "year": 2006,
+      "id": "johncmather",
+      "name": "John C. Mather",
+      "source": "https://www.nobelprize.org/prizes/physics/2006/summary/"
+    },
+    {
+      "year": 2006,
+      "id": "georgefsmoot",
+      "name": "George F. Smoot",
+      "source": "https://www.nobelprize.org/prizes/physics/2006/summary/"
+    },
+    {
+      "year": 2007,
+      "id": "albertfert",
+      "name": "Albert Fert",
+      "source": "https://www.nobelprize.org/prizes/physics/2007/summary/"
+    },
+    {
+      "year": 2007,
+      "id": "petergrunberg",
+      "name": "Peter Grünberg",
+      "source": "https://www.nobelprize.org/prizes/physics/2007/summary/"
+    },
+    {
+      "year": 2008,
+      "id": "yoichironambu",
+      "name": "Yoichiro Nambu",
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    {
+      "year": 2008,
+      "id": "makotokobayashi",
+      "name": "Makoto Kobayashi",
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    {
+      "year": 2008,
+      "id": "toshihidemaskawa",
+      "name": "Toshihide Maskawa",
+      "source": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    {
+      "year": 2009,
+      "id": "charleskuenkao",
+      "name": "Charles Kuen Kao",
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    {
+      "year": 2009,
+      "id": "willardsboyle",
+      "name": "Willard S. Boyle",
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    {
+      "year": 2009,
+      "id": "georgeesmith",
+      "name": "George E. Smith",
+      "source": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    {
+      "year": 2010,
+      "id": "andregeim",
+      "name": "Andre Geim",
+      "source": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+    },
+    {
+      "year": 2010,
+      "id": "konstantinnovoselov",
+      "name": "Konstantin Novoselov",
+      "source": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+    },
+    {
+      "year": 2011,
+      "id": "saulperlmutter",
+      "name": "Saul Perlmutter",
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    {
+      "year": 2011,
+      "id": "brianpschmidt",
+      "name": "Brian P. Schmidt",
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    {
+      "year": 2011,
+      "id": "adamgriess",
+      "name": "Adam G. Riess",
+      "source": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    {
+      "year": 2012,
+      "id": "sergeharoche",
+      "name": "Serge Haroche",
+      "source": "https://www.nobelprize.org/prizes/physics/2012/summary/"
+    },
+    {
+      "year": 2012,
+      "id": "davidjwineland",
+      "name": "David J. Wineland",
+      "source": "https://www.nobelprize.org/prizes/physics/2012/summary/"
+    },
+    {
+      "year": 2013,
+      "id": "francoisenglert",
+      "name": "François Englert",
+      "source": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+    },
+    {
+      "year": 2013,
+      "id": "peterwhiggs",
+      "name": "Peter W. Higgs",
+      "source": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+    },
+    {
+      "year": 2014,
+      "id": "isamuakasaki",
+      "name": "Isamu Akasaki",
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    {
+      "year": 2014,
+      "id": "hiroshiamano",
+      "name": "Hiroshi Amano",
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    {
+      "year": 2014,
+      "id": "shujinakamura",
+      "name": "Shuji Nakamura",
+      "source": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    {
+      "year": 2015,
+      "id": "takaakikajita",
+      "name": "Takaaki Kajita",
+      "source": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+    },
+    {
+      "year": 2015,
+      "id": "arthurbmcdonald",
+      "name": "Arthur B. McDonald",
+      "source": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+    },
+    {
+      "year": 2016,
+      "id": "davidjthouless",
+      "name": "David J. Thouless",
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    {
+      "year": 2016,
+      "id": "fduncanmhaldane",
+      "name": "F. Duncan M. Haldane",
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    {
+      "year": 2016,
+      "id": "jmichaelkosterlitz",
+      "name": "J. Michael Kosterlitz",
+      "source": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    {
+      "year": 2017,
+      "id": "rainerweiss",
+      "name": "Rainer Weiss",
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    {
+      "year": 2017,
+      "id": "barrycbarish",
+      "name": "Barry C. Barish",
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    {
+      "year": 2017,
+      "id": "kipsthorne",
+      "name": "Kip S. Thorne",
+      "source": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    {
+      "year": 2018,
+      "id": "arthurashkin",
+      "name": "Arthur Ashkin",
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    {
+      "year": 2018,
+      "id": "gerardmourou",
+      "name": "Gérard Mourou",
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    {
+      "year": 2018,
+      "id": "strickland",
+      "name": "Donna Strickland",
+      "source": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    {
+      "year": 2019,
+      "id": "jamespeebles",
+      "name": "James Peebles",
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    {
+      "year": 2019,
+      "id": "michelmayor",
+      "name": "Michel Mayor",
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    {
+      "year": 2019,
+      "id": "didierqueloz",
+      "name": "Didier Queloz",
+      "source": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    {
+      "year": 2020,
+      "id": "rogerpenrose",
+      "name": "Roger Penrose",
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    {
+      "year": 2020,
+      "id": "reinhardgenzel",
+      "name": "Reinhard Genzel",
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    {
+      "year": 2020,
+      "id": "ghez",
+      "name": "Andrea Ghez",
+      "source": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    {
+      "year": 2021,
+      "id": "syukuromanabe",
+      "name": "Syukuro Manabe",
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    {
+      "year": 2021,
+      "id": "klaushasselmann",
+      "name": "Klaus Hasselmann",
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    {
+      "year": 2021,
+      "id": "giorgioparisi",
+      "name": "Giorgio Parisi",
+      "source": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    {
+      "year": 2022,
+      "id": "alainaspect",
+      "name": "Alain Aspect",
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    {
+      "year": 2022,
+      "id": "johnfclauser",
+      "name": "John F. Clauser",
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    {
+      "year": 2022,
+      "id": "antonzeilinger",
+      "name": "Anton Zeilinger",
+      "source": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    {
+      "year": 2023,
+      "id": "pierreagostini",
+      "name": "Pierre Agostini",
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    {
+      "year": 2023,
+      "id": "ferenckrausz",
+      "name": "Ferenc Krausz",
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    {
+      "year": 2023,
+      "id": "lhuillier",
+      "name": "Anne L’Huillier",
+      "source": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    {
+      "year": 2024,
+      "id": "johnjhopfield",
+      "name": "John J. Hopfield",
+      "source": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    },
+    {
+      "year": 2024,
+      "id": "geoffreyhinton",
+      "name": "Geoffrey Hinton",
+      "source": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    },
+    {
+      "year": 2025,
+      "id": "johnclarke",
+      "name": "John Clarke",
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    {
+      "year": 2025,
+      "id": "michelhdevoret",
+      "name": "Michel H. Devoret",
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    {
+      "year": 2025,
+      "id": "johnmmartinis",
+      "name": "John M. Martinis",
+      "source": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    {
+      "year": 2026,
+      "id": "francishalzen",
+      "name": "Francis Halzen",
+      "source": "https://www.nobelprize.org/prizes/physics/2026/summary/"
+    }
+  ]
+}

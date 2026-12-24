@@ -6,7 +6,8 @@ head and the emblem on the plinth while it runs (see data/Nobel.kt).
 
 Input:
   tools/nobel_parts/bust_ivory_<id>.png, bust_bronze_<id>.png   (ids from nobel_laureates.csv)
-  tools/nobel_parts/pawn_ivory_medal.png, pawn_bronze_medal.png (optional)
+  tools/nobel_parts/pawn_{ivory|bronze}_{medal|nobel|star|atom}.png, crown_*.png, emblem_*.png
+                          (optional; the source pictures are not kept in git, see README.md there)
   tools/collector_parts/  crowns, emblems, atom pawns, and the busts of Einstein, Curie, Bohr
                           and Goeppert Mayer, used when the Nobel folder has none for them.
 Output:
@@ -15,9 +16,12 @@ Output:
 """
 import csv
 import glob
+import json
 import os
 
+import numpy as np
 from PIL import Image
+from scipy import ndimage
 
 import collector_pieces as cp
 
@@ -82,20 +86,59 @@ def resolve(raw, keys):
     return None, ("several laureates: " + ", ".join(sorted(found))) if found else "no laureate by that name"
 
 
+def manifest_files():
+    """Bust files listed in tools/nobel_parts/manifest.json, matched to laureate ids by prize year
+    and name (the package writes names in full, such as "Albert Abraham Michelson")."""
+    path = os.path.join(NOBEL_PARTS, "manifest.json")
+    if not os.path.exists(path):
+        return {}, []
+    with open(path, encoding="utf-8") as f:
+        manifest = json.load(f)
+    by_year = {}
+    with open(os.path.join(ROOT, "tools", "nobel_laureates.csv"), encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            for year in row["nobel_year"].replace(" and ", ",").split(","):
+                by_year.setdefault(year.strip(), {})[row["id"]] = row["name"]
+
+    def score(full, name):
+        words = [w for w in name.replace(".", " ").split() if w != "Jr"]
+        return 4 * (letters(name) == full) + 2 * (letters(words[-1]) in full) + full.startswith(letters(words[0]))
+
+    out, problems = {}, []
+    for entry in manifest.get("laureates", []):
+        full = letters(entry["name"])
+        found = {}
+        for year in entry.get("physicsYears", [entry.get("physicsYear")]):
+            found.update(by_year.get(str(year), {}))
+        ranked = sorted(found.items(), key=lambda kv: score(full, kv[1]), reverse=True)
+        best = [score(full, name) for _, name in ranked[:2]]
+        if not ranked or best[0] < 2 or (len(best) > 1 and best[0] == best[1]):
+            problems.append(f"{entry['name']} ({entry.get('physicsYears')}): no single laureate matches")
+            continue
+        for material in ("ivory", "bronze"):
+            file = os.path.join(NOBEL_PARTS, entry.get(material, ""))
+            if entry.get(material) and os.path.exists(file):
+                out.setdefault(ranked[0][0], {})[material] = file
+    return out, problems
+
+
 def nobel_files():
     """Bust files in tools/nobel_parts, by laureate id: {id: {"ivory": path, "bronze": path}}."""
-    out, problems = {}, []
+    out, problems = manifest_files()
     if not os.path.isdir(NOBEL_PARTS):
         return out, problems
+    listed = {p for m in out.values() for p in m.values()}
     keys = name_keys()
     for path in sorted(glob.glob(os.path.join(NOBEL_PARTS, "bust_*_*.png"))):
+        if path in listed:
+            continue
         stem = os.path.basename(path)[:-4]
         _, material, raw = stem.split("_", 2)
         pid, why = resolve(raw, keys)
         if pid is None:
             problems.append(f"{os.path.basename(path)}: {why}")
             continue
-        out.setdefault(pid, {})[material] = path
+        out.setdefault(pid, {}).setdefault(material, path)
     return out, problems
 
 
@@ -109,11 +152,32 @@ def find_bust(pid, material, files):
 
 def find_pawn(material):
     """A Nobel medal if drawn, else a star or an atom from the Nobel parts, else the collector atom."""
-    for kind in ("medal", "star", "atom") if material == "ivory" else ("medal", "atom", "star"):
-        p = os.path.join(NOBEL_PARTS, f"pawn_{material}_{kind}.png")
+    # "nobel" is the name the medal pawns came with.
+    for kind, name in (("medal", "medal"), ("medal", "nobel"), ("star", "star"), ("atom", "atom")):
+        p = os.path.join(NOBEL_PARTS, f"pawn_{material}_{name}.png")
         if os.path.exists(p):
             return p, kind
     return os.path.join(COLLECTOR_PARTS, f"pawn_{material}_atom.png"), "atom"
+
+
+def part(name):
+    """A crown or emblem drawn for the Nobel series, else the collector one."""
+    p = os.path.join(NOBEL_PARTS, name + ".png")
+    return Image.open(p).convert("RGBA") if os.path.exists(p) else cp.part(name)
+
+
+def main_body(img):
+    """The bust alone, without the medal (upper left) or the person's sign (upper right),
+    which are drawn as separate shapes: only the largest shape is kept, for measuring."""
+    rgba = np.array(img)
+    a = rgba[:, :, 3] > 24
+    labels, n = ndimage.label(a)
+    if n <= 1:
+        return img
+    sizes = ndimage.sum(a, labels, range(1, n + 1))
+    keep = ndimage.binary_dilation(labels == int(np.argmax(sizes)) + 1, iterations=3)
+    rgba[~keep] = 0
+    return Image.fromarray(rgba)
 
 
 def save_webp(img, name, size=None):
@@ -140,17 +204,16 @@ def main():
         geo = []
         for colour, path in zip("wb", paths):
             img = Image.open(path).convert("RGBA").resize((512, 512), Image.LANCZOS)
-            body, _, _ = cp.split_sign(img)
-            top, cx, width = cp.head_geometry(body)
+            top, cx, width = cp.head_geometry(main_body(img))
             save_webp(img, f"nobel_bust_{colour}_{pid}", (256, 256))
             geo.append((top, cx, width))
         busts.append((pid, geo))
     half = [pid for pid, m in files.items() if len(m) < 2]
 
     for role, name in (("k", "crown_king"), ("q", "crown_queen"), ("a", "crown_super")):
-        save_webp(cropped(cp.part(name), 240), f"nobel_crown_{role}")
+        save_webp(cropped(part(name), 240), f"nobel_crown_{role}")
     for role in "kqrbnap":
-        save_webp(cropped(cp.part("emblem_" + role), 128), f"nobel_emblem_{role}")
+        save_webp(cropped(part("emblem_" + role), 128), f"nobel_emblem_{role}")
     pawn_kinds = []
     for colour, material in (("w", "ivory"), ("b", "bronze")):
         path, kind = find_pawn(material)

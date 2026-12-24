@@ -25,7 +25,8 @@ app under GPL-3.0.
 
 The list of laureates and prize years follows nobelprize.org; the one-line summaries of each prize
 are our own wording. The busts and the colours of the *Stockholm* board are made with ChatGPT for
-this project; the portraits are artistic interpretations.
+this project; the portraits are artistic interpretations, and their likeness has not been checked
+against photographs one by one. The medal on the busts is an original design for this set.
 
 ## Voice and sounds
 
